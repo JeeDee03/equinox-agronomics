@@ -2,6 +2,13 @@
 
 Equinox Agronomics compares crop rotations for water use, soil health and climate resilience. Each candidate has one crop calendar, one soil-water history and one set of harvests. The three strategies evaluate those shared records.
 
+## Team
+
+Built for the NASA Space Apps Challenge 2026 (*Field Shift: Adapting Farms with NASA Data*).
+
+- [Yarkın Eser](https://www.linkedin.com/in/yarkineser/)
+- [Bora Beceren](https://www.linkedin.com/in/bora-beceren-842b94264/)
+
 ## Open the results
 
 Open **results/index.html** for the farmer interface, or double-click **Open Results.command** on macOS. Choose the location, current crop order, tillage, annual net irrigation and a priority. Compare up to three modeled alternatives against the matched current plan. The Iowa pilot runs offline. Choose **Enter field coordinates** for internet-connected local screening using NASA POWER, SoilGrids and an optional NASA NEX future scenario. See [the coordinate model](docs/global-screening.md). Open **results/technical.html** for the full scientific report.
