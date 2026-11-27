@@ -1,0 +1,57 @@
+{
+  "id": "harrison-pilot",
+  "name": "Harrison County pilot field (Loess Hills, Iowa)",
+  "description": "Cropped field north of 194th St and east of L23 (Laredo Ave), Harrison County, Iowa. USDA CDL shows a regular maize-maize-soybean sequence since 2018. NASA HLS shows residue left on the surface each spring and no green winter cover (2016-2025). Contour grass strips are visible on aerial imagery. Two slope segments represent the gentle Monona and the steep Ida parts of the field.",
+  "latitude": 41.7259,
+  "longitude": -95.8731,
+  "weather": {
+    "historical": "data/power-daily.csv.gz",
+    "power_request_lat_lon": [41.7, -95.8],
+    "nex_gddp_grid_center_lat_lon": [41.625, -95.875],
+    "note": "Same NASA POWER cell as the reference point: a POWER download at 41.7259, -95.8731 matched the bundled series exactly on 3,745 overlapping days (tmin). Same NEX-GDDP-CMIP6 0.25 degree cell."
+  },
+  "erosivity": {
+    "rusle2_climate_xml": "data/soil/harrison-climate.xml",
+    "county": "Harrison County, Iowa"
+  },
+  "reference_management": {
+    "cycle": ["maize", "maize", "soybean"],
+    "phase": 0,
+    "cover": "none",
+    "tillage": "no_till",
+    "irrigation_alpha": 1.0,
+    "observed": true,
+    "evidence": "USDA CDL at both segment points: 2016 maize, 2017 soybean, 2018 maize, 2019 maize, 2020 soybean, 2021 maize, 2022 maize, 2023 soybean, 2024 maize, 2025 maize. NASA HLSL30: spring NDTI 0.08-0.15 before green-up every year (residue left on the surface, consistent with no-till) and no Nov-Apr NDVI above 0.35 (no winter cover). Tillage inferred from imagery; confirm with the farmer.",
+    "observed_years": {"2016": "maize", "2017": "soybean", "2018": "maize", "2019": "maize", "2020": "soybean", "2021": "maize", "2022": "maize", "2023": "soybean", "2024": "maize", "2025": "maize"}
+  },
+  "segments": [
+    {
+      "id": "A",
+      "name": "A: Monona silt loam, 5-9% slopes (10C), gentle sideslope",
+      "latitude": 41.725164,
+      "longitude": -95.873096,
+      "area_share": 0.64,
+      "ssurgo_horizons": "data/sites/harrison-pilot/ssurgo-A.json",
+      "ssurgo_fragments": "data/sites/harrison-pilot/ssurgo-A-fragments.json",
+      "water_profile": "data/sites/harrison-pilot/water-profile-A.json",
+      "slope_pct": 7,
+      "slope_length_m": 213,
+      "p_factor": 0.5,
+      "notes": "Slope length measured on Web Soil Survey from the 10B ridge to the first grass strip (213 m). P = 0.5 for contour farming at 7-8% slope (USDA AH-537). Area share: Monona 10B/10C/10D/10D2 cropped acres in the Web Soil Survey AOI (54 of 84.5 ac, excluding wooded 10F/1F3 and Napier footslopes)."
+    },
+    {
+      "id": "B",
+      "name": "B: Ida silt loam, 14-20% slopes (1E), steep sideslope",
+      "latitude": 41.726629,
+      "longitude": -95.873042,
+      "area_share": 0.36,
+      "ssurgo_horizons": "data/sites/harrison-pilot/ssurgo-B.json",
+      "ssurgo_fragments": "data/sites/harrison-pilot/ssurgo-B-fragments.json",
+      "water_profile": "data/sites/harrison-pilot/water-profile-B.json",
+      "slope_pct": 17,
+      "slope_length_m": 86,
+      "p_factor": 0.8,
+      "notes": "Slope length measured between grass strips (86 m). P = 0.8 for contour farming at 17-20% slope (USDA AH-537). Area share: Ida 1E/1E3 acres in the AOI (30.5 of 84.5 ac)."
+    }
+  ]
+}

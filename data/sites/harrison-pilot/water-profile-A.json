@@ -1,0 +1,108 @@
+{
+  "site": {
+    "lat": 41.725164,
+    "lon": -95.873096
+  },
+  "component": "Monona",
+  "component_key": "28642202",
+  "map_unit_key": "406715",
+  "slope_percent": 7,
+  "soil_compartment_depths_m": [
+    0.05,
+    0.05,
+    0.04,
+    0.04,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.08,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.04
+  ],
+  "horizons": [
+    {
+      "hzdept_r": 0.0,
+      "hzdepb_r": 18.0,
+      "theta_1500kPa": 0.127,
+      "theta_33kPa": 0.251,
+      "theta_saturation_source_estimate": 0.47,
+      "ksat_r": 9.0,
+      "organic_matter_percent": 3.4,
+      "dbthirdbar_r": 1.28
+    },
+    {
+      "hzdept_r": 18.0,
+      "hzdepb_r": 38.0,
+      "theta_1500kPa": 0.114,
+      "theta_33kPa": 0.298,
+      "theta_saturation_source_estimate": 0.47,
+      "ksat_r": 9.0,
+      "organic_matter_percent": 2.7,
+      "dbthirdbar_r": 1.28
+    },
+    {
+      "hzdept_r": 38.0,
+      "hzdepb_r": 76.0,
+      "theta_1500kPa": 0.11800000000000001,
+      "theta_33kPa": 0.252,
+      "theta_saturation_source_estimate": 0.47,
+      "ksat_r": 9.0,
+      "organic_matter_percent": 0.7,
+      "dbthirdbar_r": 1.33
+    },
+    {
+      "hzdept_r": 76.0,
+      "hzdepb_r": 200.0,
+      "theta_1500kPa": 0.105,
+      "theta_33kPa": 0.297,
+      "theta_saturation_source_estimate": 0.45,
+      "ksat_r": 9.0,
+      "organic_matter_percent": 0.3,
+      "dbthirdbar_r": 1.38
+    }
+  ],
+  "source": "https://sdmdataaccess.sc.egov.usda.gov/ (retrieved 2026-11-27); soybean calendar shared with the reference point (same weather cell)",
+  "soybean": {
+    "overrides": {
+      "Emergence": 93.75970588235295,
+      "MaxRooting": 1443.8008823529408,
+      "Senescence": 1654.5041176470586,
+      "Maturity": 2091.5932352941177,
+      "HIstart": 1060.2826470588236,
+      "YldForm": 1031.310588235294,
+      "Flowering": 522.9911764705882,
+      "CGC": 0.006711347054388584,
+      "CDC": 0.0017161260020335046
+    },
+    "source_profile": "AquaCrop Soybean calendar defaults",
+    "training_years": [
+      1984,
+      2000
+    ],
+    "reference_planting": "05-05",
+    "mean_thermal_stages": {
+      "Emergence": 93.75970588235295,
+      "MaxRooting": 1443.8008823529408,
+      "Senescence": 1654.5041176470586,
+      "Maturity": 2091.5932352941177,
+      "HIstart": 1060.2826470588236,
+      "HIend": 2091.5932352941177,
+      "FloweringEnd": 1583.2738235294119,
+      "MaxCanopy": 1078.6470588235295
+    },
+    "note": "Climate-normal conversion, not observed phenology calibration; generic 2700-GDD template is retained as a rejected diagnostic"
+  }
+}
