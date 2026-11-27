@@ -2,10 +2,11 @@
 import argparse
 import json
 from pathlib import Path
-from .engine import SUPPORTED_CROPS, load_observed_weather
-from .plans import make_plans, Plan
+from pathlib import Path as _Path
 from .configuration import check
-from .simulation import compute, signature, DATA
+from . import site as site_module
+
+DATA = _Path(__file__).resolve().parents[1] / "data"
 
 
 def main():
@@ -23,8 +24,18 @@ def main():
     cfg=check(json.loads(args.settings.read_text()))
     if args.pilot:
         cfg["screen_all_cycles"]=False
-    if (cfg["site"]["latitude"],cfg["site"]["longitude"])!=(41.7,-95.8):
-        raise ValueError("A new site requires its own matching weather, soil and validation inputs.")
+    site_module.select(cfg["site"]["file"], cfg["site"].get("segment"))
+    field = site_module.active_site()
+    ref_mgmt = field["reference_management"]
+    # The report and farmer view read these keys from settings.site.
+    cfg["site"] = {"id": field["id"], "latitude": field["latitude"], "longitude": field["longitude"],
+                   "reference_cycle": ref_mgmt["cycle"], "reference_phase": ref_mgmt["phase"],
+                   "management_observed": ref_mgmt["observed"],
+                   "file": cfg["site"]["file"], "segment": site_module.active_segment(field)["id"]}
+    # Import after selecting the field: the engine reads its water profile at import.
+    from .engine import SUPPORTED_CROPS, load_observed_weather
+    from .plans import make_plans, Plan
+    from .simulation import compute, signature
     if args.workers<1:
         raise ValueError("At least one worker required")
     plans,excluded=make_plans(cfg,(*SUPPORTED_CROPS,"winter_wheat"),full_catalog=args.catalog)

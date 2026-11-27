@@ -22,7 +22,8 @@ from aquacrop.timestep.update_time import update_time
 from .forages import AlfalfaStand, OAT_NATIVE, SPRING_CROPS, damaging_frost
 
 DATA = Path(__file__).resolve().parents[1] / "data"
-PROFILE = json.loads((DATA / "water-profile.json").read_text())
+from .site import active_segment, active_site, resolve as _resolve
+PROFILE = json.loads(_resolve(active_segment()["water_profile"]).read_text())
 # Frozen West Central Iowa district sowing-policy estimates (1998–2015 fit).
 SOWING = json.loads((DATA / "validation/frozen-sowing-trial.json").read_text())["crops"]
 # Native profiles, site rooting cap, FAO-56 depletion fraction, first/last sowing
@@ -58,7 +59,7 @@ importlib.import_module("aquacrop.timestep.run_single_timestep").biomass_accumul
 
 def load_observed_weather():
     from .climate import observed_co2
-    frame = pd.read_csv(DATA / "power-daily.csv.gz", parse_dates=["date"])
+    frame = pd.read_csv(_resolve(active_site()["weather"]["historical"]), parse_dates=["date"])
     frame["co2_ppm"] = frame.date.dt.year.map(observed_co2())
     return frame
 

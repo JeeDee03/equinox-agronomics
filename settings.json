@@ -1,14 +1,7 @@
 {
   "site": {
-    "id": "loess-hills-reference",
-    "latitude": 41.7,
-    "longitude": -95.8,
-    "reference_cycle": [
-      "maize",
-      "soybean"
-    ],
-    "reference_phase": 0,
-    "management_observed": false
+    "file": "sites/loess-hills-reference.json",
+    "segment": "main"
   },
   "historical": [
     1996,

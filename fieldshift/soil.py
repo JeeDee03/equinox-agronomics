@@ -29,7 +29,8 @@ def _bounded(value, name, low=0, high=float("inf")):
 
 
 def _survey_records(filename):
-    table = json.loads((DATA / filename).read_text())["Table"]
+    path = Path(filename)
+    table = json.loads((path if path.is_absolute() else DATA / path).read_text())["Table"]
     return [dict(zip(table[0], row, strict=True)) for row in table[1:]]
 
 
@@ -43,10 +44,19 @@ def ls_factor(slope_pct, slope_length_m):
     return (length / 22.13) ** m * steepness
 
 
-def load_site():
-    """Resolve the archived dominant Monona component and Harrison climate."""
-    rows = _survey_records("ssurgo-response.json")
-    frags = {r["chkey"]: float(r["fragments_pct"]) for r in _survey_records("ssurgo-fragments.json")}
+def load_site(site=None, segment=None):
+    """Resolve one field segment: its survey component and the field's erosivity climate.
+
+    Defaults to the active field and segment (see fieldshift.site). Slope,
+    slope length and P come from the site file when given, otherwise from the
+    survey component's representative values (P defaults to 1).
+    """
+    from .site import active_segment, active_site, resolve
+    site = active_site() if site is None else site
+    segment = active_segment(site) if segment is None else segment
+    rows = _survey_records(resolve(segment["ssurgo_horizons"]))
+    frags = {r["chkey"]: float(r["fragments_pct"])
+             for r in _survey_records(resolve(segment["ssurgo_fragments"]))}
     dry_mass, om_mass, fc, wp = 0.0, 0.0, 0.0, 0.0
     for row in rows:
         dz = max(0.0, min(30, float(row["hzdepb_r"])) - float(row["hzdept_r"]))
@@ -57,20 +67,26 @@ def load_site():
         wp += dz / 30 * float(row["wfifteenbar_r"]) / 100
     top = rows[0]
     # NRCS uses &und; as a custom escape for underscores in its XML export.
-    obj = ET.fromstring((DATA / "harrison-climate.xml").read_text().replace("&und;", "_"))
+    obj = ET.fromstring(resolve(site["erosivity"]["rusle2_climate_xml"]).read_text().replace("&und;", "_"))
     values = {node.findtext("Name"): node.findtext("Data").split() for node in obj.findall("Flt")}
     months = [float(p) / 25.4 * float(ed) * US_R_TO_SI
               for p, ed in zip(values["PRECIP"], values["EROS_DENSITY_MONTHLY"], strict=True)]
+    def override(key, survey):
+        value = segment.get(key)
+        return float(survey if value is None else value)
     return {
-        "name": "Loess Hills reference, dominant Monona component",
-        "latitude": 41.7, "longitude": -95.8, "component_key": top["cokey"],
-        "slope_pct": float(top["slope_r"]), "slope_length_m": float(top["slopelenusle_r"]),
+        "name": segment["name"] if len(site["segments"]) > 1 else site["name"],
+        "site_id": site["id"], "segment_id": segment["id"],
+        "latitude": float(segment["latitude"]), "longitude": float(segment["longitude"]),
+        "component_key": top["cokey"],
+        "slope_pct": override("slope_pct", top["slope_r"]),
+        "slope_length_m": override("slope_length_m", top["slopelenusle_r"]),
         "k_si": float(top["kwfact"]) * US_K_TO_SI,
         "t_mg_ha_yr": float(top["tfact"]) * SHORT_TON_ACRE_TO_MG_HA,
         "topsoil_mass_mg_ha": dry_mass, "topsoil_om_mg_ha": om_mass,
         "top_horizon_mass_mg_ha": float(top["hzdepb_r"]) * float(top["dbthirdbar_r"]) * 100
             * (1 - frags[top["chkey"]] / 100),
-        "theta_fc_0_30": fc, "theta_wp_0_30": wp, "p_factor": 1.0,
+        "theta_fc_0_30": fc, "theta_wp_0_30": wp, "p_factor": override("p_factor", 1.0),
         "monthly_r_si": months, "annual_r_si": float(values["R_FACTOR"][0]) * US_R_TO_SI,
         "monthly_erosivity_density_si_per_mm":
             [float(v) * US_R_TO_SI / 25.4 for v in values["EROS_DENSITY_MONTHLY"]],

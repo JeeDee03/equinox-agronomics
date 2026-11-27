@@ -1,0 +1,41 @@
+{
+  "id": "loess-hills-reference",
+  "name": "Loess Hills reference, dominant Monona component",
+  "description": "Mapped point used in the 2026 submission. USDA CDL classifies the pixel as grassland/pasture (2016-2018) and developed land (2019-2025); it is not an observed cropped parcel. Kept as a sensitivity case for an unprotected 25% slope.",
+  "latitude": 41.7,
+  "longitude": -95.8,
+  "weather": {
+    "historical": "data/power-daily.csv.gz",
+    "power_request_lat_lon": [41.7, -95.8],
+    "nex_gddp_grid_center_lat_lon": [41.625, -95.875]
+  },
+  "erosivity": {
+    "rusle2_climate_xml": "data/soil/harrison-climate.xml",
+    "county": "Harrison County, Iowa"
+  },
+  "reference_management": {
+    "cycle": ["maize", "soybean"],
+    "phase": 0,
+    "cover": "none",
+    "tillage": "no_till",
+    "irrigation_alpha": 1.0,
+    "observed": false,
+    "evidence": "Requested test rotation; no management observed at this pixel."
+  },
+  "segments": [
+    {
+      "id": "main",
+      "name": "Monona silt loam, 20-30% slopes, eroded (dominant component)",
+      "latitude": 41.7,
+      "longitude": -95.8,
+      "area_share": 1.0,
+      "ssurgo_horizons": "data/soil/ssurgo-response.json",
+      "ssurgo_fragments": "data/soil/ssurgo-fragments.json",
+      "water_profile": "data/water-profile.json",
+      "slope_pct": null,
+      "slope_length_m": null,
+      "p_factor": 1.0,
+      "notes": "Slope and slope length come from the SSURGO component representative values (25%, 37 m). P = 1 assumes no conservation practice."
+    }
+  ]
+}

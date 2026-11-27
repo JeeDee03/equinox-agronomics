@@ -34,7 +34,10 @@ def thermal_response(temp, low, opt, high):
     return 2*x-x*x
 
 
-def civil_daylength(day,lat=41.7):
+def civil_daylength(day,lat=None):
+    if lat is None:
+        from .site import active_site
+        lat=active_site()["latitude"]
     latitude=math.radians(lat)
     solar_decl=.409*math.sin(2*math.pi*day.dayofyear/365-1.39)
     cos_hour=(math.sin(math.radians(-6))-math.sin(latitude)*math.sin(solar_decl))/(math.cos(latitude)*math.cos(solar_decl))
