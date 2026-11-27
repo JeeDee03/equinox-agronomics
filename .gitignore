@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Simulation cache and large regenerated outputs (published as release assets)
+cache/
+.cache/
+results/season-ledger.jsonl.gz
+pilot-results/
+
+# OS
+.DS_Store

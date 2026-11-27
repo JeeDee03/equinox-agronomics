@@ -1,0 +1,61 @@
+{
+  "source": "https://power.larc.nasa.gov/api/temporal/daily/point",
+  "location": [
+    41.7,
+    -95.8
+  ],
+  "time_standard": "LST",
+  "community": "AG",
+  "parameters": "T2M_MIN,T2M_MAX,T2MDEW,RH2M,ALLSKY_SFC_SW_DWN,WS2M,PRECTOTCORR,PS",
+  "derivation": "Daily FAO-56 Penman–Monteith using source radiation, temperature, dew point, wind at 2 m and pressure. Full historical years contain no imputation. Partial 2026 excludes missing rows.",
+  "full_years": [
+    1984,
+    2025
+  ],
+  "full_days": 15341,
+  "partial_2026_complete_days": 313,
+  "partial_2026_last_complete_day": "2026-11-10",
+  "original_responses": [
+    {
+      "file": "power-raw-2001-2006.json",
+      "sha256": "411e7c846a98c1128e1a1856495a9637f40914203bc5f220bf47c4d5282e170e"
+    },
+    {
+      "file": "power-raw-2007-2012.json",
+      "sha256": "7afba0b0d07833e9294eb47234e093d12f14bf34c2c248a07fae9415535fdd3a"
+    },
+    {
+      "file": "power-raw-2013-2018.json",
+      "sha256": "9004dbbef3aa9472b1ac4ee5ca049b5b02642d7e4a0a004050deb6f7d4986f8d"
+    },
+    {
+      "file": "power-raw-2019-2024.json",
+      "sha256": "d72cee78b07b2c484c2345183544d6c90c30a79ac29e8b7bb340d703403b7ad0"
+    },
+    {
+      "file": "power-raw-spinup-1999-2000.json",
+      "sha256": "63d616cbf6311040b62b468f4f8494251d5382b5f66d6a19c512e08e7e7fa669"
+    },
+    {
+      "file": "v2-power-1981-1986.json",
+      "sha256": "c80a927e7751cedb2a1cdc5f0a1bc0e2039715e3651829081ae2837feb245e6c"
+    },
+    {
+      "file": "v2-power-1987-1992.json",
+      "sha256": "45ff2bf2c711d1c0c1d9d1a19a3229ebd08227bd1e561528758856491b42018e"
+    },
+    {
+      "file": "v2-power-1993-1998.json",
+      "sha256": "0331b83e223a02c1aee515b7a6b70705df4dc5ac1100e1600b9cf52c26d80b93"
+    },
+    {
+      "file": "v2-power-2025-2025.json",
+      "sha256": "a15dfb87babb09d4e4ec248314e23ed5f89e124b96e590a958c6e027dac01917"
+    },
+    {
+      "file": "v2-power-2026-current.json",
+      "sha256": "c1bdd81bc1a830d4ff59b0af0fd2f4590625f8563dd33a5596dd61a08013a62a"
+    }
+  ],
+  "packed_weather_sha256": "8881b1b68d616afae971956b27e7f28665c0ab323331ad0065ffefaaaff9c893"
+}

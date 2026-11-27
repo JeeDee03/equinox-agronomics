@@ -1,0 +1,482 @@
+{
+  "files": {
+    "Open Results.command": {
+      "bytes": 65,
+      "sha256": "8c23279e54a6e73f14d3602cd52db055829b426a60555027f99113bf5e90b570"
+    },
+    "README.md": {
+      "bytes": 12557,
+      "sha256": "0249cb5d8a87f822d58f27d6f339d7327c3365c73c162c6e63e5dc3c0f2f2bc6"
+    },
+    "data/climate/forcing-validation.json": {
+      "bytes": 20256,
+      "sha256": "b5196ea0a87efeaab7d27cbaf5cf1151bce29a2bb65c8590aa3da158914d517e"
+    },
+    "data/climate/gfdl_esm4-source.json": {
+      "bytes": 116267,
+      "sha256": "2248eac7bfc5f5ff06104fb9406f63c7ca274a3ea04b4ca6c7eaae04ded96d19"
+    },
+    "data/climate/gfdl_esm4-ssp245.csv.gz": {
+      "bytes": 395518,
+      "sha256": "4753208ef4f52b4cd64db23070d8e42c23ce23d60d1785d21350834c67a0bd7f"
+    },
+    "data/climate/giss_e2_1_g-source.json": {
+      "bytes": 130949,
+      "sha256": "c4b5c6eafe0401204cb624839838f7ca9dd97dd94e3b3b36dbd69736c6727bd0"
+    },
+    "data/climate/giss_e2_1_g-ssp245.csv.gz": {
+      "bytes": 429372,
+      "sha256": "37c011e31dbad663ccefef7dd8d36aaffb23faf1d979fcb0f96d18742db42948"
+    },
+    "data/climate/mpi_esm1_2_lr-source.json": {
+      "bytes": 118092,
+      "sha256": "4cae0bf3c7fdd3dbef4b9071a0d7f559fbc1b786ade81aa91e77a1795b3e48eb"
+    },
+    "data/climate/mpi_esm1_2_lr-ssp245.csv.gz": {
+      "bytes": 400738,
+      "sha256": "f4d5343f1cd182c2ee6900eaf7d7cbbe99bc22301719fb6504a5f64af7cb0ef4"
+    },
+    "data/climate/mri_esm2_0-source.json": {
+      "bytes": 124551,
+      "sha256": "15d915ec97abfabc89f594a9487bacd2a65f22b305f0a027bdaf07531b546726"
+    },
+    "data/climate/mri_esm2_0-ssp245.csv.gz": {
+      "bytes": 503245,
+      "sha256": "0fb9b22cb6bb0d22ed1dcf39155664fd93bd59149cb501490825fbce4c76ff73"
+    },
+    "data/climate/noaa_mauna_loa.txt": {
+      "bytes": 3696,
+      "sha256": "42acfe30569dd7134bda3ac3eb74e347a55b5133c3926557410e1b4ec4423f7f"
+    },
+    "data/climate/power-utc-2015-2025.csv.gz": {
+      "bytes": 67725,
+      "sha256": "b8a7bf660d74aa8efa5ab6a00c81a3b18784f42ab7b6a7414dd1595f21ed26e7"
+    },
+    "data/economics/budgets.json": {
+      "bytes": 5754,
+      "sha256": "912d252fee173b958f30350be978fbabd9e9da50af2529490c9cd5b2a09893e9"
+    },
+    "data/economics/legacy-data-dates.json": {
+      "bytes": 2927,
+      "sha256": "0d4fc8f5da7b6c94626a9728d5129754c97746b5d22d8c74d2f16908b87607a9"
+    },
+    "data/power-daily.csv.gz": {
+      "bytes": 467808,
+      "sha256": "8881b1b68d616afae971956b27e7f28665c0ab323331ad0065ffefaaaff9c893"
+    },
+    "data/power-partial-2026.csv.gz": {
+      "bytes": 10210,
+      "sha256": "aee712052a40ccece0c2aeb5fcce281ef8be09664d57b99bfbc1e2bf5187f1f6"
+    },
+    "data/power-provenance.json": {
+      "bytes": 2110,
+      "sha256": "3e400ca8b3f0a09690d179ba2c738b2bddd659fafb4dd9919da46273972c5ddc"
+    },
+    "data/soil/harrison-climate.xml": {
+      "bytes": 1135,
+      "sha256": "1bbf28c20f11eecec34482c0e05e2f72134df1c43af82973eeaaae67151d50a6"
+    },
+    "data/soil/ia-rusle2-climate.zip": {
+      "bytes": 20025,
+      "sha256": "2d6de48eae536ca8d3216772dca20d867d93b11ce789ce56b8ec74f3de2fcab9"
+    },
+    "data/soil/neighbouring-pilots.json": {
+      "bytes": 1651,
+      "sha256": "c8dc1424775da51699dac80f3bbd926f492b225c003bc2b6a783bc3321c56dcf"
+    },
+    "data/soil/soil-crop-traits.json": {
+      "bytes": 1396,
+      "sha256": "6c838124d91ddcc2b0c94ee503f6c99e3a3f751ec09eb80fb3ab07cdca207365"
+    },
+    "data/soil/ssurgo-fragments.json": {
+      "bytes": 88,
+      "sha256": "c710349b6539e9972c93ecb7a5c0ecfabfb821c31d4448cfe0bfe6d1fbd3b1a4"
+    },
+    "data/soil/ssurgo-response.json": {
+      "bytes": 488,
+      "sha256": "0967731d77164dd4d5fbec50d0e6522ad1399d6fd317a99d0b549f1737f8191b"
+    },
+    "data/validation/county-yields.json": {
+      "bytes": 526,
+      "sha256": "42c775e5d7aa5dc1a8aba9f2e01401b31a3e80848c6d5159a8cb2dd525b75263"
+    },
+    "data/validation/forage-pilot.json": {
+      "bytes": 2443,
+      "sha256": "418242babd344ac03f3b1bf601cfc9f3efa0b5f1d712f1c0efcf944c6ed89558"
+    },
+    "data/validation/frozen-maize-maturity-trial.json": {
+      "bytes": 3165,
+      "sha256": "e390547127ace5e7c44753b50bfa0c3f23427169dc6d59c58bec09cccb9af908"
+    },
+    "data/validation/frozen-sowing-trial.json": {
+      "bytes": 10380,
+      "sha256": "0b15cc2251098c90e40d7d21539213d65756c6c73f4bce9ac4454a998b5fe61f"
+    },
+    "data/validation/hls-monthly-points.csv": {
+      "bytes": 36856,
+      "sha256": "f36eab12b623d04961fc39dafd076434d52559d5b31918e01610bae9941a9468"
+    },
+    "data/validation/hls-pixel-check.json": {
+      "bytes": 2446,
+      "sha256": "a4f3855baddc005ef58fb845b149167d109eb7be9dcb154e45ab90a56c3b5c0f"
+    },
+    "data/validation/imerg-daily.csv.gz": {
+      "bytes": 35847,
+      "sha256": "b7dc567aaacb9ce9fead18adc44aa27b57f3dfdd13c9174ebd6abf00c7163d1d"
+    },
+    "data/validation/imerg-power-check.json": {
+      "bytes": 3508,
+      "sha256": "3f5c0a08590a6f866c3ebd4f5329ae900e25867ecad25336d384dd8d824040b0"
+    },
+    "data/validation/imerg-power-monthly.csv": {
+      "bytes": 16248,
+      "sha256": "fd8f3eaf7289626b9b3d4e5aae81a99e019f35e0008f0b876836a39fb6fa5ffe"
+    },
+    "data/validation/imerg-source.json": {
+      "bytes": 3667,
+      "sha256": "56dff5483d462e700ac18dda2b1fb92f8f2957a5c8ed400d931c7390d3ff0cb6"
+    },
+    "data/validation/landcover.json": {
+      "bytes": 5993,
+      "sha256": "6edef897fc8ffd51c83deabdfa9b64e189001444c6d2b36a09dd8a082cfc35a0"
+    },
+    "data/validation/management-sensitivity.json": {
+      "bytes": 225720,
+      "sha256": "f927f533fa954269830087407e7961ca8b01c754f6a3828c2d3201453807dd7e"
+    },
+    "data/validation/phenology-reference.json": {
+      "bytes": 89986,
+      "sha256": "0f1cad6fbe484867ab14020870da94994581ac62c625928a288f8a557472d942"
+    },
+    "data/validation/smap-comparison.json": {
+      "bytes": 1632,
+      "sha256": "f38b0b42cd9f5eca3b201b0e92c0c1a3bf2517577e53e7bff407676021f143d6"
+    },
+    "data/validation/smap-rootzone-daily.csv.gz": {
+      "bytes": 10084,
+      "sha256": "48f9326ab77cb664e4a31c194c0d0898cc74e10bdb4af6be0a8d616473c1d64f"
+    },
+    "data/validation/smap-source.json": {
+      "bytes": 1603,
+      "sha256": "e8d512c6a69735aff7501e8552d25878145690f88ef154bb1ea2af7b5626170f"
+    },
+    "data/validation/west-central-weekly-progress.csv.gz": {
+      "bytes": 11102,
+      "sha256": "91e941d3eecdb99201b76a14fbfa3a6104284811b090a0f7e08eb3bd277cdce5"
+    },
+    "data/validation/winter-wheat-regional-check.json": {
+      "bytes": 3929,
+      "sha256": "c323820e044a3b5eb581135209e1ab7862a9d1c1f1a796f813f9412e5e9a360d"
+    },
+    "data/water-profile.json": {
+      "bytes": 2267,
+      "sha256": "fb81cc755a39293d807433e2162f6c1e37982e03e1ca2234cee86b25a0970ea0"
+    },
+    "demo/evidence.html": {
+      "bytes": 4908,
+      "sha256": "ad16bf9d52f95a6ba17f61ff0acdcee0e4ad38b876450301561c3ad19eebfdf1"
+    },
+    "demo/index.html": {
+      "bytes": 913139,
+      "sha256": "35a73db494103efd9668d5ecf9bffc75f552d897d0254b739076085ee048e040"
+    },
+    "demo/walkthrough.mp4": {
+      "bytes": 381446,
+      "sha256": "a64a5dc3acd7610f00e889fe06aa867254eb1ced455b69dc84fb40699b94368f"
+    },
+    "docs/AquaCrop-license.txt": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "docs/climate.md": {
+      "bytes": 14734,
+      "sha256": "0bee4992a74845b767ce4e3617ceaa354c63f62521dd40df13b6c6d95546ef99"
+    },
+    "docs/competition-demo.md": {
+      "bytes": 3366,
+      "sha256": "2d5c63b8272269a1793cc3789cfd64fe5c31629a0ff2069385b84024a632f409"
+    },
+    "docs/crop-water.md": {
+      "bytes": 15023,
+      "sha256": "792a4656a335812a6eb10ac5a188cc3d0c7b89f8855ad13b3cc47e4ff71b6bcc"
+    },
+    "docs/forages.md": {
+      "bytes": 8199,
+      "sha256": "c485f7ef3590ca6acb28cb2502988a8c0374e4b8be16a45049a641751b646dd7"
+    },
+    "docs/global-screening.md": {
+      "bytes": 4216,
+      "sha256": "4f869baa2fcaccae89cf79f3147f5c7a581da3a836d52af254499fe9533c9b36"
+    },
+    "docs/integrated-model.md": {
+      "bytes": 12619,
+      "sha256": "d8ba845d068403a6340c9af59dda8fd4ac0420011510a52fd842ef937ea48238"
+    },
+    "docs/management-sensitivity.md": {
+      "bytes": 3423,
+      "sha256": "9eb0b0936f0171e4ec345b7cfb6ddb26f351f3818043af69a55fef65e0ee6ab9"
+    },
+    "docs/precipitation-check.md": {
+      "bytes": 4972,
+      "sha256": "16f895ef694e5c6d3c3b37f92b78cd68f19e46e93388af252094ddcf22617410"
+    },
+    "docs/satellite-checks.md": {
+      "bytes": 4582,
+      "sha256": "026c7ba363e67a0982ae3d3d5d1ad77b076278b862a75e0d4b0a2f9ebe7c86d5"
+    },
+    "docs/soil.md": {
+      "bytes": 11481,
+      "sha256": "acfdc266bf6e161c88401dc4b701850b27a451bc50795739855059d04facc083"
+    },
+    "fieldshift/__init__.py": {
+      "bytes": 84,
+      "sha256": "7cc0a8503cd36c75754cbd8d353ea1eee12c5edc9a89ed108524a8ab392d4f1b"
+    },
+    "fieldshift/__main__.py": {
+      "bytes": 61,
+      "sha256": "f3beb1653aa13de0c10f618a2abf29297df701ff0f8454e8b0023c6d842c1604"
+    },
+    "fieldshift/acceleration.py": {
+      "bytes": 3444,
+      "sha256": "0502fd9f6d54cf86970bae44c4b10d75a1a1721828f23dc8f260cf32d3e161da"
+    },
+    "fieldshift/app.py": {
+      "bytes": 3772,
+      "sha256": "84ce89e6f9702660b7309241e555d40b5066517448218a81fbca79be2f8e4f77"
+    },
+    "fieldshift/assessment.py": {
+      "bytes": 19282,
+      "sha256": "04873af36fdd5bc1511545bc4d877a8e81c63757024cd4b6dec1f5d446c70b40"
+    },
+    "fieldshift/climate.py": {
+      "bytes": 17691,
+      "sha256": "7c607890ec439f736600d748f331d85171777a4348ef45b6a30528e024452cc6"
+    },
+    "fieldshift/configuration.py": {
+      "bytes": 3811,
+      "sha256": "18b934decc080f440e511ebb347f1910bf4bb0d3602bb8f622aa7ea3a7b47d67"
+    },
+    "fieldshift/consistency.py": {
+      "bytes": 5736,
+      "sha256": "c920b5491caa1f72bc56339972f59f6da229be3d28495fea171cf8794fa0ccc0"
+    },
+    "fieldshift/economics.py": {
+      "bytes": 4986,
+      "sha256": "2b75454c2c4948f0506de3e5365c44bf55d6e54124b667437cf75859e9a97d4a"
+    },
+    "fieldshift/engine.py": {
+      "bytes": 27810,
+      "sha256": "24f06eecc54e5eb6cdfe1787b1c97344eef2d42932131ced89af0d7e5ab78720"
+    },
+    "fieldshift/exposure.py": {
+      "bytes": 1787,
+      "sha256": "b147b06a2c235823555db23d67f40ff641f5ea89b14e5a6dcdf3726b6dfcc0f3"
+    },
+    "fieldshift/farmer-evidence.html": {
+      "bytes": 4935,
+      "sha256": "50cec192ef2065a7210ac19bceca147a20529cf11e36138e46ba7cf3490c588e"
+    },
+    "fieldshift/farmer-matching.js": {
+      "bytes": 8905,
+      "sha256": "fe35479d61cdf9d0b339219fbb50e256737b9579c0c056c1439754ae0682418d"
+    },
+    "fieldshift/farmer-template.html": {
+      "bytes": 18246,
+      "sha256": "bf307352d9ea20d43c0b9c918a7344ff91f433588a5b8aaf81d9f087a37f25a8"
+    },
+    "fieldshift/farmer-view.js": {
+      "bytes": 9037,
+      "sha256": "5f91f3de65cf4994d95078f8eb1f5dd159e5a4ee1e77fd72f59a61155a10401a"
+    },
+    "fieldshift/farmer.py": {
+      "bytes": 1921,
+      "sha256": "3133528f466afe06e2310f352918e652f9ffd93b5af6eeba822e66e549a5b754"
+    },
+    "fieldshift/field-view.jpg": {
+      "bytes": 437821,
+      "sha256": "595562dd7e39f89086254011e285c502c2d50146063df9f1356b38e1af58c3b6"
+    },
+    "fieldshift/forages.py": {
+      "bytes": 6670,
+      "sha256": "37764257af07ba5ba6aabf545a01380b9ec2858b3b860d96f39d341bbdfa7ae0"
+    },
+    "fieldshift/live-site.js": {
+      "bytes": 10665,
+      "sha256": "0fa43a40e43a9a68d99f409867f4082aaa0f159b118b9dd316fac379e65fc5dc"
+    },
+    "fieldshift/live-view.js": {
+      "bytes": 9492,
+      "sha256": "e73fcbeed995d6467d25b4676302c2bf521babca7bab7d9a2577ac2591f1a43c"
+    },
+    "fieldshift/plans.py": {
+      "bytes": 4414,
+      "sha256": "bd13c71289da3cc15bb3bc24e8c67b54e680be9edb1387655ccae23b626af25a"
+    },
+    "fieldshift/report-template.html": {
+      "bytes": 24194,
+      "sha256": "53c0db166b79f6e880ab84fc95d9f63a8031ad66cf48cf3df40e4c1e2d893ca9"
+    },
+    "fieldshift/report.py": {
+      "bytes": 7415,
+      "sha256": "b53bba3986f2d2f28d4c4743e564eb7898e21541db2d36b2d263e6fc3f1a912e"
+    },
+    "fieldshift/simulation.py": {
+      "bytes": 4813,
+      "sha256": "d10483b9cbd9498340686147e9f37ed50da02a737cef808ecafa09b48805daf3"
+    },
+    "fieldshift/soil.py": {
+      "bytes": 15044,
+      "sha256": "7f03b440151794f50e5f8454b53e7ea5d04226e6d160b146810cce7bb3382886"
+    },
+    "fieldshift/winter.py": {
+      "bytes": 19966,
+      "sha256": "97d08689c0ba293d27781fde55aa17b366330795a4871d14d9b19a90e2ac3445"
+    },
+    "requirements.txt": {
+      "bytes": 43,
+      "sha256": "3dd6c736f49311f7cf00e2eabea30c4210b5a3a19ab73618f32fc55c092d2c4e"
+    },
+    "results/index.html": {
+      "bytes": 913140,
+      "sha256": "30bcc594a63d9d9c970df1287c0d567c75d47a7ab5a96cc0e8ec2bdf5e2a4aca"
+    },
+    "results/plans.csv": {
+      "bytes": 30655,
+      "sha256": "f5f3c9f105efb73fe3afa363d37e23272d2f9eaea3f9f1e66d692b56a0a63918"
+    },
+    "results/results.json": {
+      "bytes": 3029270,
+      "sha256": "972a6cc862b15b33f0ef1abba5ea8376324d2108eb546f09c553fd1920c578cc"
+    },
+    "results/season-ledger.jsonl.gz": {
+      "bytes": 88121213,
+      "sha256": "83bc5b841b85d5460441402400d58ee16b6f002f69a72046bf47b6ef082a0615"
+    },
+    "results/technical.html": {
+      "bytes": 3055489,
+      "sha256": "3195431358645d8946b413bdec044f87ac8298f663ead488796737ee2963054f"
+    },
+    "run.sh": {
+      "bytes": 426,
+      "sha256": "bf05c61b9a6123250eaf0e92b98764c9d2648ba6998cd101d1229250de1b53a4"
+    },
+    "settings.json": {
+      "bytes": 3415,
+      "sha256": "98c19f57e450ca66eaf32157203487b30cc44b53b7093184073bd933e8b6311e"
+    },
+    "tests/legacy-water-reference.json": {
+      "bytes": 1582,
+      "sha256": "308b563808ec418d2336c77f943c870b0919471f212306ef269d925d0caefa2a"
+    },
+    "tests/test_climate.py": {
+      "bytes": 5819,
+      "sha256": "398676745e9535b298f3dd4a07093177fa94d5e5b44c6a39d76ec63d141a5d81"
+    },
+    "tests/test_engine.py": {
+      "bytes": 5720,
+      "sha256": "361c2ed1fb8402450541449272b9e2c25496e1d0d507f1fa8f602ca095ccd2f2"
+    },
+    "tests/test_farmer_matching.js": {
+      "bytes": 3201,
+      "sha256": "d69e37268c5739962904dfdffe27220eb65cdb791c8750c6d33d127b72470b6f"
+    },
+    "tests/test_forages.py": {
+      "bytes": 3892,
+      "sha256": "01ff193597a000e5f2972fbf18ae346d3fe58acdbe6cb95223ac8620d7299b85"
+    },
+    "tests/test_imerg.py": {
+      "bytes": 1417,
+      "sha256": "240896ad7179fbf297d8f1e98823d7729a0e53d6060eb6969942b48fc50950da"
+    },
+    "tests/test_live_site.js": {
+      "bytes": 2873,
+      "sha256": "b3ad7abc1a03939fec8dbe6e244bb12efad263a82ecfeb365936d951f84aedb4"
+    },
+    "tests/test_project.py": {
+      "bytes": 4105,
+      "sha256": "ae0fdeabb70edb3da9f91721aa210a55051d8110a5a3d9746e57837f8726cedf"
+    },
+    "tests/test_release.py": {
+      "bytes": 6743,
+      "sha256": "56cdaa080e562775a8c1242a5da35fb53ab4d3a027960e9b9a7297265bf41aa2"
+    },
+    "tests/test_soil.py": {
+      "bytes": 6220,
+      "sha256": "55b4fe37ca4047a60c43cab64c651feb6b40a3a6229f4b63a58c8069f630c114"
+    },
+    "tests/test_winter.py": {
+      "bytes": 3904,
+      "sha256": "e9c6eec140f0fa65d2c24b98030f2154ebd7f70d8fa74c2b5541c6d693f343b3"
+    },
+    "tools/build_demo.py": {
+      "bytes": 1472,
+      "sha256": "4e0a9fcef57e5be3621dfdb60c34be92098fca55b3fae1cf7e8082cdcc03ca21"
+    },
+    "tools/calibrate_phenology.py": {
+      "bytes": 13243,
+      "sha256": "be9149c2e345a7e566505da9a43bfbefd159cd84184081e22e72961278e7aa27"
+    },
+    "tools/check_acceleration.py": {
+      "bytes": 3961,
+      "sha256": "7cb56622191f27e6f1b8f4e7876392549fd534eaa0ac2bc05fcabf25042506ea"
+    },
+    "tools/check_climate_forcing.py": {
+      "bytes": 6794,
+      "sha256": "8a3b3b147a9af2712460c909557520019c1e424c4cbd914b9f3877d8a4fbf929"
+    },
+    "tools/check_forages.py": {
+      "bytes": 3935,
+      "sha256": "273a4fd6a51e2059912ee38275631fdc74b0c40e67b41c029bb5e60b907b045b"
+    },
+    "tools/check_hls.py": {
+      "bytes": 7356,
+      "sha256": "2bde6ef095ea7e301ccf47242e7b8ec2b3d5059d673b49d2cccb59c8c81a4f2f"
+    },
+    "tools/check_imerg.py": {
+      "bytes": 13297,
+      "sha256": "bef211f2b0e6561862af36539f35597f532398064810b485059a7e4c47b427ad"
+    },
+    "tools/check_management_sensitivity.py": {
+      "bytes": 8591,
+      "sha256": "ce64bae4eda072da8003d615b366aba0ad5f5e9b3e9621c171897d82dddd367f"
+    },
+    "tools/check_scores.py": {
+      "bytes": 12571,
+      "sha256": "44079ca00ba6b3007d192b16b8c4dc26a690b4949ca142c3423bb992926f3fe0"
+    },
+    "tools/check_smap.py": {
+      "bytes": 7199,
+      "sha256": "a92576a06791eb0cf8225deecb154d84d185b14abd2c3d30ed6719e86f4adcaf"
+    },
+    "tools/check_winter_wheat.py": {
+      "bytes": 3438,
+      "sha256": "274180bfce1173988aefb9d2f975b9ee7d0154553ff981723c194c2e7e331e45"
+    },
+    "tools/fetch_climate.py": {
+      "bytes": 10758,
+      "sha256": "e324c43fa31acbc079497c79e5d92985d8578c22fb79bdf039943cc08f5c9d7f"
+    },
+    "tools/fetch_landcover.py": {
+      "bytes": 2246,
+      "sha256": "da8c68b1ab591932f2e418d5c867cd18acdc32cfd78490230ce94f43662dc73d"
+    },
+    "tools/prepare_observed_weather.py": {
+      "bytes": 5032,
+      "sha256": "452b8b3bc96bad4c3b794e127f26dc959154bee72a128a6a26852dbf9c52b78b"
+    },
+    "tools/prepare_run.py": {
+      "bytes": 245,
+      "sha256": "f65996f05fb42edcbe8526d24d9d71ff84b2af752aa305e1743aa18d9daa0e8e"
+    },
+    "tools/release.py": {
+      "bytes": 14995,
+      "sha256": "e8a9d6eb47de23b52273118702098283c2d63421729102c0f86c5efa0e67e35b"
+    },
+    "tools/run_accelerated.py": {
+      "bytes": 749,
+      "sha256": "f6a5a8500ba9c72802473ff8d2652d4974a9c3e7262d0296184c14de80d3914b"
+    }
+  },
+  "format": 1,
+  "hash": "SHA-256"
+}

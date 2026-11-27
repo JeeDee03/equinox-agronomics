@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Equinox Agronomics · Rotation comparison</title><style>
+:root{--ink:#182d28;--green:#266846;--line:#cdd7cf;--paper:#f6f7f2;--alert:#874923;--small:#4f6458}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;background:var(--paper)}
+header{background:#203b32;color:white;padding:2.4rem max(5vw,calc((100vw - 1080px)/2));border-bottom:5px solid #9fbd70}
+header small{letter-spacing:.14em;text-transform:uppercase;color:#d6e5ce}h1{line-height:1.12;font:600 clamp(2rem,4vw,3.2rem)/1.13 Georgia,serif;margin:.4rem 0}
+h2{font:600 1.45rem Georgia,serif;margin:0 0 .8rem}h3{font-size:1rem;margin:1.1rem 0 .25rem}main{max-width:1140px;margin:auto;padding:1.6rem clamp(1rem,3vw,2rem) 4rem}section{background:white;border:1px solid var(--line);padding:1.4rem;margin:1.1rem 0;border-radius:6px}p{margin:.5rem 0}
+label{font-weight:650}select,input{font:inherit;padding:.45rem;border:1px solid #829588;border-radius:4px;background:white;max-width:100%}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.92rem}th,td{text-align:left;padding:.55rem;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--small);font-size:.87rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.8rem;margin:1rem 0}.metric{border-top:2px solid var(--green);padding:.65rem .15rem}.metric b{display:block;font:600 1.65rem Georgia,serif}.metric small{display:block;color:var(--small)}.notice{border-left:4px solid #ac7446;background:#faf3e8;padding:.65rem 1rem}.scroll{overflow:auto}.sub{color:var(--small)}summary{cursor:pointer;font-weight:650}a{color:var(--green)}button{font:inherit;background:#eff4eb;border:1px solid #a9bcac;border-radius:4px;cursor:pointer;color:var(--ink)}.filters{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin:.8rem 0}footer{font-size:.9rem;color:var(--small)}@media print{select,.filters,button{display:none}section{break-inside:avoid}header{color:#172e20;background:white}}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1rem;margin:.8rem 0}.choices article{border-top:2px solid var(--green);padding:.3rem 0}.choices h3{margin:.4rem 0}.choices button{padding:.35rem .6rem;text-align:left}.choices select{width:100%;margin:.4rem 0}#observations{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:.5rem 1.6rem;margin:1.1rem 0}#observations article{border-top:1px solid var(--line)}
+.plot-controls,.plot-legend{display:flex;flex-wrap:wrap;gap:.55rem 1.3rem;align-items:center}.plot-controls label{display:grid;gap:.2rem}.plot-legend{font-size:.87rem;color:var(--small)}.plot-legend span{display:inline-flex;align-items:center;gap:.38rem}.swatch{width:.74rem;height:.74rem;display:inline-block;border-radius:50%}.swatch.pass{background:#216a46}.swatch.fail{border:1.5px solid #656b73}.swatch.reference{background:#ba732b;transform:rotate(45deg);border-radius:0}.swatch.selected{border:2px solid #2456a2}.plot-wrap{margin:.6rem 0;min-width:0}.plot-wrap svg{display:block;width:100%;height:auto;touch-action:pan-y}.plot-wrap text{font:12px system-ui,sans-serif;fill:#3e5149}.plot-wrap .axis-name{font-weight:600}.plot-info{min-height:3.5em;border-left:3px solid #879c8a;padding:.35rem .8rem;background:#f4f7f2;overflow-wrap:anywhere}.plot-info strong{display:block}.point-list{margin-top:.6rem}.point-list select{max-width:100%}#plot-count{font-size:.9rem}.chart-table-link{font-size:.9rem}section{min-width:0}@media(max-width:550px){.plot-controls label{width:100%}.plot-controls select{width:100%}main{padding-inline:.6rem}section{padding:1rem}.plot-wrap text{font-size:11px}}
+@media(max-width:550px){.filters label{display:grid;width:100%;min-width:0;gap:.2rem}.filters select{width:100%;min-width:0}}
+</style></head><body>
+<header><small>Equinox Agronomics &nbsp; / &nbsp; Loess Hills, Iowa</small><h1>Rotation comparison</h1><div>Water return, soil health and climate resilience for one reference location.</div></header>
+<main><section><h2>Decision at this site</h2><p id="decision"></p><div id="strategy" class="choices"></div><div id="constraint-summary"></div><p class="notice" id="land"></p><p class="sub" id="period"></p></section>
+<section><h2>Compare a plan with maize → soybean</h2><p>Choose a starting phase and management plan. The reference starts with maize, uses no-till and receives no irrigation.</p>
+<label for="selected">Rotation and management</label><br><select id="selected"></select><div id="detail"></div></section>
+<section aria-labelledby="plot-heading"><h2 id="plot-heading">Trade-offs between plans</h2><div class="plot-controls"><label for="plot-x">Horizontal axis<select id="plot-x"></select></label><label for="plot-y">Vertical axis<select id="plot-y"></select></label></div><p id="plot-count" class="sub"></p><div class="plot-legend"><span><i class="swatch pass" aria-hidden="true"></i>Passes constraints</span><span><i class="swatch fail" aria-hidden="true"></i>Exceeds constraints</span><span><i class="swatch reference" aria-hidden="true"></i>Reference</span><span><i class="swatch selected" aria-hidden="true"></i>Selected plan</span></div><div class="plot-wrap" id="plot-wrap"><svg id="plot" role="img" aria-labelledby="plot-title plot-description"></svg></div><div class="plot-info" id="plot-info" aria-live="polite"></div><div class="point-list" id="plot-ties"></div><p class="chart-table-link"><a href="#candidate-heading">Compare the same outcomes in the candidate table</a></p></section>
+<section><h2 id="candidate-heading" tabindex="-1">Candidate plans</h2><div class="filters"><label>Show <select id="filter"><option value="all">All evaluated plans</option><option value="eligible">Plans passing all active model constraints</option><option value="pareto">Eligible Pareto options</option><option value="diagnostic">Physical and economic trade-offs</option></select></label>
+<label>Order by <select id="order"><option value="margin_usd_ha_year">Operating margin</option><option value="water_roi_usd_m3">Additional margin per m³</option><option value="delta_soc_30_mg_c_ha">Soil carbon change</option><option value="j_clim">Climate resilience</option></select></label></div><div class="scroll" id="candidates"></div></section>
+<section><h2>Evidence behind the comparison</h2><div id="evidence"></div><div id="observations">FIELD_SHIFT_EVIDENCE_PANEL</div><p>Each simulation carries soil water, snow, residue and live cover across calendar years. The economic comparison switches irrigation off for the same crop order, phase, weather and management. Regional prices stay fixed across years. Modeled soil carbon uses a shared initial stock for independent experiments.</p><p><a href="plans.csv">Candidate table (CSV)</a> · <a href="results.json">Model scores and evidence (JSON)</a> · <a href="season-ledger.jsonl.gz">Season and soil records (compressed JSON lines)</a> · <a href="../README.md">Project guide</a></p></section></main>
+<script id="result" type="application/json">FIELD_SHIFT_RESULT_OBJECT</script><script>
+'use strict';
+const R=JSON.parse(document.getElementById('result').textContent),all=R.plans,byId=new Map(all.map(x=>[x.id,x])),ref=byId.get(R.reference_id);
+const e=id=>document.getElementById(id),esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),fmt=(v,d=2)=>v==null?'—':Number(v).toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
+const title=s=>String(s).replaceAll('_',' '),seasonName=s=>s.plan.cycle.map((_,i,a)=>title(a[(i+s.plan.phase)%a.length])).join(' → '),water=s=>s.plan.alpha===1?'rainfed':'irrigate above '+fmt(s.plan.alpha*100,0)+'% water depletion';
+const label=s=>seasonName(s)+' | '+({none:'no cover crop',early_rye:'interseeded rye',postharvest_rye:'postharvest rye'}[s.plan.cover]||title(s.plan.cover))+' | '+(s.plan.tillage==='no_till'?'no-till':title(s.plan.tillage))+' | '+water(s);
+const table=(heads,rows)=>'<table><thead><tr>'+heads.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+e('decision').textContent=R.feasible_count?R.feasible_count+' of '+all.length+' plans pass the active scenario constraints. '+R.eligible_pareto_ids.length+' remain on the eligible trade-off frontier.': 'None of the '+all.length+' evaluated plans passes every active scenario constraint. The comparisons below show where plans improve and which limits they exceed.';
+const latest=R.landcover.samples.at(-1); e('land').textContent='At 41.7000°, −95.8000°, the '+latest.year+' USDA crop map reports '+((R.landcover.legend||{})[latest.class]||("class "+latest.class))+'. The fixed coordinate is a scenario site. The maize–soybean sequence and access to equipment have not been confirmed for a farm there.';
+e('period').textContent='Historical water and soil: '+R.settings.historical.join('–')+'. Historical climate: '+R.settings.climate_baseline_start+'–'+R.settings.historical[1]+'. Projections: '+R.settings.future.join('–')+', SSP2-4.5, '+R.models.length+' climate models.';
+for(const s of all){const o=document.createElement('option');o.value=s.id;o.textContent=label(s);e('selected').add(o)}e('selected').value=R.reference_id;
+function renderStrategyChoices(){
+  if(!R.strategy_choices)return;
+  const profiles=R.water_choices_by_protection_profile||{},selectedProfile=R.settings?.required_water_profile;
+  const definitions=[['water','Water return','water_roi_usd_m3','USD/m³ of irrigation',3],['soil','Soil health','delta_soc_30_mg_c_ha','Mg C/ha over 30 years',2],['climate','Climate resilience','j_clim','relative yield score',3]];
+  const winner=(id,metric,unit,precision)=>{
+    const plan=byId.get(id);
+    if(!plan)return '';
+    return '<button type="button" data-id="'+esc(id)+'">'+esc(label(plan))+'</button><p>'+fmt(plan[metric],precision)+' '+unit+'</p>';
+  };
+  e('strategy').innerHTML=definitions.map(([key,heading,metric,unit,precision])=>{
+    const id=R.strategy_choices[key];
+    let content=winner(id,metric,unit,precision);
+    if(!content){
+      if(key==='water'&&!selectedProfile)content='<p>Select a water protection profile to see which plan earns the most additional margin per cubic metre.</p>';
+      else if(key==='water')content='<p>No eligible irrigated plan earns a positive additional margin per cubic metre under the selected profile.</p>';
+      else content='<p>No plan qualifies for this strategy under the active constraints.</p>';
+    }
+    if(key==='water'&&Object.keys(profiles).length){
+      const names=Object.keys(profiles);
+      content+='<label for="water-profile">Water protection profile</label><select id="water-profile"><option value="">Choose a profile</option>'+names.map(n=>'<option value="'+esc(n)+'"'+(n===selectedProfile?' selected':'')+'>'+esc(n)+'</option>').join('')+'</select><div id="profile-choice" aria-live="polite"></div>';
+    }
+    return '<article><h3>'+heading+'</h3>'+content+'</article>';
+  }).join('');
+  const select=e('water-profile');
+  if(select){
+    const show=()=>{
+      const match=profiles[select.value];
+      const profile=(R.settings?.management_profiles||[]).find(p=>p.name===select.value);
+      const limits=profile?'Maximum yield loss '+fmt(100*profile.max_yield_loss,0)+'%. Minimum water stress coefficient '+fmt(profile.min_ks,2)+'. ':'';
+      e('profile-choice').innerHTML=match?'<p class="sub">'+limits+fmt(match.eligible_count,0)+(match.eligible_count===1?' plan passes':' plans pass')+' the profile and the active constraints.</p>'+(winner(match.positive_roi_winner,'water_roi_usd_m3','USD/m³ of irrigation',3)||'<p>No eligible irrigated plan has a positive return.</p>'):'';
+    };
+    select.addEventListener('change',show);show();
+  }
+}
+renderStrategyChoices();
+const constraintCounts=Object.entries(R.constraint_summary||{}).filter(([,v])=>v.failed_plans>0).sort((a,b)=>b[1].failed_plans-a[1].failed_plans);
+if(constraintCounts.length){
+  const rows=constraintCounts.map(([reason,v])=>[esc(reason),fmt(v.failed_plans,0),fmt(v.only_failed_constraint,0)]);
+  e('constraint-summary').innerHTML='<details'+(R.feasible_count?'':' open')+'><summary>Which constraints ruled plans out?</summary><div class="scroll">'+table(['Constraint','Plans failing','Only failed constraint'],rows)+'</div><p class="sub">A plan can exceed more than one limit.</p></details>';
+}
+function detail(){const s=byId.get(e('selected').value),m=s.by_initialization[Object.keys(s.by_initialization)[0]],soil=m.soil.historical;
+const metrics=[['Operating margin','margin_usd_ha_year','USD/ha/year',0],['Delivered irrigation','water_m3_ha_year','m³/ha/year',0],['Soil carbon change','delta_soc_30_mg_c_ha','Mg C/ha over 30 years',2],['Climate resilience','j_clim','relative yield score',3]];
+const metric=metrics.map(([n,k,u,d])=>'<div class="metric">'+n+'<b>'+fmt(s[k],d)+'</b><small>'+u+'</small><small>Difference from reference: '+fmt(s.against_reference[k],d)+'</small></div>').join('');
+const outcome=s.failed_constraints.length?'<p class="notice">'+esc(s.failed_constraints.join('. '))+'.</p>':'<p>Passes the active numerical constraints.</p>';
+const modelData=[['Historical',fmt(m.climate.baseline.score,3),fmt(m.climate.baseline.failure_rate*100,1)+'%',soil.violation_count+' / '+soil.years,fmt(soil.delta_soc_30_mg_c_ha)],...Object.entries(m.climate.models).map(([k,c])=>[esc(k),fmt(c.score,3),fmt(c.failure_rate*100,1)+'%',m.soil[k].violation_count+' / '+m.soil[k].years,fmt(m.soil[k].delta_soc_30_mg_c_ha)])];
+e('detail').innerHTML='<div class="grid">'+metric+'</div>'+outcome+'<p><b>Additional irrigation margin per m³</b> '+(s.water_roi_usd_m3==null?'Undefined for zero irrigation.':fmt(s.water_roi_usd_m3,3)+' USD/m³ against its own rainfed counterpart.')+'</p><p><b>Erosion</b> '+s.historical_erosion_violations+' of '+soil.years+' historical years above tolerance. Highest annual loss was '+fmt(s.historical_max_a_over_t)+' × tolerance.</p><p><b>Structural climate score under rainfed management</b> '+fmt(s.rainfed_j_clim,3)+'.</p><p><b>Operations requiring local confirmation</b> '+esc(s.required_unconfirmed_operations.map(title).join(', ')||'None')+'.</p>'+ (s.evidence_limits.length?'<p>'+esc(s.evidence_limits.join('. '))+'.</p>':'')+'<details><summary>Climate members, carbon and risk thresholds</summary><div class="scroll">'+table(['Forcing','Climate score','Failed seasons','Erosion exceedances','30-year ΔSOC'],modelData)+'</div><p>Member details use the '+esc(Object.keys(s.by_initialization)[0])+' initial condition. The headline scores use conservative values across initial conditions. Future soil change covers 2040–2069. Future erosion checks include 2070.</p><p>Historical water profiles: '+Object.entries(m.water_constraints.profiles).map(([k,v])=>esc(k)+' '+(v?'passed':'failed')).join(' · ')+'.</p></details>'}
+function visiblePlans(){
+  const filter=e('filter').value;
+  if(filter==='eligible')return all.filter(s=>s.constraint_pass);
+  if(filter==='pareto'||filter==='diagnostic'){
+    const ids=new Set(R[filter==='pareto'?'eligible_pareto_ids':'diagnostic_pareto_ids']||[]);
+    return all.filter(s=>ids.has(s.id));
+  }
+  return [...all];
+}
+function options(){const items=visiblePlans(),k=e('order').value;
+items.sort((a,b)=>(b[k]??-Infinity)-(a[k]??-Infinity));e('candidates').innerHTML=items.length?table(['Rotation and management','Margin (USD/ha/yr)','Irrigation (m³/ha/yr)','Return (USD/m³)','30-year ΔSOC (Mg C/ha)','Climate score','Constraints'],items.map(s=>['<button type="button" data-id="'+esc(s.id)+'">'+esc(label(s))+'</button>',fmt(s.margin_usd_ha_year,0),fmt(s.water_m3_ha_year,0),fmt(s.water_roi_usd_m3,3),fmt(s.delta_soc_30_mg_c_ha),fmt(s.j_clim,3),s.constraint_pass?'Pass':'Exceeded'])):'<p>No plan in this view.</p>'}
+
+const plotMetrics={
+  water_m3_ha_year:['Annual irrigation','m³/ha/yr',0],
+  margin_usd_ha_year:['Operating margin','USD/ha/yr',0],
+  delta_soc_30_mg_c_ha:['30-year soil carbon change','Mg C/ha',2],
+  j_clim:['Climate resilience','relative yield score',3],
+  water_roi_usd_m3:['Additional margin per m³','USD/m³',3]
+};
+const axisName=key=>plotMetrics[key][0]+' ('+plotMetrics[key][1]+')';
+let plotPoints=[],plotWidth=0,plotHeight=0,previousAxes=['water_m3_ha_year','margin_usd_ha_year'];
+let nearPlans=[];
+function axisTicks(values,target){
+  let low=Math.min(...values),high=Math.max(...values);
+  if(low===high){const gap=Math.abs(low)*.1||1; low-=gap;high+=gap}
+  const rough=(high-low)/(target-1),magnitude=10**Math.floor(Math.log10(rough)),ratio=rough/magnitude;
+  const step=(ratio<=1?1:ratio<=2?2:ratio<=5?5:10)*magnitude;
+  low=Math.floor(low/step)*step;high=Math.ceil(high/step)*step;
+  const count=Math.round((high-low)/step)+1;
+  return {low,high,values:Array.from({length:count},(_,i)=>low+i*step),digits:Math.max(0,-Math.floor(Math.log10(step)))};
+}
+function readPoint(s){
+  const target=e('plot-info');
+  const display=[s?.id||'',...previousAxes].join('|');if(target.dataset.display===display)return;target.dataset.display=display;
+  if(!s){target.textContent='Select a marker to inspect a plan. The table below offers the same measures.';return}
+  const metrics=previousAxes.map(key=>plotMetrics[key][0]+' '+fmt(s[key],plotMetrics[key][2])+' '+plotMetrics[key][1]);
+  target.innerHTML='<strong>'+esc(label(s))+'</strong>'+esc(metrics.join(' · ')+' · '+(s.constraint_pass?'Passes constraints':'Exceeds constraints')+(s.id===R.reference_id?' · Reference':''));
+}
+function drawPlot(){
+  const svg=e('plot'),wrap=e('plot-wrap'),items=visiblePlans();
+  const x=e('plot-x').value,y=e('plot-y').value;
+  if(!plotMetrics[x]||!plotMetrics[y])return;
+  previousAxes=[x,y];nearPlans=[];e('plot-ties').replaceChildren();
+  const valid=items.filter(s=>Number.isFinite(s[x])&&Number.isFinite(s[y]));
+  const w=Math.max(240,Math.round(wrap.getBoundingClientRect().width||700)),h=w<480?285:345;
+  plotWidth=w;plotHeight=h;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+  const title='<title id="plot-title">'+esc(axisName(x)+' versus '+axisName(y))+'</title>';
+  const desc='<desc id="plot-description">Each marker is one candidate. The reference uses a diamond. The candidate table provides all values and plan controls.</desc>';
+  const n=valid.length,missing=items.length-n;
+  const absentReference=ref&&items.includes(ref)&&!valid.includes(ref);
+  e('plot-count').textContent=`${n} of ${items.length} plans in the current table view have both values.`+(missing?' Undefined values are omitted.':'')+(absentReference?' The rainfed reference has no return per cubic metre.':'');
+  if(!n){plotPoints=[];svg.innerHTML=title+desc+`<text text-anchor="middle" x="${w/2}" y="${h/2}">No plans with both values in this view.</text>`;readPoint(null);return}
+  const gx=axisTicks(valid.map(s=>s[x]),w<480?4:7),gy=axisTicks(valid.map(s=>s[y]),5);
+  const left=42+Math.max(...gy.values.map(v=>fmt(v,gy.digits).length))*6,right=w-14,top=16,bottom=h-55;
+  const posX=v=>left+6+(v-gx.low)/(gx.high-gx.low)*(right-left-12);
+  const posY=v=>bottom-6-(v-gy.low)/(gy.high-gy.low)*(bottom-top-12);
+  const gridx=gx.values.map(v=>`<path d="M${posX(v)},${top} V${bottom}" stroke="#e2e8e1"/><text x="${posX(v)}" y="${bottom+19}" text-anchor="middle">${fmt(v,gx.digits)}</text>`).join('');
+  const gridy=gy.values.map(v=>`<path d="M${left},${posY(v)} H${right}" stroke="#e2e8e1"/><text x="${left-5}" y="${posY(v)+4}" text-anchor="end">${fmt(v,gy.digits)}</text>`).join('');
+  const axes=`<path d="M${left},${top} V${bottom} H${right}" fill="none" stroke="#738479"/><text class="axis-name" x="${(left+right)/2}" y="${h-9}" text-anchor="middle">${esc(axisName(x))}</text><text class="axis-name" transform="translate(14,${(top+bottom)/2}) rotate(-90)" text-anchor="middle">${esc(axisName(y))}</text>`;
+  plotPoints=valid.map(plan=>({plan,x:posX(plan[x]),y:posY(plan[y])}));
+  const marker=({plan,x,y})=>plan.id===R.reference_id?`<path d="M${x},${y-6} l6,6 -6,6 -6,-6 z" stroke="#684215" fill="#ba732b"/>`:`<circle cx="${x}" cy="${y}" r="3.8" stroke="${plan.constraint_pass?'#1c5c3f':'#656b73'}" fill="${plan.constraint_pass?'#216a46':'none'}" opacity=".70"/>`;
+  const ordinary=plotPoints.filter(p=>p.plan.id!==R.reference_id),reference=plotPoints.find(p=>p.plan.id===R.reference_id),selected=plotPoints.find(p=>p.plan.id===e('selected').value);
+  svg.innerHTML=title+desc+gridx+gridy+axes+ordinary.map(marker).join('')+(reference?marker(reference):'')+(selected?`<circle cx="${selected.x}" cy="${selected.y}" r="8.5" fill="none" stroke="#2456a2" stroke-width="2"/>`:'');
+  readPoint(selected?.plan);
+}
+function nearby(ev){
+  const box=e('plot').getBoundingClientRect();if(!box.width||!plotPoints.length)return [];
+  const x=(ev.clientX-box.left)*plotWidth/box.width,y=(ev.clientY-box.top)*plotHeight/box.height;
+  const distances=plotPoints.map(p=>({p,d:Math.hypot(x-p.x,y-p.y)})).sort((a,b)=>a.d-b.d);
+  if(distances[0].d>13)return [];
+  const closest=distances[0].p;
+  return distances.filter(({p})=>Math.hypot(p.x-closest.x,p.y-closest.y)<=4).map(({p})=>p.plan);
+}
+function selectChartPoint(id){if(!byId.has(id))return;e('selected').value=id;detail();drawPlot()}
+function showCoincident(items,id){
+  if(items.length<2)return;
+  nearPlans=items;
+  e('plot-ties').innerHTML='<label for="plot-overlap">Choose among '+items.length+' overlapping plans</label><br><select id="plot-overlap">'+items.map(s=>'<option value="'+esc(s.id)+'"'+(s.id===id?' selected':'')+'>'+esc(label(s))+'</option>').join('')+'</select>';
+  e('plot-overlap').addEventListener('change',ev=>{const chosen=ev.target.value,group=nearPlans;selectChartPoint(chosen);showCoincident(group,chosen)});
+}
+for(const [id,value] of [['plot-x',previousAxes[0]],['plot-y',previousAxes[1]]]){
+  const axis=e(id);
+  for(const key of Object.keys(plotMetrics)){const o=document.createElement('option');o.value=key;o.textContent=plotMetrics[key][0];axis.add(o)}
+  axis.value=value;
+  axis.addEventListener('change',()=>{const other=e(id==='plot-x'?'plot-y':'plot-x');if(axis.value===other.value)other.value=previousAxes[id==='plot-x'?0:1];drawPlot()});
+}
+e('plot').addEventListener('pointermove',ev=>{if(ev.pointerType==='touch')return;const group=nearby(ev);if(group.length)readPoint(group[0])});
+e('plot').addEventListener('pointerleave',()=>readPoint(plotPoints.find(p=>p.plan.id===e('selected').value)?.plan));
+e('plot').addEventListener('click',ev=>{const group=nearby(ev);if(group.length){const id=group[0].id;selectChartPoint(id);showCoincident(group,id)}});
+if(typeof ResizeObserver!=='undefined'){
+  new ResizeObserver(()=>{const w=Math.round(e('plot-wrap').getBoundingClientRect().width);if(w&&w!==plotWidth)drawPlot()}).observe(e('plot-wrap'));
+}
+e('evidence').innerHTML='<p>SSURGO dominant component: '+esc(R.soil_site.name)+'. Slope '+R.soil_site.slope_pct+'%, representative slope length '+R.soil_site.slope_length_m+' m. Annual sheet and rill erosion tolerance '+fmt(R.soil_site.t_mg_ha_yr)+' Mg/ha.</p><p>Independent county rainfed yield check: '+Object.entries(R.county_validation).map(([crop,v])=>esc(crop)+' RMSE '+fmt(v.rmse_bu_acre,1)+' bu/ac ('+v.n+' years), relative bias '+fmt(v.relative_bias*100,1)+'%').join('; ')+'. County means do not establish field accuracy.</p>';
+const audit=R.physical_audit;
+if(audit){const evidence=document.createElement('p');evidence.textContent=audit.checked_season_records.toLocaleString('en-US')+' annual records passed the chronology, water and carbon balance checks.';e('evidence').append(evidence)}
+function choosePlan(ev){const id=ev.target.closest('button[data-id]')?.dataset.id;if(byId.has(id)){selectChartPoint(id);e('selected').scrollIntoView({behavior:'smooth'})}}
+e('selected').addEventListener('change',()=>{detail();drawPlot()});e('filter').addEventListener('change',()=>{options();drawPlot()});e('order').addEventListener('change',options);e('candidates').addEventListener('click',choosePlan);e('strategy').addEventListener('click',choosePlan);detail();options();drawPlot();
+</script></body></html>

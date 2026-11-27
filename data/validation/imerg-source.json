@@ -1,0 +1,59 @@
+{
+  "service": "https://climateserv.servirglobal.net/develop-api",
+  "product": "NASA IMERG V07 Late daily precipitation, datatype 226",
+  "units": "mm/day",
+  "site_lat_lon": [
+    41.7,
+    -95.8
+  ],
+  "footprint_west_south_east_north": [
+    -95.8999,
+    41.6001,
+    -95.7001,
+    41.7999
+  ],
+  "footprint_aggregation": "Arithmetic mean across the central four nominal 0.1-degree cells",
+  "subsets": [
+    {
+      "start_year": 2001,
+      "end_year": 2005,
+      "valid_days": 1826,
+      "request": "https://climateserv.servirglobal.net/api/submitDataRequest/?datatype=226&begintime=01%2F01%2F2001&endtime=12%2F31%2F2005&intervaltype=0&operationtype=5&geometry=%7B%22type%22%3A+%22Polygon%22%2C+%22coordinates%22%3A+%5B%5B%5B-95.8999%2C+41.6001%5D%2C+%5B-95.7001%2C+41.6001%5D%2C+%5B-95.7001%2C+41.7999%5D%2C+%5B-95.8999%2C+41.7999%5D%2C+%5B-95.8999%2C+41.6001%5D%5D%5D%7D",
+      "job_id": "ea0610eb-8928-490e-bb2c-a0cf74645a04",
+      "cached_json_sha256": "f7908c4452808232ab002a99ee0c5482149e6c4764d72d53f5aaa567f6b50eee"
+    },
+    {
+      "start_year": 2006,
+      "end_year": 2010,
+      "valid_days": 1826,
+      "request": "https://climateserv.servirglobal.net/api/submitDataRequest/?datatype=226&begintime=01%2F01%2F2006&endtime=12%2F31%2F2010&intervaltype=0&operationtype=5&geometry=%7B%22type%22%3A+%22Polygon%22%2C+%22coordinates%22%3A+%5B%5B%5B-95.8999%2C+41.6001%5D%2C+%5B-95.7001%2C+41.6001%5D%2C+%5B-95.7001%2C+41.7999%5D%2C+%5B-95.8999%2C+41.7999%5D%2C+%5B-95.8999%2C+41.6001%5D%5D%5D%7D",
+      "job_id": "093e0ee1-a9c9-4426-bb5f-6f45b628449b",
+      "cached_json_sha256": "2c013c2d6327ae67b1a9478f079433b272f8c3459b8586f7dc753695f42289d8"
+    },
+    {
+      "start_year": 2011,
+      "end_year": 2015,
+      "valid_days": 1819,
+      "request": "https://climateserv.servirglobal.net/api/submitDataRequest/?datatype=226&begintime=01%2F01%2F2011&endtime=12%2F31%2F2015&intervaltype=0&operationtype=5&geometry=%7B%22type%22%3A+%22Polygon%22%2C+%22coordinates%22%3A+%5B%5B%5B-95.8999%2C+41.6001%5D%2C+%5B-95.7001%2C+41.6001%5D%2C+%5B-95.7001%2C+41.7999%5D%2C+%5B-95.8999%2C+41.7999%5D%2C+%5B-95.8999%2C+41.6001%5D%5D%5D%7D",
+      "job_id": "e0c36d65-1ce3-4c5f-a7a0-81736fa0fd5a",
+      "cached_json_sha256": "5cb029d718b97da022bcc130afd39a146906e182f6e76f8d128e86f793fb185c"
+    },
+    {
+      "start_year": 2016,
+      "end_year": 2020,
+      "valid_days": 1827,
+      "request": "https://climateserv.servirglobal.net/api/submitDataRequest/?datatype=226&begintime=01%2F01%2F2016&endtime=12%2F31%2F2020&intervaltype=0&operationtype=5&geometry=%7B%22type%22%3A+%22Polygon%22%2C+%22coordinates%22%3A+%5B%5B%5B-95.8999%2C+41.6001%5D%2C+%5B-95.7001%2C+41.6001%5D%2C+%5B-95.7001%2C+41.7999%5D%2C+%5B-95.8999%2C+41.7999%5D%2C+%5B-95.8999%2C+41.6001%5D%5D%5D%7D",
+      "job_id": "3c2f51d2-98be-4e26-b518-a65006d259ed",
+      "cached_json_sha256": "c3374380c0cc3ab13801798ba3dd5a5374eaa70f4688529158d3abed13ae5a17"
+    },
+    {
+      "start_year": 2021,
+      "end_year": 2025,
+      "valid_days": 1793,
+      "request": "https://climateserv.servirglobal.net/api/submitDataRequest/?datatype=226&begintime=01%2F01%2F2021&endtime=12%2F31%2F2025&intervaltype=0&operationtype=5&geometry=%7B%22type%22%3A+%22Polygon%22%2C+%22coordinates%22%3A+%5B%5B%5B-95.8999%2C+41.6001%5D%2C+%5B-95.7001%2C+41.6001%5D%2C+%5B-95.7001%2C+41.7999%5D%2C+%5B-95.8999%2C+41.7999%5D%2C+%5B-95.8999%2C+41.6001%5D%5D%5D%7D",
+      "job_id": "fb6b2d9e-f208-47bf-b8d5-acdadcb2369a",
+      "cached_json_sha256": "675281849e21a1fbbd1d487081e729d919b97986c3ced3f2d46f625051eb9cb6"
+    }
+  ],
+  "csv_gz_sha256": "b7dc567aaacb9ce9fead18adc44aa27b57f3dfdd13c9174ebd6abf00c7163d1d"
+}

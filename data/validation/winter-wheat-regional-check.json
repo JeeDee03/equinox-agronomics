@@ -1,0 +1,113 @@
+{
+  "sources": {
+    "nass_bulletin": "https://www.nass.usda.gov/Statistics_by_State/Iowa/Publications/Annual_Statistical_Bulletin/2019-Iowa-Ag-Statistics-Bulletin.pdf",
+    "isu_trials": "https://crops.extension.iastate.edu/post/winter-wheat-variety-trials-2024-and-2025",
+    "cultivar": "https://doi.org/10.1016/S0168-1923(02)00228-9"
+  },
+  "status": "External regional plausibility comparisons; fixed point and no local wheat cultivar validation.",
+  "plan": "Rainfed soybean followed by winter wheat, no-till, no cover. The same common prehistory conditions each predecessor.",
+  "calibration": "No USDA state wheat yields or ISU trial outcomes used to fit parameters.",
+  "regional_mean_bias_bu_ac": -2.7250369879080423,
+  "regional_rmse_bu_ac": 7.7019473546074595,
+  "n_state_years": 5,
+  "state_scope": "USDA Iowa all-wheat per harvested acre, statewide footprint.",
+  "unharvested_trial": "Kanawha 2025 had no harvest after lodging. This is an observed reported failure; modeled site is different and has no lodging model.",
+  "observed_harvest_scope": "Comparison to actual harvest operations in northern Iowa; these are neither observed maturity dates nor the reference field.",
+  "rows": [
+    {
+      "harvest_year": 2014,
+      "modeled_sowing": "2013-10-08",
+      "modeled_harvest": "2014-07-04",
+      "modeled_anthesis": "2014-05-27",
+      "modeled_market_bu_ac": 45.14511962939043,
+      "state_wheat_yield_bu_ac": 49.0,
+      "regional_trials": []
+    },
+    {
+      "harvest_year": 2015,
+      "modeled_sowing": "2014-10-10",
+      "modeled_harvest": "2015-07-03",
+      "modeled_anthesis": "2015-05-24",
+      "modeled_market_bu_ac": 58.820040163199394,
+      "state_wheat_yield_bu_ac": 52.0,
+      "regional_trials": []
+    },
+    {
+      "harvest_year": 2016,
+      "modeled_sowing": "2015-10-03",
+      "modeled_harvest": "2016-06-30",
+      "modeled_anthesis": "2016-05-23",
+      "modeled_market_bu_ac": 60.87959719294946,
+      "state_wheat_yield_bu_ac": 63.0,
+      "regional_trials": []
+    },
+    {
+      "harvest_year": 2017,
+      "modeled_sowing": "2016-10-08",
+      "modeled_harvest": "2017-07-01",
+      "modeled_anthesis": "2017-05-21",
+      "modeled_market_bu_ac": 68.70358044954502,
+      "state_wheat_yield_bu_ac": 68.0,
+      "regional_trials": []
+    },
+    {
+      "harvest_year": 2018,
+      "modeled_sowing": "2017-10-11",
+      "modeled_harvest": "2018-07-04",
+      "modeled_anthesis": "2018-05-27",
+      "modeled_market_bu_ac": 42.82647762537549,
+      "state_wheat_yield_bu_ac": 58.0,
+      "regional_trials": []
+    },
+    {
+      "harvest_year": 2024,
+      "modeled_sowing": "2023-10-09",
+      "modeled_harvest": "2024-06-25",
+      "modeled_anthesis": "2024-05-16",
+      "modeled_market_bu_ac": 57.152528046256734,
+      "state_wheat_yield_bu_ac": null,
+      "regional_trials": [
+        {
+          "site": "Kanawha",
+          "actual_harvest": "2024-07-16",
+          "harvest_difference_days": -21,
+          "observed_variety_range_bu_ac": [
+            94.8,
+            121.9
+          ],
+          "inside_yield_range": false
+        },
+        {
+          "site": "Nashua",
+          "actual_harvest": "2024-07-18",
+          "harvest_difference_days": -23,
+          "observed_variety_range_bu_ac": [
+            67.0,
+            93.4
+          ],
+          "inside_yield_range": false
+        }
+      ]
+    },
+    {
+      "harvest_year": 2025,
+      "modeled_sowing": "2024-10-16",
+      "modeled_harvest": "2025-06-29",
+      "modeled_anthesis": "2025-05-16",
+      "modeled_market_bu_ac": 51.5590515059937,
+      "state_wheat_yield_bu_ac": null,
+      "regional_trials": [
+        {
+          "site": "Nashua",
+          "actual_harvest": "2025-07-21",
+          "harvest_difference_days": -22,
+          "observed_variety_range_bu_ac": [
+            31.4,
+            55.3
+          ],
+          "inside_yield_range": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<Obj><Science>20021206</Science>
+<Lst><Name>CLIMATE_EI_CHOICE</Name><Data>'CLIMATE&und;EI&und;CHOICE&und;R&und;RATIO'</Data></Lst>
+<Lst><Name>RUNOFF_RAINFALL_CHOICE</Name><Data>'RUNOFF&und;RAINFALL&und;CHOICE&und;10&und;YR&und;24&und;HR'</Data></Lst>
+<Flt><Name>R_FACTOR</Name><Fn>FN_R_FACTOR</Fn><Data>147.331</Data><Unit>U_ENGLISH_EROS_ANNUAL</Unit></Flt>
+<ObR><Name>EI_PTR</Name><Data>'US&und;087'</Data><Type>EI</Type></ObR>
+<Flt><Name>TEMP</Name><Dims>MONTHS</Dims><Data>
+-7.2043 -4.1246 2.4664 10.3482 16.634 21.7852 24.2795 22.5979 17.8025 11.2853
+3.1074 -4.8993</Data><Unit>U_DEGREE_C</Unit><Var>interval</Var></Flt>
+<Flt><Name>EROS_DENSITY_MONTHLY</Name><Dims>MONTHS</Dims><Fn>FN_EROS_DENSITY_MONTHLY</Fn><Data>
+0.25 0.39 1.54 2.69 4.58 7 9.4 7.39 4.97 2.78
+1.61 0.58</Data><Unit>U_ENGLISH_EROS_PER_INCH</Unit><Var>interval</Var></Flt>
+<Flt><Name>PRECIP</Name><Dims>MONTHS</Dims><Data>
+17.4141 20.1268 54.6394 72.1784 108.473 109.526 88.3416 88.0981 94.1052 61.1961
+33.7993 25.0145</Data><Unit>U_MM</Unit><Var>interval</Var></Flt>
+<Flt><Name>10_YR_24_HR_PPT</Name><Data>4.6</Data><Unit>U_INCH</Unit></Flt></Obj>

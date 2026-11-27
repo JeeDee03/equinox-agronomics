@@ -1,0 +1,2163 @@
+{
+  "model": "GISS-E2-1-G",
+  "id": "giss_e2_1_g",
+  "realization": "r1i1p1f2",
+  "scenario": "ssp245",
+  "tcr_K": 1.8,
+  "time_standard": "native nominal model days (UTC fields)",
+  "native_calendar": "365_day",
+  "grid_center_lat_lon": [
+    41.625,
+    -95.875
+  ],
+  "requested_lat_lon": [
+    41.7,
+    -95.8
+  ],
+  "file": "giss_e2_1_g-ssp245.csv.gz",
+  "sha256": "37c011e31dbad663ccefef7dd8d36aaffb23faf1d979fcb0f96d18742db42948",
+  "days": 16802,
+  "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2036,
+    2037,
+    2038,
+    2039,
+    2040,
+    2041,
+    2042,
+    2043,
+    2044,
+    2045,
+    2046,
+    2047,
+    2048,
+    2049,
+    2050,
+    2051,
+    2052,
+    2053,
+    2054,
+    2055,
+    2056,
+    2057,
+    2058,
+    2059,
+    2060,
+    2061,
+    2062,
+    2063,
+    2064,
+    2065,
+    2066,
+    2067,
+    2068,
+    2069,
+    2070
+  ],
+  "point_api": {
+    "url": "https://power.larc.nasa.gov/api/projection/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CRH2M%2CALLSKY_SFC_SW_DWN%2CWS10M%2CT2M&community=AG&longitude=-95.8&latitude=41.7&start=20150101&end=20701231&format=JSON&time-standard=UTC&model=giss_e2_1_g&scenario=ssp245",
+    "sha256": "343bae38f01bfea240f0e03a93404e66d203713bbec5ad3e01fef2e4bc98f430"
+  },
+  "carbon_dioxide_source": "AquaCrop-OSPy 3.1.0 data/co2/CO2_SSP2-4.5.txt, Meinshausen et al. 2020",
+  "native_point_sources": [
+    {
+      "year": 2015,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2015_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2015-12-07T00%3A00%3A00Z&time_end=2015-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "685f3e6e49a0661145f75407157d7c92017c8ef7cb3767bb1629aebe99f5fe0c",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2015,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2015_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2015-12-07T00%3A00%3A00Z&time_end=2015-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "24afd58c8f05a2d1c8963cbd040f1555135f844be306d4dd93b33712de0c6e9b",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2015,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2015_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2015-12-07T00%3A00%3A00Z&time_end=2015-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7a9f8a19227e806b3e5b4d5ee72dc9b8ae598150954a892fa9a74b4a15ba2e9b",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2015,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2015_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2015-12-07T00%3A00%3A00Z&time_end=2015-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c60157ed09399dedd4987fed1eecacc8ecfd318521ca0b5ff20490b2beeec317",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2015,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2015_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2015-12-07T00%3A00%3A00Z&time_end=2015-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a706be6d846322091389504c0fd10832e0721222abf48a554afea9834fbb7c7b",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2015,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2015_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2015-01-01T00%3A00%3A00Z&time_end=2015-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c6b1ba3894772715b0763f3b8c18fe87c979d40c95dbb66440c44d422bca0c9e",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2016,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2016_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2016-01-01T00%3A00%3A00Z&time_end=2016-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "aa9a40f17fdcebb89bc091142f944ad41ab765500e9f34f5e09700a0b5d0e172",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2017,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2017_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2017-12-20T00%3A00%3A00Z&time_end=2017-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "bb186882314ad1e68a9f51db350dd7309d8d049f7b5526b57b1e05739d9f1b21",
+      "rows": 12,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2017,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2017_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2017-12-20T00%3A00%3A00Z&time_end=2017-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "69b1edc11e760fd8f573bf4aa78ea871316b2f5ee427c513e32e3f6a5061b0b6",
+      "rows": 12,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2017,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2017_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2017-12-20T00%3A00%3A00Z&time_end=2017-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7c04af7021d40bb897d1b2110cf74944b4175671fef883f63721a5a3844a8dea",
+      "rows": 12,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2017,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2017_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2017-12-20T00%3A00%3A00Z&time_end=2017-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "dd95b3371adcf08f575eafdbf716721b434725dbed4a4568413bde52fd0f89b8",
+      "rows": 12,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2017,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2017_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2017-12-20T00%3A00%3A00Z&time_end=2017-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9d39ce26319cec7be25bc0e42b30ae2e82b0986f5133f15612944e501ac88270",
+      "rows": 12,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2017,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2017_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2017-01-01T00%3A00%3A00Z&time_end=2017-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b1a9d10b3eced48ee4c12efd838f4795dc481a740281c38dd4f4a1b350ddaa45",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2018,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2018_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2018-12-27T00%3A00%3A00Z&time_end=2018-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3b05e1c734d938893b3c8ba25687269eac07587179eb2015157e633a3eed062b",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2018,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2018_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2018-12-27T00%3A00%3A00Z&time_end=2018-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8b82e7cff024cce383b382b9dc568796b686448f54a657234484abe9b74dd3e4",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2018,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2018_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2018-12-27T00%3A00%3A00Z&time_end=2018-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e5855ee8e03f92f8689b690416cc97e01ad2f7bdb03b43664ce56d4ce9b5ab10",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2018,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2018_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2018-12-27T00%3A00%3A00Z&time_end=2018-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b5ab501e379ef715456d00c46e0a9874119b33adc367be9fdcf786d3d45c9cc5",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2018,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2018_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2018-12-27T00%3A00%3A00Z&time_end=2018-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "19e786313604d4dfb4d59eab3e87ed1a471cb785e41f69f2fdbabae40180f9af",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2018,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2018_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2018-01-01T00%3A00%3A00Z&time_end=2018-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "265d4124a0a4170d7c534e4a75ec35ad10e6f2de3faebd6693cd9e9253172376",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2019,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2019_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2019-12-03T00%3A00%3A00Z&time_end=2019-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "caaeeb394c73e3fcbff2c1eabb6d82cfb0e540041382ecd918ab733ce7bc4443",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2019,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2019_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2019-12-03T00%3A00%3A00Z&time_end=2019-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "302c4ad67a7065c8361db57473d8f7a17f27ddfa5a6cb3052d18252843806a06",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2019,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2019_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2019-12-03T00%3A00%3A00Z&time_end=2019-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f89b32dd1724e4f25803bfb3a1d12312a52345f10ace9ea3ae0ff42fa44ae600",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2019,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2019_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2019-12-03T00%3A00%3A00Z&time_end=2019-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7b178c82da45a3585b3a684cd509f309e49a87c873feafe47c452f89a44100d2",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2019,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2019_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2019-12-03T00%3A00%3A00Z&time_end=2019-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "830d87dc59f1f60355cec30a7f5047ea9223702fba3b4439e2709ab36ae61b47",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2019,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2019_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2019-01-01T00%3A00%3A00Z&time_end=2019-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b576e28efce1daa86a0245662c5544b718574585d82b838bd8ffaab8722736e2",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2020,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2020_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2020-12-09T00%3A00%3A00Z&time_end=2020-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2e1efc62b3b11c97ca78a90e773af2b5b3cf39f717083d62a3ba607231e87c12",
+      "rows": 23,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2020,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2020_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2020-12-09T00%3A00%3A00Z&time_end=2020-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c2e367dcde106eb1990604a56cde29caf15c5bb240e1da03482d36edf57e6695",
+      "rows": 23,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2020,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2020_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2020-12-09T00%3A00%3A00Z&time_end=2020-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f07f32d5901db2b906fec9a3a5288a4c850c612a71667394dc76fd9aaa602dc6",
+      "rows": 23,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2020,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2020_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2020-12-09T00%3A00%3A00Z&time_end=2020-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b971d0cd8dd7b0447dcc2fffc822a5f1bb3df7e7cb515457fdaa9f89b5ca9e0f",
+      "rows": 23,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2020,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2020_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2020-12-09T00%3A00%3A00Z&time_end=2020-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8b1dd8568e4f26e7524941466ef1c856ea239e92deb832c3b0a65a52e36055ea",
+      "rows": 23,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2020,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2020_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2020-01-01T00%3A00%3A00Z&time_end=2020-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "903a21234c0c20a57a16931effaa642150a2e62c5518b8c59266db5edec187bb",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2021,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2021_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2021-12-16T00%3A00%3A00Z&time_end=2021-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "543e425d7a0ee08a764c3d0c674f3f5e1a7d51d1bc3eddd608f8a9cf84520854",
+      "rows": 16,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2021,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2021_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2021-12-16T00%3A00%3A00Z&time_end=2021-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3446adffbe4d86da5d521f86144b5b2577629c996a4b6c9f205b1ab19f8b89e1",
+      "rows": 16,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2021,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2021_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2021-12-16T00%3A00%3A00Z&time_end=2021-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2780a2f8bdb9e19781e6eb2f6f4e43484185e0a5766e7e5859d996ce7f8f519f",
+      "rows": 16,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2021,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2021_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2021-12-16T00%3A00%3A00Z&time_end=2021-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "87d95b03590258a111bb63f2fa0b42d019bbbf3a5ce4656f22d7004ac8c1fcc7",
+      "rows": 16,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2021,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2021_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2021-12-16T00%3A00%3A00Z&time_end=2021-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "beb0cbe0c304f88892d0d006707c78f4a59ff574627139eabca340429b23913d",
+      "rows": 16,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2021,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2021_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2021-01-01T00%3A00%3A00Z&time_end=2021-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "41c00b514c7c1af70fc886876dbc29fd314b1bcbca04559901fd772a0444d386",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2022,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2022_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2022-12-23T00%3A00%3A00Z&time_end=2022-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "17c04e66d2c9f65bf2013815034449131ed9e2e1931c124649ad40f1a344de3e",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2022,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2022_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2022-12-23T00%3A00%3A00Z&time_end=2022-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f91fd611250a134773ff15385755eb0631a86d33aa358eb6a2c2cc17df5246d6",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2022,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2022_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2022-12-23T00%3A00%3A00Z&time_end=2022-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "21429d6a335cbec7695de0eb83e977521324959eb5fa23c88f2186e95931f6de",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2022,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2022_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2022-12-23T00%3A00%3A00Z&time_end=2022-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "863fedb7a2f04884992414bbee7a88aea0c1a3f801f678bf0edf3738814c2b33",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2022,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2022_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2022-12-23T00%3A00%3A00Z&time_end=2022-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e5bab32508db59ca8b0d7a0ca52601a49de05855eccc96703e69231b7a81439f",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2022,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2022_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2022-01-01T00%3A00%3A00Z&time_end=2022-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "cd9bbe4185e051807ef9c3089304a7ea237de04443e1b8e6ab67be5307800daa",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2023,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2023_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2023-12-30T00%3A00%3A00Z&time_end=2023-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "07e3e5c203c9869a8826ad3d7b7e2189aaa7d44b8ad6c0c428859ca4542af834",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2023,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2023_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2023-12-30T00%3A00%3A00Z&time_end=2023-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7ca15999138e85c83b326abbf72c423156fff2df4eb8a21a96f1f976f526d44e",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2023,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2023_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2023-12-30T00%3A00%3A00Z&time_end=2023-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7875dc224d03dd48587d22fd2036d2d2a396eb0ec64d4159e8197578b203a009",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2023,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2023_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2023-12-30T00%3A00%3A00Z&time_end=2023-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2f54111b7e0cc75e0426411fa7851adfb0f97b426710c727d8f18751286f567a",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2023,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2023_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2023-12-30T00%3A00%3A00Z&time_end=2023-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f2989c415540d69294ec20234370f317db1e0b7fa719f8d0c46d0564766eafa7",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2023,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2023_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2023-01-01T00%3A00%3A00Z&time_end=2023-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ba7438c3c2eecf26f56b9a1ce3bdecbc0aa72d61709257674da4ba3be04d437c",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2024,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2024_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2024-12-05T00%3A00%3A00Z&time_end=2024-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "516ab0bb58fe65a8544bf1357d6360c9bf1aaa2a8dd1247ba3525132cab13e7f",
+      "rows": 27,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2024,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2024_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2024-12-05T00%3A00%3A00Z&time_end=2024-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9c6167de8fc90d5f49c73f83459738de0f6797d7e04d4d37e0361ad2a8d8d25b",
+      "rows": 27,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2024,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2024_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2024-12-05T00%3A00%3A00Z&time_end=2024-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0096befff8c4c05cbd6505491bd79e0fda91b4c29e4fdee16d31bee0cfc004bd",
+      "rows": 27,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2024,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2024_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2024-12-05T00%3A00%3A00Z&time_end=2024-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3bb90367e4383e2813c02ac9060d8fe204fbbee28b50f56a6e1ebe39dea8bfc9",
+      "rows": 27,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2024,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2024_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2024-12-05T00%3A00%3A00Z&time_end=2024-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "cee84e633a6f0430fe035c3883ce03e287b7350cebcbeebd2ad80a84053cf7a0",
+      "rows": 27,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2024,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2024_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2024-01-01T00%3A00%3A00Z&time_end=2024-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "567dab3181b406a4103c628b42e199957ce3b8d9b5a6a12761a5d0c93280e1a4",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2025,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2025_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2025-12-12T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2be0f07b64028ef972b8f6c40b2af4b5025fcbd5142dc8ce10893cb751ab194d",
+      "rows": 20,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2025,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2025_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2025-12-12T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5bb74a30d9e3e9224a453f10fd36d5d815783a9359a27c4bcaa5312e156882fe",
+      "rows": 20,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2025,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2025_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2025-12-12T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "82237a37faa93e2888b28b66d2c4d80ea9a664f30326a914a6b055497ed3a615",
+      "rows": 20,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2025,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2025_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2025-12-12T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9f8272732fc6a75aa67bc4c7e28fa764d2699622bb5fc3ed69657de5f2162396",
+      "rows": 20,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2025,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2025_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2025-12-12T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "4f04d29c538a5db4a7b1a269c83088098bf94ff0726f0d98b39c5d47243e44ab",
+      "rows": 20,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2025,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2025_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2025-01-01T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "085677d78baa7efac39d7845e460dc8a39f707ca27c118459a60c2a4beb96973",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2036,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2036_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2036-12-24T00%3A00%3A00Z&time_end=2036-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "cd3c513c7e6c1344ec98a0aa691b09a083f422bc6b921c8d0bfdd8b4322db4f2",
+      "rows": 8,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2036,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2036_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2036-12-24T00%3A00%3A00Z&time_end=2036-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ed5571ac95720859202edd71774cc0c75177fc46b2677b4ff01898d7d0a1120e",
+      "rows": 8,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2036,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2036_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2036-12-24T00%3A00%3A00Z&time_end=2036-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2d6228facd37b0185cdc747e10d42291ccfdab14faaa33c9b39de53b8edf0245",
+      "rows": 8,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2036,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2036_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2036-12-24T00%3A00%3A00Z&time_end=2036-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "347c002d10572fbae948505062ab726944694d628375bcd6f944ffa713b2e7d7",
+      "rows": 8,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2036,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2036_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2036-12-24T00%3A00%3A00Z&time_end=2036-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5ce41fc174538ac6237cd851bbccd3af2a6f3e0dec0ea6eea9881b58ea373ab3",
+      "rows": 8,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2036,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2036_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2036-01-01T00%3A00%3A00Z&time_end=2036-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8679f01267376c0a8663931f3b5ec4fc49204ec1689329c42034cdd851162a69",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2037,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2037_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2037-01-01T00%3A00%3A00Z&time_end=2037-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "4e2dd74a5a76479f050747f0442ad3bcea50c9d5273995acc7a55fecc25da21e",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2038,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2038_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2038-12-07T00%3A00%3A00Z&time_end=2038-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8a9baf7b364c31881be18c76f1b8c8816a5b2dd4165c100644bccb0379812561",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2038,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2038_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2038-12-07T00%3A00%3A00Z&time_end=2038-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "aff9042e3b25eba31427831a618db8562729daab8997c920f8abece04b22d75f",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2038,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2038_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2038-12-07T00%3A00%3A00Z&time_end=2038-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "bda148452d7f29b0183c0d646b20f0a70be9481e80b3f41ef0ebe0df362bd537",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2038,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2038_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2038-12-07T00%3A00%3A00Z&time_end=2038-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c43a9635918825e09e0fcc681b7d58e4e23ac6f0b98468d58bd8203e50326432",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2038,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2038_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2038-12-07T00%3A00%3A00Z&time_end=2038-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c98aef818eac5ebdcebdb83952188abec322a6f18ab84e002c4458dba18a9994",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2038,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2038_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2038-01-01T00%3A00%3A00Z&time_end=2038-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e9b11fd481b536fbf9c9ef9be013cb1fdad74bdb1ee1f49d13c8afd4a7fe24e1",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2039,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2039_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2039-12-14T00%3A00%3A00Z&time_end=2039-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "816a5a6b226b1e445cbb9e1d7f6475ec61a74920f0a2f985041b8ea69ff1faa1",
+      "rows": 18,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2039,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2039_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2039-12-14T00%3A00%3A00Z&time_end=2039-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "75a781a722e6404d9de8aa499db83a2482f0558405c39f7f05c40bed07a19e1d",
+      "rows": 18,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2039,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2039_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2039-12-14T00%3A00%3A00Z&time_end=2039-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "93b4921ef54de6177e76b4f2595ba1818ef41f4e90e882c84e0bfa477e0a73a6",
+      "rows": 18,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2039,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2039_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2039-12-14T00%3A00%3A00Z&time_end=2039-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c1d43ad758ab9eb7dec29725c23bd4721841ae4ebaa31dd0959d7e54fd666014",
+      "rows": 18,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2039,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2039_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2039-12-14T00%3A00%3A00Z&time_end=2039-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ecce42e18fe506bb9500e81d1569c83b087a5ec6c5aaa9964a03ee2de446d8d9",
+      "rows": 18,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2039,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2039_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2039-01-01T00%3A00%3A00Z&time_end=2039-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7991090fe767bdbf5cac25a85dd3b23284a0470f3b469ff16b95c2719bd5dec5",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2040,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2040_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2040-12-20T00%3A00%3A00Z&time_end=2040-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a70c32d24ab8517627f68bdfaa15f5c20fcdd7bf13f52b454f49f9aadd3c292d",
+      "rows": 12,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2040,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2040_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2040-12-20T00%3A00%3A00Z&time_end=2040-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "30beaeee6bb96ff0bc202d7f46e6ff2e45b285d49b45f05934c94bb55751394e",
+      "rows": 12,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2040,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2040_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2040-12-20T00%3A00%3A00Z&time_end=2040-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "281b5036774d828bbc0b5c8fac776bf58259a77bf846b2bb562172ae957c2085",
+      "rows": 12,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2040,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2040_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2040-12-20T00%3A00%3A00Z&time_end=2040-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2da9a3bdb53b789c890f4926af6c7e64c83108ada9813d33be605315d964edfc",
+      "rows": 12,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2040,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2040_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2040-12-20T00%3A00%3A00Z&time_end=2040-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "1178f3f87247458bc602797c2369917cab703a9bb83cf68de10486a0757efbfd",
+      "rows": 12,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2040,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2040_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2040-01-01T00%3A00%3A00Z&time_end=2040-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c9a7432a6bb0d8c6326bf4e980b8536c88f7578f7e15f4b1f490950fa1ab041f",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2041,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2041_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2041-12-27T00%3A00%3A00Z&time_end=2041-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b0b01ed9d31cf22d84d26f76968e557f666d3e45632c981742e09ab00db98ba1",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2041,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2041_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2041-12-27T00%3A00%3A00Z&time_end=2041-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d3011f5354c0d6ae6b66727a1fd6ebdc6c15210991700ecb480fad6a30594256",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2041,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2041_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2041-12-27T00%3A00%3A00Z&time_end=2041-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "57f92361dc4e8aff1cef1d361e8ed53ef0de5adf4658e8ec95554269534aea35",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2041,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2041_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2041-12-27T00%3A00%3A00Z&time_end=2041-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "52b266eb63bffd8fa2dc9bc41bb9c380386928c16db1414a6b67c4b31eee50df",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2041,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2041_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2041-12-27T00%3A00%3A00Z&time_end=2041-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d9671bc5c40640b823de18641ac061df2d05892812e96e4debab0117cd6a6ebf",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2041,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2041_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2041-01-01T00%3A00%3A00Z&time_end=2041-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2adf3b5c7edebad1c095844bc89fa2da4d342ea2359f9651375c858d72526ec5",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2042,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2042_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2042-12-03T00%3A00%3A00Z&time_end=2042-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0fabcb18122b47ff2e22badb22a9696fcc299112641c6828156fa5c7ad4bb00f",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2042,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2042_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2042-12-03T00%3A00%3A00Z&time_end=2042-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "061d3b18f2fbf8920b1f408c7a30233f47c495bc9b46667f815c79ee052d55fd",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2042,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2042_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2042-12-03T00%3A00%3A00Z&time_end=2042-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b2d47c74a9237d64cde020f6f2ad8b94dd9f345f5d21bdcdebc232c5fe3ef476",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2042,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2042_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2042-12-03T00%3A00%3A00Z&time_end=2042-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f6b5b02d0a771bda8a227c9a89943d8fc50d5a6e66822e4b247f15fb500f8d79",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2042,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2042_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2042-12-03T00%3A00%3A00Z&time_end=2042-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "1afdc0239663c64700b5cee46d074db370ac72b5a2edccb03fa244ad795baddc",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2042,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2042_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2042-01-01T00%3A00%3A00Z&time_end=2042-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2011462f0c1022c241f4eca27e0a812d0bfbe1725c16f618ced4b6141aede3ba",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2043,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2043_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2043-12-10T00%3A00%3A00Z&time_end=2043-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6321834634585e2cb5a4d7af66d42c830ff46cd3ee7d13e1c97c1f4279662dfb",
+      "rows": 22,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2043,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2043_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2043-12-10T00%3A00%3A00Z&time_end=2043-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "12a07270e592d503303b550ddfd1eecb6caf66b02076cc5af7d39c0594da04e5",
+      "rows": 22,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2043,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2043_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2043-12-10T00%3A00%3A00Z&time_end=2043-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e08ff584e183ef17dbf6e7a30bac2a7433c6e93b2b885a7eaba5372f15869134",
+      "rows": 22,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2043,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2043_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2043-12-10T00%3A00%3A00Z&time_end=2043-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "055563f855ff2ad138fe2d006706fdcfe6710480d2a08c594d77b6aa7aaf42d3",
+      "rows": 22,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2043,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2043_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2043-12-10T00%3A00%3A00Z&time_end=2043-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "52510c904b35a194e0878c6ebc446624ba1a9197dbfa72b5755f4024588f0367",
+      "rows": 22,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2043,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2043_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2043-01-01T00%3A00%3A00Z&time_end=2043-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f0219e82986292057ca4162a7864a50ca571cedf98ebaaaac9581c9a0eaad4ce",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2044,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2044_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2044-12-16T00%3A00%3A00Z&time_end=2044-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "546c7200ec229493e9044710cd8adc4e97dc0459988c8cfff041bf099420b902",
+      "rows": 16,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2044,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2044_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2044-12-16T00%3A00%3A00Z&time_end=2044-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "44160283cce119bec3dfa65e85cc38a7ce900f458b69aa326a7489515d5041d4",
+      "rows": 16,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2044,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2044_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2044-12-16T00%3A00%3A00Z&time_end=2044-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "49dd69cc3b1c42d74c7ea2eecc88ff4e75335cbedc4c8d4bcd1fb7234dd325e8",
+      "rows": 16,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2044,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2044_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2044-12-16T00%3A00%3A00Z&time_end=2044-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9c5c18b7cf2c4a8716036c1808cec4cd634966ef9784c3e8efe9335ec9861e8d",
+      "rows": 16,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2044,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2044_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2044-12-16T00%3A00%3A00Z&time_end=2044-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "51f49ede8343474f3776b1788dbdd94a95b1e61616c62c548b80b770940fe4ed",
+      "rows": 16,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2044,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2044_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2044-01-01T00%3A00%3A00Z&time_end=2044-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "73a3d40dc7c41b0f9093f3f2702c3d138e7780fbfb7e99a5af9cce82ab90b72f",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2045,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2045_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2045-12-23T00%3A00%3A00Z&time_end=2045-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f6b264e42433f4595f9ab2ad63f8208210131ce79a71eadb6041709fe07af534",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2045,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2045_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2045-12-23T00%3A00%3A00Z&time_end=2045-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "791dca25a2632b649b72a027ac4994698c8f52704fefead753905c45dcb29571",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2045,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2045_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2045-12-23T00%3A00%3A00Z&time_end=2045-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f379da861621e000ac9c1fd05ef427d4b232f97bf551766dd34006c34f6b60e4",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2045,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2045_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2045-12-23T00%3A00%3A00Z&time_end=2045-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fb3701e2f8513bd5899c85ac324ae9736b13adaba22505fbe2b8522696d15c30",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2045,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2045_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2045-12-23T00%3A00%3A00Z&time_end=2045-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3106b341b82d70ebf904c29c1405db093e3ab7978ab308317cc285bea6535371",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2045,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2045_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2045-01-01T00%3A00%3A00Z&time_end=2045-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "74abc95a26474fa257de32462022b0f4cbd78e7d759f40555e0d4c851418f0ad",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2046,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2046_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2046-12-30T00%3A00%3A00Z&time_end=2046-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5eb70383aa55acaa7d95657566d7e7d7f736c870995b4521f7839a729090fa90",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2046,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2046_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2046-12-30T00%3A00%3A00Z&time_end=2046-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "be92e45b487ac892365b3332649671f5c125fbdf2d8735002803f50b146e932e",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2046,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2046_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2046-12-30T00%3A00%3A00Z&time_end=2046-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b0b54424fb378e6c0329eaca9048c937255148e2c6ce7f2bfee00a937aad0114",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2046,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2046_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2046-12-30T00%3A00%3A00Z&time_end=2046-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a051ead0b525d35833a70e8001bea416042a6cf812f9b863d4aa069013167e1b",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2046,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2046_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2046-12-30T00%3A00%3A00Z&time_end=2046-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "58c29b76f134d323248c2e7c312019594a1f998456c268e8f64ceb3fa7205b41",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2046,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2046_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2046-01-01T00%3A00%3A00Z&time_end=2046-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e106b1f1aa4f903037ed1223da35ce16020f2d1a9a80c0c7d77cece0e8386fe5",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2047,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2047_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2047-12-06T00%3A00%3A00Z&time_end=2047-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "168649363a51f69ef8d2d8942745008985c6e82ffefe1509824dd94fc36dfeaa",
+      "rows": 26,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2047,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2047_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2047-12-06T00%3A00%3A00Z&time_end=2047-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e7e414047b633066f2b8d784ff28c9a27dd7a61191d6c38ceca0c879e6e769e2",
+      "rows": 26,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2047,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2047_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2047-12-06T00%3A00%3A00Z&time_end=2047-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c768a90c0bb37d16f651aefd59bb28aad2c04ba53b51d9c0b126128593bd18d6",
+      "rows": 26,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2047,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2047_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2047-12-06T00%3A00%3A00Z&time_end=2047-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c78a2c5f343156ff5cf161de522fbe42f3a606fadb4224d9ecff3860663dadad",
+      "rows": 26,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2047,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2047_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2047-12-06T00%3A00%3A00Z&time_end=2047-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6ba8300642fe987aac8cbf8b2020176344915355cd777300846570e777bc7b98",
+      "rows": 26,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2047,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2047_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2047-01-01T00%3A00%3A00Z&time_end=2047-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7f127ba003c961c5d2108f1599f93aed8be0b2c7a56a728829adacaee652f5d0",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2048,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2048_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2048-12-12T00%3A00%3A00Z&time_end=2048-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5d3a9ce2c95dc18d315b050d39792fee8ec88b572f1cdff918f150d4efbddbed",
+      "rows": 20,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2048,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2048_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2048-12-12T00%3A00%3A00Z&time_end=2048-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0fe2118ba6243efa1df5ec1d3358f8fa7c578d75bff2569ede120b05e8f68a88",
+      "rows": 20,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2048,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2048_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2048-12-12T00%3A00%3A00Z&time_end=2048-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0de8bd3f93c50b5205b03f83e44efcc54b013818a9678bfea5f0296a0c36e0cf",
+      "rows": 20,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2048,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2048_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2048-12-12T00%3A00%3A00Z&time_end=2048-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "db6e3ac20b0237cc411ae7d91f25e7a082ed541809fd951f448d9fd92f4c42f5",
+      "rows": 20,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2048,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2048_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2048-12-12T00%3A00%3A00Z&time_end=2048-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0e0f84984772f6f47960b1e386dd79507bab4f2d590da0cc5e7c6e0e468cddc8",
+      "rows": 20,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2048,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2048_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2048-01-01T00%3A00%3A00Z&time_end=2048-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fc28feec41c76dac7c79f896adeb7adcce83558a07f8198bdad7eb343fa8ebcd",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2049,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2049_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2049-12-19T00%3A00%3A00Z&time_end=2049-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ba69c2d388e69659add26e4c13ccb8cdf30809773e49fa1e9a44a59f8e53e8b3",
+      "rows": 13,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2049,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2049_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2049-12-19T00%3A00%3A00Z&time_end=2049-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e550b8d38ffbaef47d4253633cf1f4825b9c8810641bdcfbeb5e1fddc4b08b28",
+      "rows": 13,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2049,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2049_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2049-12-19T00%3A00%3A00Z&time_end=2049-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2c39916d0b0c808d2701fed4b9de3dd2a96735c5c49058af9b58cc6f1761c7e0",
+      "rows": 13,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2049,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2049_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2049-12-19T00%3A00%3A00Z&time_end=2049-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a448e1517795c81cb4c4c91bf6ef7842a4afac429b3bd6cd8fdbe11a111c2574",
+      "rows": 13,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2049,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2049_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2049-12-19T00%3A00%3A00Z&time_end=2049-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f7974703273082c944dd9129f44d4659817b003e10509b62d87aa8463d707d6b",
+      "rows": 13,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2049,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2049_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2049-01-01T00%3A00%3A00Z&time_end=2049-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b54ee5c4e83c0601554c565ec031606af4b2d92b7e18ca3b261ffa3237166f7e",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2050,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2050_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2050-12-26T00%3A00%3A00Z&time_end=2050-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c30b9d096145b8111f5e82638cb61644c43f334961eff83e51e12696b7156417",
+      "rows": 6,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2050,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2050_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2050-12-26T00%3A00%3A00Z&time_end=2050-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "30ca85f8ca24bf274c53c005134253a8801fecd4c8ba5fabcd9beea134b07d23",
+      "rows": 6,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2050,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2050_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2050-12-26T00%3A00%3A00Z&time_end=2050-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "36820cd0c24b43afe8cb52ca7a0df4e1764d8769cd4e3db43bf73c31efa6b5f9",
+      "rows": 6,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2050,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2050_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2050-12-26T00%3A00%3A00Z&time_end=2050-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "1d73887206f5fe66f96f959fa37b9b8ffd698ba8d63163579828d8b70cd818be",
+      "rows": 6,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2050,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2050_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2050-12-26T00%3A00%3A00Z&time_end=2050-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "65edd10bcac50d6316edf2fe38aee1053efe341687c3c6c51aba4c398d2b934f",
+      "rows": 6,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2050,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2050_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2050-01-01T00%3A00%3A00Z&time_end=2050-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7ff48293f5f384fe94fa1936cec3e1d6a9a933acc81c39723617b1f7de26bc0e",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2051,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2051_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2051-12-02T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2aafa201bb412a8054434bf678ec8bcb8b920fa3c78572d533868e30dd3737e6",
+      "rows": 30,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2051,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2051_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2051-12-02T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fd0189797f194fac617b61618890a5996435af8dde5e5c4e9db0ed8ca9d4bc67",
+      "rows": 30,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2051,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2051_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2051-12-02T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "bae00e2a0dc21543022e49d6989159484008dccbc8f582154d0e92c044771bef",
+      "rows": 30,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2051,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2051_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2051-12-02T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "4367954a5e5fc7026e678a6b9f71af211fa00719fcec0253bc950efdfda769d0",
+      "rows": 30,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2051,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2051_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2051-12-02T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "944fa13f7c7330fffee88cfa2768737a96b07b65870530e76ecd65f3e7b46478",
+      "rows": 30,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2051,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2051_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2051-01-01T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e8b0475fdb00ee9eb5e3ab1872e8dfcf42902c106372e12779b582c91228d4ec",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2052,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2052_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2052-12-08T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b43d1cccdd8aa6e06b6a1e441ff144bfbb03db3f8614254522d26ff1617d1627",
+      "rows": 24,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2052,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2052_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2052-12-08T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e86387246e1e97a88e23ca40a748f3a33106db01cff2643b9cb67e96a7845493",
+      "rows": 24,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2052,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2052_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2052-12-08T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "51095c01fd2b0c4687c976c054b8ed63e12ab618a13ee70df91e9f2b43759dd7",
+      "rows": 24,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2052,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2052_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2052-12-08T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ec643f43c5b00b529407910b1db27653002509657cd823b259f78b39dc20efce",
+      "rows": 24,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2052,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2052_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2052-12-08T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7cc24816b3d98077c71173dfea6d18ddcbb821b0dd88f34ef353c96664fd07a2",
+      "rows": 24,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2052,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2052_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2052-01-01T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f07e1aa791ed148cd968b63318f3812407690a17e72f3e184142563e18ea33e2",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2053,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2053_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2053-12-15T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3ef28f4bef141ea0c2c0eae0e31587c83f6cc59129174a266cfba3fc96526eb5",
+      "rows": 17,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2053,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2053_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2053-12-15T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "4320dfdceab7ac7916b96c2464e192e3b8489b3004f18d758da4d6b403899394",
+      "rows": 17,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2053,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2053_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2053-12-15T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8a789af1e7bb9631d4ac4aadc51241aa4349da59c978cebe78276bed6571f0c4",
+      "rows": 17,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2053,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2053_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2053-12-15T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "93f865bc832ee028b8f78457a6198e2d3cf9eb2eba2b861ef1bae4594d124a88",
+      "rows": 17,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2053,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2053_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2053-12-15T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b194cda1103da9db84fe07170a2c977913adb5e62df86afeede59bcdc3b5e4a1",
+      "rows": 17,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2053,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2053_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2053-01-01T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "bb1070e3fed87c450ac6c1a7e5e265d23989f595e841d5e441c442dee161e138",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2054,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2054_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2054-12-22T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7255e6cd568437b9459be0f4fa2df97e7f7e8ba0aa1fcc7f8179f3d2903f7b3e",
+      "rows": 10,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2054,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2054_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2054-12-22T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "be82468c7af2f1e8de87a0127023d32e7bf72edca7bbc31fc668538f05af402c",
+      "rows": 10,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2054,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2054_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2054-12-22T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "22dcc5c16df7e431618808f911bfcc1e73b6aa783a150c70405a827a5b5ae4d0",
+      "rows": 10,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2054,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2054_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2054-12-22T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c4fd156b39fd124b1c985f26d80bb989b2602dca447eb18db419f726b9c5f8b0",
+      "rows": 10,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2054,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2054_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2054-12-22T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e9ec02b0515bdf156c4d4bb85b1555bcc9832af6be6e26231058ea1a887b229a",
+      "rows": 10,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2054,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2054_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2054-01-01T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5595fa3cafaf87247448512f8b7a3bbc9a23535bbe526c4042995641a0a7ad5c",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2055,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2055_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2055-12-29T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f905c0a557afc2e674bd16ad0ca3d94a60e1cab2e993e1d4339bc60be438a2c2",
+      "rows": 3,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2055,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2055_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2055-12-29T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "137d286d99d5be7fd18430577d6801605b1f5fa950ae901933f601314c8490f2",
+      "rows": 3,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2055,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2055_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2055-12-29T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5a5b9a5011d5a12d817dacd30a7ee1a133f5fc7159f1c300a11cdaafa0e7c134",
+      "rows": 3,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2055,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2055_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2055-12-29T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ae6eb810253f8aca63b520351180a1a5ee9a59e2b6ed20c2c09982cb8755242f",
+      "rows": 3,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2055,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2055_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2055-12-29T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "05d8fcafe874b3449ae7c780b9eca500cc3640e37903ea5d4a9b3202789f7a2c",
+      "rows": 3,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2055,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2055_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2055-01-01T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "060d75af9c99b60894af8359540cdd9986c1a4777aa88b4abd0b65988a8166d8",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2056,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2056_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2056-12-04T00%3A00%3A00Z&time_end=2056-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "932265dbb56abee58c7f6258af5f88e3e4272d803022dbd70add1c96beab0ece",
+      "rows": 28,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2056,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2056_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2056-12-04T00%3A00%3A00Z&time_end=2056-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b72cf3a611bd77abc5cea55fd0a5fbbd384e4481132f4476243d0c57d5c1ad1b",
+      "rows": 28,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2056,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2056_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2056-12-04T00%3A00%3A00Z&time_end=2056-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "15e298c737012dcc4efbc1f290370a68417cc40ac40041c172ce76d8d890537c",
+      "rows": 28,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2056,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2056_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2056-12-04T00%3A00%3A00Z&time_end=2056-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9e369d9aa79de76551d7e4b35b378b5e8fbf356ff0c851d5f4735d06deb9ae75",
+      "rows": 28,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2056,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2056_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2056-12-04T00%3A00%3A00Z&time_end=2056-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "74a069b4631f5711e04b6dfe62a54dc94db10dea89689853d06bc8ad1292d994",
+      "rows": 28,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2056,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2056_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2056-01-01T00%3A00%3A00Z&time_end=2056-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5059de867462f3412b27572e0ae13fa6a67b578c70b4e24d2db071025041f52b",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2057,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2057_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2057-12-11T00%3A00%3A00Z&time_end=2057-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c9a80155c8aeeb9ea4021669f25533ed2e651d1a030642e2cba9a6f235e34b12",
+      "rows": 21,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2057,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2057_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2057-12-11T00%3A00%3A00Z&time_end=2057-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d692ac7ef2d66412ffd7e1fa65bfb18b6ac211af5897d772c67b35b951886dff",
+      "rows": 21,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2057,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2057_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2057-12-11T00%3A00%3A00Z&time_end=2057-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a67a9134239f23767fa83818b3ce4dc4fe8da726ab52a29f8477f6b628b86044",
+      "rows": 21,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2057,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2057_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2057-12-11T00%3A00%3A00Z&time_end=2057-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "492729ac514e108b02ebb943bce1701a302b1ab0a87cb2bbe2e8f68070d4b8df",
+      "rows": 21,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2057,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2057_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2057-12-11T00%3A00%3A00Z&time_end=2057-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d16a7d3651bb08e3173c773b095f2c110dc6b803dcfc302f478bbda12985703b",
+      "rows": 21,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2057,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2057_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2057-01-01T00%3A00%3A00Z&time_end=2057-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "30b8511fbb453df2c20a0a4012328df530486b9e2f0a534b4f63a938c54f602e",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2058,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2058_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2058-12-18T00%3A00%3A00Z&time_end=2058-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "13c2ad433a56f05e870f2791c5ed3d079bc47ac1d508e0d529edddfe84669ec2",
+      "rows": 14,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2058,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2058_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2058-12-18T00%3A00%3A00Z&time_end=2058-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "da52613b9ffdb930a3bcf180baffb0af614a84678a5118c36fb84f3afe44378f",
+      "rows": 14,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2058,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2058_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2058-12-18T00%3A00%3A00Z&time_end=2058-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8a16d64325e09f8a0f4fa06c354af44ded7ba6468e347d125f50a742e2aecca9",
+      "rows": 14,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2058,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2058_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2058-12-18T00%3A00%3A00Z&time_end=2058-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2ba4bed8fd5c1e8d26b88dcb6f89d2eb2b0066b967a18a50891dd9f581af921d",
+      "rows": 14,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2058,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2058_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2058-12-18T00%3A00%3A00Z&time_end=2058-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "35b2d80f16d73b37b1239d65708b6a5af67f0199d2fc1b52c0a8c8fbc5618668",
+      "rows": 14,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2058,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2058_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2058-01-01T00%3A00%3A00Z&time_end=2058-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a6c324a72e809e3c1daf905021c853db6a10d0485a07aab12e272f7bc375023d",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2059,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2059_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2059-12-25T00%3A00%3A00Z&time_end=2059-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e114b69d102a32b9a3930e61afdd404ba544d9cfbb377ece4c2cc74c07fd3206",
+      "rows": 7,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2059,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2059_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2059-12-25T00%3A00%3A00Z&time_end=2059-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "4a1f42ff6c3e7de87a99f53ba8dfd6b7f8c5a3d304b4d07fd25c63652fbb4add",
+      "rows": 7,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2059,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2059_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2059-12-25T00%3A00%3A00Z&time_end=2059-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d915868e4096d5e8c3a20e33dbef0e655720194167a8e8a881ea38a4437e6fbf",
+      "rows": 7,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2059,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2059_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2059-12-25T00%3A00%3A00Z&time_end=2059-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "651962f099653c2c5826ee322cde77bba9aa0c5460e006960c5e705596bd3e92",
+      "rows": 7,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2059,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2059_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2059-12-25T00%3A00%3A00Z&time_end=2059-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "778a4000a21fecac9ac911e986bc7cc14cd932de826bc3ce5ed499be9909c1a0",
+      "rows": 7,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2059,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2059_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2059-01-01T00%3A00%3A00Z&time_end=2059-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8600581b68b3783d274f369e65d7c0acc893e3b4b7f8e053b379db10adaba5da",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2060,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2060_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2060-01-01T00%3A00%3A00Z&time_end=2060-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2da79da0745bee936018e061a2c1f2b96b4efd7a75cee7a3f43accd89741b51a",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2061,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2061_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2061-12-07T00%3A00%3A00Z&time_end=2061-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0b9f04d9a8c4aa141b5f278ddcbaa46b7cf158d50ea333bb5b6e66fd4a3e8f8c",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2061,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2061_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2061-12-07T00%3A00%3A00Z&time_end=2061-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "03a6ab475e79ba68aaff7f380a7046e641ecc7e978f3dfc060febb18be491055",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2061,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2061_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2061-12-07T00%3A00%3A00Z&time_end=2061-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ddb18eea01712d32d612cae57b2958a6029a7c90119134b84054e7d541a4b1a4",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2061,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2061_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2061-12-07T00%3A00%3A00Z&time_end=2061-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ff35ee5f501aaa37de9d96b5fb2e7f352e0b942c3cc2d38304fb758e17252c02",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2061,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2061_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2061-12-07T00%3A00%3A00Z&time_end=2061-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fc6f8e6aaea7fa882419982ae42205ead0628dfc77a67fbad368d5ede4d386b5",
+      "rows": 25,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2061,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2061_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2061-01-01T00%3A00%3A00Z&time_end=2061-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d94dbf1da5e95a1d0df94f3b9549b5f1ddadd68846507287123c93498e1d5bc3",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2062,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2062_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2062-12-14T00%3A00%3A00Z&time_end=2062-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "47cf4a7042660c29bb00d89f0283a898801f440d049386c2dd90731cce820242",
+      "rows": 18,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2062,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2062_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2062-12-14T00%3A00%3A00Z&time_end=2062-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0e065080faf6d328e5b5a94d4cfd87ce2b61423e96c6d0d5bbf33ee6ee0060fc",
+      "rows": 18,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2062,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2062_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2062-12-14T00%3A00%3A00Z&time_end=2062-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fb09821e47aecc92dac020446039a50ed6c703c6441ee20cf81175cb9f65d5b9",
+      "rows": 18,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2062,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2062_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2062-12-14T00%3A00%3A00Z&time_end=2062-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e9868eecad981a401389e769a8474c818cb24bb07f34f11d7426b7875b555c88",
+      "rows": 18,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2062,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2062_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2062-12-14T00%3A00%3A00Z&time_end=2062-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d14da1a434da037b470dcd88c9060eb8b5a273bf3feb0e3c55d48f8caecda6be",
+      "rows": 18,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2062,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2062_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2062-01-01T00%3A00%3A00Z&time_end=2062-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d50b586792526dd4fd708d9d66895b2bdd9c85d3a221b4b86719a242c134c515",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2063,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2063_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2063-12-21T00%3A00%3A00Z&time_end=2063-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "71a53278f1f7ca472647849738c37405f5564d5d9d5cc9524526ebd6908cb777",
+      "rows": 11,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2063,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2063_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2063-12-21T00%3A00%3A00Z&time_end=2063-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "14c5c47b43f96a58a6bc807434ecb5359d812aba05e3e8fa9d3b336bab75121f",
+      "rows": 11,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2063,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2063_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2063-12-21T00%3A00%3A00Z&time_end=2063-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c9895a07f125623709ca60a8e2407459f2c858946c16a3663f87009e245c09da",
+      "rows": 11,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2063,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2063_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2063-12-21T00%3A00%3A00Z&time_end=2063-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6e12f3ef7e09d1861c3d05de5d094dc5572081ea51cc351a3b6c9b5d7a83bbfa",
+      "rows": 11,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2063,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2063_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2063-12-21T00%3A00%3A00Z&time_end=2063-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "efe37e46ee839cf2e4e4b7eb0b3c9e9e3e6948ba2882ebdec3d7092f962f1e0a",
+      "rows": 11,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2063,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2063_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2063-01-01T00%3A00%3A00Z&time_end=2063-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "424c6b682ebc265a2554dc4cec339347547099301963f1b727386d6c61720a0f",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2064,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2064_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2064-12-27T00%3A00%3A00Z&time_end=2064-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e3e39868a74d994fa9c1cf39a0d35f2b82d716bbf809f8a1bf0cb410f323e6d9",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2064,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2064_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2064-12-27T00%3A00%3A00Z&time_end=2064-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "81c503cd6084b7e32d3932fc6ef49b68dc98ac355da9bafaa1b7495c9d425c42",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2064,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2064_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2064-12-27T00%3A00%3A00Z&time_end=2064-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6047be855f36994829d694b0c2dfd516fe34142ee564785751bc25a156e8872b",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2064,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2064_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2064-12-27T00%3A00%3A00Z&time_end=2064-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0a208331d024323d63056557a2edc6a49d7398dc79207a3e8f9227af504f35ec",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2064,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2064_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2064-12-27T00%3A00%3A00Z&time_end=2064-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d76ef75781b6463ee21a8db064d3e55d4ea3df5a76a57f7823536ca9f50cbe77",
+      "rows": 5,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2064,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2064_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2064-01-01T00%3A00%3A00Z&time_end=2064-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d4e29223383f8957ca4b7368cabd947772f28078b747fd47849c57a77cc5ed4a",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2065,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2065_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2065-12-03T00%3A00%3A00Z&time_end=2065-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e2d35d0973e33f2baaf2018ea5704afe288dbe472186bfa99377a47e541e4ad2",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2065,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2065_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2065-12-03T00%3A00%3A00Z&time_end=2065-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "15b1a4d02ab85c9c70f55aa1995b5d63257a966ab38d68aef03d10274f72ac1a",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2065,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2065_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2065-12-03T00%3A00%3A00Z&time_end=2065-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "030dcd52497e6f59d1a2700028826a6e5e68793411081eabd6f23a7505573299",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2065,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2065_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2065-12-03T00%3A00%3A00Z&time_end=2065-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "946c5e43c91e0f06750b749510c819c343b8e45ed95ba8191903217a719c9d58",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2065,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2065_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2065-12-03T00%3A00%3A00Z&time_end=2065-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6de26547f8b32993b872e07914f9353aaf0c59e7b971146ed15516773535e43b",
+      "rows": 29,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2065,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2065_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2065-01-01T00%3A00%3A00Z&time_end=2065-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "114b79173de6848d11ecc4c79e5233adb5b9855b4f72c04e9c85b3b0232c503c",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2066,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2066_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2066-12-10T00%3A00%3A00Z&time_end=2066-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "40cc36a08917d73403ce8f29af37ab5bde6e503782467529770c6975b908b2de",
+      "rows": 22,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2066,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2066_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2066-12-10T00%3A00%3A00Z&time_end=2066-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b8d37007cd3ae7c5791ba3261f49a87a40971c52d73e879a0b1f2fa0e5a1373b",
+      "rows": 22,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2066,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2066_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2066-12-10T00%3A00%3A00Z&time_end=2066-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "52fe134f10bbf1badc95a37e16934d38eb35e7b13405117b9f0256e0ec77e99a",
+      "rows": 22,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2066,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2066_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2066-12-10T00%3A00%3A00Z&time_end=2066-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0c4212d55d158cea7c47c3ce34d8b97e2db9fb5966880f075eb7bf0ce78e1e21",
+      "rows": 22,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2066,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2066_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2066-12-10T00%3A00%3A00Z&time_end=2066-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8b935fed79bcc21fe03501d3cda26689db921db0a99370278157599884a4d63f",
+      "rows": 22,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2066,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2066_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2066-01-01T00%3A00%3A00Z&time_end=2066-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "83d65f81c070e2612c03df51a4346fa156584e42a8b948380e4094c69083d566",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2067,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2067_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2067-12-17T00%3A00%3A00Z&time_end=2067-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "384832d3085161f675506f8f2bd95db4acd754b80d1c79d1729809d19fbcefd5",
+      "rows": 15,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2067,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2067_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2067-12-17T00%3A00%3A00Z&time_end=2067-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "543e4f9c858e2a28ea2b8dcd96ed65cb39cf5b7277c988b807ddb31e3c058e88",
+      "rows": 15,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2067,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2067_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2067-12-17T00%3A00%3A00Z&time_end=2067-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "683839590178e10e5703ef2d3751f69da6936a35f2c5e0c1da9965f26fa109de",
+      "rows": 15,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2067,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2067_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2067-12-17T00%3A00%3A00Z&time_end=2067-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fe7c13c552747c30c7bc93eba819c7d3ab096ea89065df55f5822a5eb0acb3ab",
+      "rows": 15,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2067,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2067_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2067-12-17T00%3A00%3A00Z&time_end=2067-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d93066dd37594e3d1cdf21933976f2f8c160511fccc7985755f515aee9a8039a",
+      "rows": 15,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2067,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2067_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2067-01-01T00%3A00%3A00Z&time_end=2067-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "43827f5ff2447c478824b1a94b1c61579d2fb198ea0d7be202e95e231eddddbd",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2068,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2068_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2068-12-23T00%3A00%3A00Z&time_end=2068-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "44580eb92d8b62fd161b74766db4a81108b657d2028a45d4c082620f4eca5ee4",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2068,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2068_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2068-12-23T00%3A00%3A00Z&time_end=2068-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "58634d5da65accf905589035abb88afb1ac4357d40fbd173ce60445848334d7c",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2068,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2068_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2068-12-23T00%3A00%3A00Z&time_end=2068-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "de3f9027340f9af56a9eeac9d6f050edd12650d503feb9d21f68bc9a817309a4",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2068,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2068_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2068-12-23T00%3A00%3A00Z&time_end=2068-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "1758c32719c19b06ed054d5d2a3487be53ad5770e64686f5bf658119ffdb473a",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2068,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2068_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2068-12-23T00%3A00%3A00Z&time_end=2068-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "4e3efb3f129e2ea59e3b529c3f64dfcb759551a905030652ac3bb669decf3759",
+      "rows": 9,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2068,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2068_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2068-01-01T00%3A00%3A00Z&time_end=2068-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "66fd4431b3c463445fc3c5d8f5bf9d1c7b1d896a9af93cdcd0b3bd59631417b9",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2069,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2069_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2069-12-30T00%3A00%3A00Z&time_end=2069-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ccc972fbb5f6a5f6238fda5a11fd83eecfcbcdbd9b3559f18c31b9bb671e938b",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2069,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2069_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2069-12-30T00%3A00%3A00Z&time_end=2069-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e0f9aaf42422e4ebc0f2ce673641ef181f7ce6f351ce25c028d857cc37e2482b",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2069,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2069_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2069-12-30T00%3A00%3A00Z&time_end=2069-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2f8003723018d231006129ef4be595d172cb3aaf46e3712f98dcb9aa4e8653ac",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2069,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2069_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2069-12-30T00%3A00%3A00Z&time_end=2069-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "22039bd0c1eff81b6ba5e80b99ab8137047d4b690e13ec01c5188d27e1a9e179",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2069,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2069_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2069-12-30T00%3A00%3A00Z&time_end=2069-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "437da12efb62ae3aaa84079ea1398266567e1de3407a762e1b6fd26744cd4710",
+      "rows": 2,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2069,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2069_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2069-01-01T00%3A00%3A00Z&time_end=2069-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2093ac3f6be41b536a25cf738e8688314821daf742c762b7ce446a8bc2edd1fb",
+      "rows": 365,
+      "unit_from_product_specification": true
+    },
+    {
+      "year": 2070,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/hurs/hurs_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2070_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2070-12-06T00%3A00%3A00Z&time_end=2070-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "cb5b96a01b133ee38965cb4b43fc1b1e5bb75b93ee7295b8c823e4ea9b82f055",
+      "rows": 26,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2070,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/pr/pr_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2070_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2070-12-06T00%3A00%3A00Z&time_end=2070-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d4d99208b55d4d7ca4f80d7adea35e7225e21c11db92d9414fd4a40aad98fe1a",
+      "rows": 26,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2070,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/rsds/rsds_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2070_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2070-12-06T00%3A00%3A00Z&time_end=2070-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "256a53a288a56f17fb7bc7396fec4d0d1a96de001d06ca2780c52812698324df",
+      "rows": 26,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2070,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/sfcWind/sfcWind_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2070_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2070-12-06T00%3A00%3A00Z&time_end=2070-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a8da280044391cce469f961ffbe1d467dc6002f2e09d370b2c67e030a5a56129",
+      "rows": 26,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2070,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmax/tasmax_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2070_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2070-12-06T00%3A00%3A00Z&time_end=2070-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d2cfa428fce475742a6c2cd9fa33c51f77a8f6bbf334d4ab9efab0265c7f8502",
+      "rows": 26,
+      "unit_from_product_specification": false
+    },
+    {
+      "year": 2070,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/GISS-E2-1-G/ssp245/r1i1p1f2/tasmin/tasmin_day_GISS-E2-1-G_ssp245_r1i1p1f2_gn_2070_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2070-01-01T00%3A00%3A00Z&time_end=2070-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "aef9568e634b8480c5aade379228884a170e8e0f8eac0892a9bc723687645c3b",
+      "rows": 365,
+      "unit_from_product_specification": true
+    }
+  ]
+}

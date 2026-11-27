@@ -1,0 +1,1881 @@
+{
+  "model": "MPI-ESM1-2-LR",
+  "id": "mpi_esm1_2_lr",
+  "realization": "r1i1p1f1",
+  "scenario": "ssp245",
+  "tcr_K": 1.84,
+  "time_standard": "native nominal model days (UTC fields)",
+  "native_calendar": "Gregorian",
+  "grid_center_lat_lon": [
+    41.625,
+    -95.875
+  ],
+  "requested_lat_lon": [
+    41.7,
+    -95.8
+  ],
+  "file": "mpi_esm1_2_lr-ssp245.csv.gz",
+  "sha256": "f4d5343f1cd182c2ee6900eaf7d7cbbe99bc22301719fb6504a5f64af7cb0ef4",
+  "days": 16802,
+  "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2036,
+    2037,
+    2038,
+    2039,
+    2040,
+    2041,
+    2042,
+    2043,
+    2044,
+    2045,
+    2046,
+    2047,
+    2048,
+    2049,
+    2050,
+    2051,
+    2052,
+    2053,
+    2054,
+    2055,
+    2056,
+    2057,
+    2058,
+    2059,
+    2060,
+    2061,
+    2062,
+    2063,
+    2064,
+    2065,
+    2066,
+    2067,
+    2068,
+    2069,
+    2070
+  ],
+  "point_api": {
+    "url": "https://power.larc.nasa.gov/api/projection/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CPRECTOTCORR%2CRH2M%2CALLSKY_SFC_SW_DWN%2CWS10M%2CT2M&community=AG&longitude=-95.8&latitude=41.7&start=20150101&end=20701231&format=JSON&time-standard=UTC&model=mpi_esm1_2_lr&scenario=ssp245",
+    "sha256": "557d20d84d8601bccb25e6d0f0467cee5d77db1303a0fbfcd3dbe4cfc2d15288"
+  },
+  "carbon_dioxide_source": "AquaCrop-OSPy 3.1.0 data/co2/CO2_SSP2-4.5.txt, Meinshausen et al. 2020",
+  "native_point_sources": [
+    {
+      "year": 2015,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2015_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2015-12-07T00%3A00%3A00Z&time_end=2015-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9799c5760dbd98752b3827d52ae4f2811efa548214aec9cb5949eda4c521e25f",
+      "rows": 25
+    },
+    {
+      "year": 2015,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2015_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2015-12-07T00%3A00%3A00Z&time_end=2015-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9c2aa0c6b870f9b12cf1aba5158447b826dd3b770f7523cc650d42800773fd42",
+      "rows": 25
+    },
+    {
+      "year": 2015,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2015_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2015-12-07T00%3A00%3A00Z&time_end=2015-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c8b188115cfb156f5b321acf9af318960114db22d23041bec4608d63bfbcd06c",
+      "rows": 25
+    },
+    {
+      "year": 2015,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2015_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2015-12-07T00%3A00%3A00Z&time_end=2015-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f35cc16ff2d200abd961240a63017cd1196e4dbbe27d716e17d9563791b74be3",
+      "rows": 25
+    },
+    {
+      "year": 2015,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2015_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2015-12-07T00%3A00%3A00Z&time_end=2015-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a1b68254e4ae365094d50e0b9883d080dee98cb5c0b7f60a07b1611d514db3f0",
+      "rows": 25
+    },
+    {
+      "year": 2015,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2015_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2015-12-07T00%3A00%3A00Z&time_end=2015-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b2e962238afc92a56a4090e57196564263dedbfc86b5ecfa097b3a2d7e2c4765",
+      "rows": 25
+    },
+    {
+      "year": 2017,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2017_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2017-12-20T00%3A00%3A00Z&time_end=2017-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "faa33b96ade0a24b1e547418090c0f54801da0c95fb7cc6f83ef4c71c70d61cd",
+      "rows": 12
+    },
+    {
+      "year": 2017,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2017_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2017-12-20T00%3A00%3A00Z&time_end=2017-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9c54607053dcd3874d6616404ab947257fc5f566a2cf745cd79ce8980aa3350f",
+      "rows": 12
+    },
+    {
+      "year": 2017,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2017_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2017-12-20T00%3A00%3A00Z&time_end=2017-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "21a5a72a965186ba7155d668b65324ab97d7edbf6381102d0bf0bcb991559ffe",
+      "rows": 12
+    },
+    {
+      "year": 2017,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2017_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2017-12-20T00%3A00%3A00Z&time_end=2017-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "becccf527d2fdf58d313c15bd15fead2228a2e40990be6cfef2f15ac112568a0",
+      "rows": 12
+    },
+    {
+      "year": 2017,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2017_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2017-12-20T00%3A00%3A00Z&time_end=2017-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b31ed37dcb0139c2c028014cfc95de6e16744aac6808e6f4e0c70f097980b053",
+      "rows": 12
+    },
+    {
+      "year": 2017,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2017_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2017-12-20T00%3A00%3A00Z&time_end=2017-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "090d845d52954a5776d82e623d49eab6c8227c54a3881a2c8fa312f86d61be82",
+      "rows": 12
+    },
+    {
+      "year": 2018,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2018_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2018-12-27T00%3A00%3A00Z&time_end=2018-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7a45a79cd351c53f20de0d912ab65c732b5228ff2d129db7c8b14e76708c8041",
+      "rows": 5
+    },
+    {
+      "year": 2018,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2018_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2018-12-27T00%3A00%3A00Z&time_end=2018-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c929d98d2ed8885664ba4b0813481ebc8f2cc248bf83d40146142d7923258259",
+      "rows": 5
+    },
+    {
+      "year": 2018,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2018_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2018-12-27T00%3A00%3A00Z&time_end=2018-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b64e375dedc073cdbdd4354e4c38e5c8107e9931af971d03fd0593bcf19cf981",
+      "rows": 5
+    },
+    {
+      "year": 2018,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2018_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2018-12-27T00%3A00%3A00Z&time_end=2018-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f088ac0c61b465d94554681f0bdee086ca57b73dbfa27a7bfcc2e75000bf8f7e",
+      "rows": 5
+    },
+    {
+      "year": 2018,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2018_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2018-12-27T00%3A00%3A00Z&time_end=2018-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "826bce88801c7c339dc3daf8f868e8199864121644f8b2ed4fe9911fcf11510e",
+      "rows": 5
+    },
+    {
+      "year": 2018,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2018_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2018-12-27T00%3A00%3A00Z&time_end=2018-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0b504ff91ec19a391c1da208e17dfaecd546014d07cc51358169c7d5c6fdfdf1",
+      "rows": 5
+    },
+    {
+      "year": 2019,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2019_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2019-12-03T00%3A00%3A00Z&time_end=2019-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5ec6e249b8f6429c81dce8571949b894e9a10212ee0c18d9d79234e0567d4a0a",
+      "rows": 29
+    },
+    {
+      "year": 2019,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2019_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2019-12-03T00%3A00%3A00Z&time_end=2019-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "15c44f7cbc1d9d31d200ed57891c4071af5cb198f0331d17ccca09b331d2fd42",
+      "rows": 29
+    },
+    {
+      "year": 2019,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2019_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2019-12-03T00%3A00%3A00Z&time_end=2019-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0d6e557366840938dbe898d18535f678beda42051c09727020155f3a74108da4",
+      "rows": 29
+    },
+    {
+      "year": 2019,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2019_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2019-12-03T00%3A00%3A00Z&time_end=2019-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "71ee1effa21d3c7f3d8b95f87b0ac175e8b7efc331e778defa2a659efeabb8b6",
+      "rows": 29
+    },
+    {
+      "year": 2019,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2019_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2019-12-03T00%3A00%3A00Z&time_end=2019-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e71c18f632b302ef6f4f2088438658b89e23bca6f6cdb3e31b27115e8791c9da",
+      "rows": 29
+    },
+    {
+      "year": 2019,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2019_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2019-12-03T00%3A00%3A00Z&time_end=2019-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9da1723792b86106bb7db256ced8f715cb0dc5e8c90d0d7ac08558a17b4c8cb1",
+      "rows": 29
+    },
+    {
+      "year": 2020,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2020_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2020-12-09T00%3A00%3A00Z&time_end=2020-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0651c8d19da51c33edc18840db5006a808d3221c9c2c553f3bd3488e386a1a26",
+      "rows": 23
+    },
+    {
+      "year": 2020,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2020_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2020-12-09T00%3A00%3A00Z&time_end=2020-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8e3d5df624e170fd7d76eabe0274242281b47a104395edf46a980aaa56d0e966",
+      "rows": 23
+    },
+    {
+      "year": 2020,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2020_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2020-12-09T00%3A00%3A00Z&time_end=2020-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3fe337b1e1d88995079270d10e61711a397ab0a695949e6368498c10c90f4d28",
+      "rows": 23
+    },
+    {
+      "year": 2020,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2020_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2020-12-09T00%3A00%3A00Z&time_end=2020-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5f1e8dd08e8ca0ccee00adf94dc57bd6596c7f4e421c0b31dd3d1b028b44a45e",
+      "rows": 23
+    },
+    {
+      "year": 2020,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2020_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2020-12-09T00%3A00%3A00Z&time_end=2020-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "532973551ee9980cf1a2779e37c87476ddfe6e307c4ee74e272d71e3c5a8929a",
+      "rows": 23
+    },
+    {
+      "year": 2020,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2020_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2020-12-09T00%3A00%3A00Z&time_end=2020-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3f0930c045f0defc7149fc28a77b1a9136a2d93616a82c518d4f1bd555fe0e3b",
+      "rows": 23
+    },
+    {
+      "year": 2021,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2021_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2021-12-16T00%3A00%3A00Z&time_end=2021-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e6a88e28e45025a772e272904839ae359e54df8d768a4f468118a2373a50ac3c",
+      "rows": 16
+    },
+    {
+      "year": 2021,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2021_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2021-12-16T00%3A00%3A00Z&time_end=2021-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a04a2f4e3b55578ef8d1ab4dd44088c259ce6185374376bd72fc74fb93d25c01",
+      "rows": 16
+    },
+    {
+      "year": 2021,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2021_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2021-12-16T00%3A00%3A00Z&time_end=2021-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f9cdeb8f0d25d5cade88e2236db3c59652097e18e24ef57f1924e8215034316d",
+      "rows": 16
+    },
+    {
+      "year": 2021,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2021_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2021-12-16T00%3A00%3A00Z&time_end=2021-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "07e9bf9a7e475378a9268d7086d10b7cafb0a2a99359a2c070093c18006afffd",
+      "rows": 16
+    },
+    {
+      "year": 2021,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2021_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2021-12-16T00%3A00%3A00Z&time_end=2021-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ef00e62d00ee34037c51736d47a34c45a1553a92014d92e48d1fb0106e00b3dc",
+      "rows": 16
+    },
+    {
+      "year": 2021,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2021_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2021-12-16T00%3A00%3A00Z&time_end=2021-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f5817a49044cd08685d919d8f469b26bf093c3508c71c70163981c5faf7f86bd",
+      "rows": 16
+    },
+    {
+      "year": 2022,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2022_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2022-12-23T00%3A00%3A00Z&time_end=2022-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "eaa9f188d3685e7fe495eda212fe42f65909a59a0985fa65aec18be650c5f504",
+      "rows": 9
+    },
+    {
+      "year": 2022,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2022_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2022-12-23T00%3A00%3A00Z&time_end=2022-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "54c4085d97ef599a3ee791bea1c0d76b7cf88dedfc627c9940a6fe9eff813eac",
+      "rows": 9
+    },
+    {
+      "year": 2022,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2022_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2022-12-23T00%3A00%3A00Z&time_end=2022-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9581687615fc3aca0f885df024f5f3dd27cefc093a5b6b5c71f26f838be17f07",
+      "rows": 9
+    },
+    {
+      "year": 2022,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2022_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2022-12-23T00%3A00%3A00Z&time_end=2022-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0ca31ad4646f2e6f6828407cf667fac1ee90ce3d80024721f3ce29cb9f07a705",
+      "rows": 9
+    },
+    {
+      "year": 2022,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2022_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2022-12-23T00%3A00%3A00Z&time_end=2022-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "06dbc8e8f31bba4d0ffaeac14e014d8c0f87e9e416c675bb09f308665bdd49cd",
+      "rows": 9
+    },
+    {
+      "year": 2022,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2022_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2022-12-23T00%3A00%3A00Z&time_end=2022-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e2b5f354789595219df7705c561eee5928c7a67f77262ca95894bf1f45e95594",
+      "rows": 9
+    },
+    {
+      "year": 2023,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2023_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2023-12-30T00%3A00%3A00Z&time_end=2023-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7585f6e834dd29c069ee653d60acd53128935809440c652251a359856519404d",
+      "rows": 2
+    },
+    {
+      "year": 2023,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2023_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2023-12-30T00%3A00%3A00Z&time_end=2023-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "78d9838e9a6b46a22f268debbd1082e53d9dfedced0493bd491157bf91d4152b",
+      "rows": 2
+    },
+    {
+      "year": 2023,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2023_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2023-12-30T00%3A00%3A00Z&time_end=2023-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "1f11fadcecbdca8d82d5f962533f109fb846fdb2b142a7f5fc41b685b9758c58",
+      "rows": 2
+    },
+    {
+      "year": 2023,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2023_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2023-12-30T00%3A00%3A00Z&time_end=2023-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0dea5577b1d377890402814a37c631904c2707157aa925fc1e8c2e5c04ef7e50",
+      "rows": 2
+    },
+    {
+      "year": 2023,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2023_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2023-12-30T00%3A00%3A00Z&time_end=2023-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "873ac4969e96153eefb3b8d51f172d6688a2845a4431d93239d50eb2edcc9ee3",
+      "rows": 2
+    },
+    {
+      "year": 2023,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2023_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2023-12-30T00%3A00%3A00Z&time_end=2023-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "703ee73402aca62d5f4e81b658c5749d3af3ab86863e1f759fda91d66bdcbc88",
+      "rows": 2
+    },
+    {
+      "year": 2024,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2024_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2024-12-05T00%3A00%3A00Z&time_end=2024-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "39430c08d116f331e81ba89dcb0fd8d2fadb43aba49dbe1292d04d61c6f437ab",
+      "rows": 27
+    },
+    {
+      "year": 2024,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2024_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2024-12-05T00%3A00%3A00Z&time_end=2024-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0f279b902ae8035f3f74cc304d5d1dbd4331af0eea6677792bd1c8f3322d96ad",
+      "rows": 27
+    },
+    {
+      "year": 2024,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2024_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2024-12-05T00%3A00%3A00Z&time_end=2024-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0ca447d38abf6380f1cda65f16f0fbf5d3431375853211c763fab8608a7e4226",
+      "rows": 27
+    },
+    {
+      "year": 2024,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2024_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2024-12-05T00%3A00%3A00Z&time_end=2024-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6e1ab24092ebccdcf6925cb0de857164f1510e6edacc6f8b19d892c868c3860d",
+      "rows": 27
+    },
+    {
+      "year": 2024,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2024_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2024-12-05T00%3A00%3A00Z&time_end=2024-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "297853d752cf4823b9c949bf19b5a66a7a0be964759313f9566603c1bc4a6d91",
+      "rows": 27
+    },
+    {
+      "year": 2024,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2024_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2024-12-05T00%3A00%3A00Z&time_end=2024-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c6716a9fc894c38b1157ee30115a5d6ddb03ca9fbedc25358d26e8996a4b4a69",
+      "rows": 27
+    },
+    {
+      "year": 2025,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2025_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2025-12-12T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b984f3ef0f1e5877e6a88abb47cd8e23eda09fe0c0bfd07f68e828b285a30e45",
+      "rows": 20
+    },
+    {
+      "year": 2025,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2025_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2025-12-12T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0025b39506be310445bf70a025849e96604913b69b78d212b375cdff5006a92b",
+      "rows": 20
+    },
+    {
+      "year": 2025,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2025_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2025-12-12T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "40b9e0f11e47175708527b980b84a6ec38a5430f5ea2b2ce22d139f8751fe221",
+      "rows": 20
+    },
+    {
+      "year": 2025,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2025_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2025-12-12T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "146b65e201bf3d13f320292f775924d7fdee7afd254c153e8b819fc6be08de27",
+      "rows": 20
+    },
+    {
+      "year": 2025,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2025_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2025-12-12T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "024c29baae439e24b387ac8f5b211df0fdbe172dbd36fa0df69d7406e8d5010f",
+      "rows": 20
+    },
+    {
+      "year": 2025,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2025_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2025-12-12T00%3A00%3A00Z&time_end=2025-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5e731596932357eff438617aaf0b7f8850f382bbf19205d0b9b4edd586a7aece",
+      "rows": 20
+    },
+    {
+      "year": 2036,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2036_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2036-12-24T00%3A00%3A00Z&time_end=2036-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fe20533f2478fb776124eabdef70bb8811cd221210c739e22b286e8f94ce49b4",
+      "rows": 8
+    },
+    {
+      "year": 2036,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2036_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2036-12-24T00%3A00%3A00Z&time_end=2036-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6565185bfa62ca242da5b5ab03bdd99d5f42232d44fa73939601125cedc94e7a",
+      "rows": 8
+    },
+    {
+      "year": 2036,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2036_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2036-12-24T00%3A00%3A00Z&time_end=2036-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "66f28283e72b4e8b9d5fe2dd5321bbdd965be9cf8773b33fa5de07ccf24128e0",
+      "rows": 8
+    },
+    {
+      "year": 2036,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2036_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2036-12-24T00%3A00%3A00Z&time_end=2036-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f9e728c8f2c0eb0f669b53eef2c4d9775eb142824b7cd4e997fd57ddc3e3ee22",
+      "rows": 8
+    },
+    {
+      "year": 2036,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2036_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2036-12-24T00%3A00%3A00Z&time_end=2036-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8aff77fe0f51029ce29feee04261a7ce9cb94a003fde6e1d1c29bd16ab4bc7a9",
+      "rows": 8
+    },
+    {
+      "year": 2036,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2036_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2036-12-24T00%3A00%3A00Z&time_end=2036-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3ab9ee5bb8128cbd4498400428c7fae6500c8dacee4a56b4f6719aeb4ed1250d",
+      "rows": 8
+    },
+    {
+      "year": 2038,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2038_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2038-12-07T00%3A00%3A00Z&time_end=2038-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f895a8009ff553f745363e79798b1fb0abfa5e07361ce86a233ca31f7c1a1648",
+      "rows": 25
+    },
+    {
+      "year": 2038,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2038_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2038-12-07T00%3A00%3A00Z&time_end=2038-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d8d02bb68ec18501ed98a178dca47b89dd166ffcac1e39c84ecd3943a32de6f5",
+      "rows": 25
+    },
+    {
+      "year": 2038,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2038_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2038-12-07T00%3A00%3A00Z&time_end=2038-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d6e0b1f9b39bbc5ac642cb9e3507fcc75626e971ee3646cc65538a82e9302e45",
+      "rows": 25
+    },
+    {
+      "year": 2038,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2038_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2038-12-07T00%3A00%3A00Z&time_end=2038-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "76c6ab3e1f266fd0f5464e9003aea6d15c84df200150714085f7934fe8d81e27",
+      "rows": 25
+    },
+    {
+      "year": 2038,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2038_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2038-12-07T00%3A00%3A00Z&time_end=2038-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "121a83a9326eccf42bd0e5bc9d019751ce366c43abdca9ca01bdec1f18bf09f2",
+      "rows": 25
+    },
+    {
+      "year": 2038,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2038_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2038-12-07T00%3A00%3A00Z&time_end=2038-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9f87c85e681eb8e1e0a27be2c5f19894b7ae4af90e75623e3287f3ec299a4e30",
+      "rows": 25
+    },
+    {
+      "year": 2039,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2039_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2039-12-14T00%3A00%3A00Z&time_end=2039-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "34732705e678293d874d01d69243aad72be265969d43d93e575893eea52f899e",
+      "rows": 18
+    },
+    {
+      "year": 2039,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2039_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2039-12-14T00%3A00%3A00Z&time_end=2039-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "121a3bed154ef971982201c10ed78185ca45bbfbf757cbbf2857f7eb28afd383",
+      "rows": 18
+    },
+    {
+      "year": 2039,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2039_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2039-12-14T00%3A00%3A00Z&time_end=2039-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "bb568a5fe48ffd00b905f337af23de9feb2fcc025324973c7791a3cb4cf45779",
+      "rows": 18
+    },
+    {
+      "year": 2039,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2039_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2039-12-14T00%3A00%3A00Z&time_end=2039-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "be7dcee3e7a6572e86ff6bbfcdddcbe360f4fb994ba781261a94c3274c4fff91",
+      "rows": 18
+    },
+    {
+      "year": 2039,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2039_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2039-12-14T00%3A00%3A00Z&time_end=2039-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2498e6c037119f64025c4cf924fd3a65229891cf413525ca6837beb2eca26067",
+      "rows": 18
+    },
+    {
+      "year": 2039,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2039_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2039-12-14T00%3A00%3A00Z&time_end=2039-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3748dde47fed517b97e8acb17934365fb6ad938ed1a402f12e134f4b8be5deb4",
+      "rows": 18
+    },
+    {
+      "year": 2040,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2040_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2040-12-20T00%3A00%3A00Z&time_end=2040-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "506c705a7d7511858292db7cc529ebf6d533a44e80d5b05406e49954cff8e20b",
+      "rows": 12
+    },
+    {
+      "year": 2040,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2040_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2040-12-20T00%3A00%3A00Z&time_end=2040-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "94115b314ac66213cfe844b7573afdf6267b0a0170aa1c33a8e00a18a6bb2012",
+      "rows": 12
+    },
+    {
+      "year": 2040,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2040_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2040-12-20T00%3A00%3A00Z&time_end=2040-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fd80f93bf5463075c9f82898c89ff9f5787431ccdc0de4d924b2512e188ab9a8",
+      "rows": 12
+    },
+    {
+      "year": 2040,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2040_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2040-12-20T00%3A00%3A00Z&time_end=2040-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9cf94385ad6b13e0b02813d8a4150f245a49380fdf30d2c00cb2c1c3b01cd6dc",
+      "rows": 12
+    },
+    {
+      "year": 2040,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2040_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2040-12-20T00%3A00%3A00Z&time_end=2040-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "de6ee32ad2c80dda5d6a1fbf4cef84c58f9f434937b91f861c5a7f81cf425dce",
+      "rows": 12
+    },
+    {
+      "year": 2040,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2040_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2040-12-20T00%3A00%3A00Z&time_end=2040-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a67206e9e845d2dacc16284f401840e7a570428ada9f3179dfd0dfc6a1ef0593",
+      "rows": 12
+    },
+    {
+      "year": 2041,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2041_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2041-12-27T00%3A00%3A00Z&time_end=2041-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "19b8a0cb555a584881db547e78ea42733f6f69ac1394c5cd3c493a1c6bbf5251",
+      "rows": 5
+    },
+    {
+      "year": 2041,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2041_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2041-12-27T00%3A00%3A00Z&time_end=2041-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5502350b66dc96e148d231b7a6977cadfcfb5853dddce136f015bb5539621b5e",
+      "rows": 5
+    },
+    {
+      "year": 2041,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2041_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2041-12-27T00%3A00%3A00Z&time_end=2041-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5d147a73d128dad26800636f162de96e477c9b49f1e39fb5e32bee8272f02a5c",
+      "rows": 5
+    },
+    {
+      "year": 2041,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2041_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2041-12-27T00%3A00%3A00Z&time_end=2041-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ed1b8a6d26ff7dbd0e0517fc15cbfc03d598442ddb6e4eedfb93b7f2facc8b77",
+      "rows": 5
+    },
+    {
+      "year": 2041,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2041_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2041-12-27T00%3A00%3A00Z&time_end=2041-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "de82769fe303878f21e26282bdfebe23fbd78419c323f6c0959a55866c0a08c2",
+      "rows": 5
+    },
+    {
+      "year": 2041,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2041_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2041-12-27T00%3A00%3A00Z&time_end=2041-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ad8fbf7368ffc268e17aaa24b70be1ab4ca5e8896f9dfcf519635ebcf40a8be9",
+      "rows": 5
+    },
+    {
+      "year": 2042,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2042_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2042-12-03T00%3A00%3A00Z&time_end=2042-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2c732b8337ce7a483f0c403a086cc77704e1a69f4f84d79ea87e050ad628dd6f",
+      "rows": 29
+    },
+    {
+      "year": 2042,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2042_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2042-12-03T00%3A00%3A00Z&time_end=2042-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7e32d43b22d02fb7408ccede3f4968307bb800b4df702040ba62d02c877b47fe",
+      "rows": 29
+    },
+    {
+      "year": 2042,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2042_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2042-12-03T00%3A00%3A00Z&time_end=2042-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "653e140a8544f43aa4a8059bfacd7d9dbfd92f3ccda94b1c6a5ca0d39f2fbe32",
+      "rows": 29
+    },
+    {
+      "year": 2042,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2042_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2042-12-03T00%3A00%3A00Z&time_end=2042-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "42048ee2b974b1e36fd277d7cc6c92a2b4187aa8737d344f1c2e9d3e084ef44b",
+      "rows": 29
+    },
+    {
+      "year": 2042,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2042_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2042-12-03T00%3A00%3A00Z&time_end=2042-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "981f31c6cd3566c8cb9430023941f86cfa422d9777aee9020dbd0c7baf028bf7",
+      "rows": 29
+    },
+    {
+      "year": 2042,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2042_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2042-12-03T00%3A00%3A00Z&time_end=2042-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "69d95c0acf6586e9c0c323724fb722561b080993bcff59f5d19e45ea9cc8c8fa",
+      "rows": 29
+    },
+    {
+      "year": 2043,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2043_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2043-12-10T00%3A00%3A00Z&time_end=2043-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "bbecec2c140cf5e6a8cf4fdce89e6b62dcdadceed64c6e29ce5cae98aaa74814",
+      "rows": 22
+    },
+    {
+      "year": 2043,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2043_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2043-12-10T00%3A00%3A00Z&time_end=2043-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f0aad4b1905c59b92ce4a0b89c1d3549d67c332d7c6463efdc56750aefd3a73b",
+      "rows": 22
+    },
+    {
+      "year": 2043,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2043_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2043-12-10T00%3A00%3A00Z&time_end=2043-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "bef570a26c711e87d09ed47c7b345ededb2a9cd97662a6a8389b094893259888",
+      "rows": 22
+    },
+    {
+      "year": 2043,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2043_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2043-12-10T00%3A00%3A00Z&time_end=2043-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0e36b51528ab50bee9d7385ea40cc9a4e174a827c8d0c2ca2a2073923ff3e7cf",
+      "rows": 22
+    },
+    {
+      "year": 2043,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2043_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2043-12-10T00%3A00%3A00Z&time_end=2043-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c5171ff5a49459e2038a37589fdf2eef57b9e3be0ac1c16c07da1b50fe06175d",
+      "rows": 22
+    },
+    {
+      "year": 2043,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2043_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2043-12-10T00%3A00%3A00Z&time_end=2043-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5c467f4a25747222c6aec96b456523db8749b40c89807042c34f8bfa2ff24c45",
+      "rows": 22
+    },
+    {
+      "year": 2044,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2044_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2044-12-16T00%3A00%3A00Z&time_end=2044-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fec21761abf07453d0fcce4fc632f5da129d49f514430f3a936872fd480ec0c2",
+      "rows": 16
+    },
+    {
+      "year": 2044,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2044_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2044-12-16T00%3A00%3A00Z&time_end=2044-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "80410bf6ad022563793aa1c74c009123fce8985fa1e70d217394e06338cd1cda",
+      "rows": 16
+    },
+    {
+      "year": 2044,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2044_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2044-12-16T00%3A00%3A00Z&time_end=2044-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0b24eb8ce783888eeea6bb361b44ba2866192308de07b6285e7485aa523be526",
+      "rows": 16
+    },
+    {
+      "year": 2044,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2044_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2044-12-16T00%3A00%3A00Z&time_end=2044-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "21448f5bfe7d4ab90f13c98be685d524a4af697f392174b5d6629e0defc1f8b6",
+      "rows": 16
+    },
+    {
+      "year": 2044,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2044_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2044-12-16T00%3A00%3A00Z&time_end=2044-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "304b1d29322969fd95e0309d79cd5a54053ca0fbbe125fae17ec2dd75de42d11",
+      "rows": 16
+    },
+    {
+      "year": 2044,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2044_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2044-12-16T00%3A00%3A00Z&time_end=2044-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d97bf7f022ad93070a1082a382796a758d81c1e651aada48dc154db41e4761e9",
+      "rows": 16
+    },
+    {
+      "year": 2045,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2045_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2045-12-23T00%3A00%3A00Z&time_end=2045-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "debd670e9ee8d0ae91b2717e12d5c8e2828b7118c4cac91e1b2632b69ae3eff5",
+      "rows": 9
+    },
+    {
+      "year": 2045,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2045_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2045-12-23T00%3A00%3A00Z&time_end=2045-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8304f3b969c99913c86e9de764d01c841815654a9a4343b342725f05d853a1dd",
+      "rows": 9
+    },
+    {
+      "year": 2045,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2045_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2045-12-23T00%3A00%3A00Z&time_end=2045-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "39dbcc597b1ac4448cc750fd8d0cb329c26078e80d5b38eecfde42d78d0f5f3c",
+      "rows": 9
+    },
+    {
+      "year": 2045,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2045_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2045-12-23T00%3A00%3A00Z&time_end=2045-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "12de5eebd1c100a83eabab36d9451817a05269b7d28e7c0d5512a036c8e0a502",
+      "rows": 9
+    },
+    {
+      "year": 2045,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2045_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2045-12-23T00%3A00%3A00Z&time_end=2045-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "bb6d30fb351e281d660812cdd436929929ca392908c0fa1435459fd6c3f6e4d4",
+      "rows": 9
+    },
+    {
+      "year": 2045,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2045_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2045-12-23T00%3A00%3A00Z&time_end=2045-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fcaaac8948e12dd919d0f4d0fb8b546be7bf2ee32d79e4d214e5a49de6ce7dd4",
+      "rows": 9
+    },
+    {
+      "year": 2046,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2046_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2046-12-30T00%3A00%3A00Z&time_end=2046-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "be94c67ae93f1647458bc534779f40fea8a3e1cd2ce2b3d78453bdef5bf5c0bc",
+      "rows": 2
+    },
+    {
+      "year": 2046,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2046_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2046-12-30T00%3A00%3A00Z&time_end=2046-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "2c8a7e20db5335178f028155781c302059db7b1f8ec55a3ad1d7696f5920e3d5",
+      "rows": 2
+    },
+    {
+      "year": 2046,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2046_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2046-12-30T00%3A00%3A00Z&time_end=2046-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e0979199410139d77c8b560ace92a457ca331763e49a7dbc62b100317b476406",
+      "rows": 2
+    },
+    {
+      "year": 2046,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2046_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2046-12-30T00%3A00%3A00Z&time_end=2046-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6bcc32ad129aec957e5d1d3d6636c59ebbc27d2ed77ad92363370f82660e7bb1",
+      "rows": 2
+    },
+    {
+      "year": 2046,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2046_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2046-12-30T00%3A00%3A00Z&time_end=2046-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e7ec0b71412a9bf06d798824c6b64b1489a3cddceecb1ecb93f61d1c1f1cf565",
+      "rows": 2
+    },
+    {
+      "year": 2046,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2046_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2046-12-30T00%3A00%3A00Z&time_end=2046-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c1996138ba6c601bfa0b41063cf252d032d304ead8c93013e70e1f6afbd5e6e0",
+      "rows": 2
+    },
+    {
+      "year": 2047,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2047_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2047-12-06T00%3A00%3A00Z&time_end=2047-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "98103ba0c1b53fe4bb119ba8e4c1813bfdd74230236a3600fbe5f8fd87767784",
+      "rows": 26
+    },
+    {
+      "year": 2047,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2047_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2047-12-06T00%3A00%3A00Z&time_end=2047-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "32cb9fb0faf789a78d0a95677c413c29661093878aee058104434bde5ae2be8f",
+      "rows": 26
+    },
+    {
+      "year": 2047,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2047_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2047-12-06T00%3A00%3A00Z&time_end=2047-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "718762475ad7dda25d7fbfe19efae99163bf38630ae4a71bf25103e5a765af42",
+      "rows": 26
+    },
+    {
+      "year": 2047,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2047_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2047-12-06T00%3A00%3A00Z&time_end=2047-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6225ab020de35c23855aa990555492772cf978e4a4771c697c906ce7af6c4cb9",
+      "rows": 26
+    },
+    {
+      "year": 2047,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2047_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2047-12-06T00%3A00%3A00Z&time_end=2047-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "4c6984def241707b432e36f5fb54dc7a26ab79c266a0cb2715afed0435f981e4",
+      "rows": 26
+    },
+    {
+      "year": 2047,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2047_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2047-12-06T00%3A00%3A00Z&time_end=2047-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a3d20c536934183ad64222dd130692b83ca81a32c9044e344774e2279c21df08",
+      "rows": 26
+    },
+    {
+      "year": 2048,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2048_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2048-12-12T00%3A00%3A00Z&time_end=2048-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6446e485656f12585de380176f666e39436554dd31fc5f037f34fa564e475d76",
+      "rows": 20
+    },
+    {
+      "year": 2048,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2048_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2048-12-12T00%3A00%3A00Z&time_end=2048-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "eefc74698b08da51a3baac27bf491677df1c9f6b05d2c223d95ee36913d0d905",
+      "rows": 20
+    },
+    {
+      "year": 2048,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2048_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2048-12-12T00%3A00%3A00Z&time_end=2048-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3ad3738d4c39a5b4ad7ee5414128fca23d97a2aabd590f97bf5a7263abd81f05",
+      "rows": 20
+    },
+    {
+      "year": 2048,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2048_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2048-12-12T00%3A00%3A00Z&time_end=2048-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "be6aa2ef83fc6e45690f8c7d4074e5d4a8cf24114d0c03c02997fbab60f8c282",
+      "rows": 20
+    },
+    {
+      "year": 2048,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2048_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2048-12-12T00%3A00%3A00Z&time_end=2048-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a67c0df4914ca374e360eed7432aca8597f6329f7f51dd1d3a2fb17f5fc02fed",
+      "rows": 20
+    },
+    {
+      "year": 2048,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2048_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2048-12-12T00%3A00%3A00Z&time_end=2048-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a9c3d16a048b5ba00210ecc19ca6e76ce87b79334da40a8f4f4c1e644b1b450a",
+      "rows": 20
+    },
+    {
+      "year": 2049,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2049_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2049-12-19T00%3A00%3A00Z&time_end=2049-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ff383e7488cf015c33bba441b11406c6b77558bc8a807f0666c8d66f7f206b0c",
+      "rows": 13
+    },
+    {
+      "year": 2049,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2049_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2049-12-19T00%3A00%3A00Z&time_end=2049-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "bd92b365603523bb6a45bf5962c88ae44334f15022e6b22a1872119e08730cb5",
+      "rows": 13
+    },
+    {
+      "year": 2049,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2049_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2049-12-19T00%3A00%3A00Z&time_end=2049-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ac4e8ea8433b3633b9c22a6092de2a18c102637bd99021d2bc8643f634ade86e",
+      "rows": 13
+    },
+    {
+      "year": 2049,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2049_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2049-12-19T00%3A00%3A00Z&time_end=2049-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b3060f8dbad6e3cfc2296940549b13c992778d8f0fcadbb8aa636479b8db91db",
+      "rows": 13
+    },
+    {
+      "year": 2049,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2049_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2049-12-19T00%3A00%3A00Z&time_end=2049-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "47d64678619bdb5a69605d7725950a5418392566911a3ce28673df9e6f82b239",
+      "rows": 13
+    },
+    {
+      "year": 2049,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2049_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2049-12-19T00%3A00%3A00Z&time_end=2049-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "44c167cd18479f4ac5bf8f95e033a28f43477cb6635599ff69f207e814f3b685",
+      "rows": 13
+    },
+    {
+      "year": 2050,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2050_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2050-12-26T00%3A00%3A00Z&time_end=2050-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d60cfa55f50b667b0a39ea986203e1b8ab304395c68c90660a67614003386c5e",
+      "rows": 6
+    },
+    {
+      "year": 2050,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2050_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2050-12-26T00%3A00%3A00Z&time_end=2050-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "14c3c51755fe64ebabb60eed0a64c410eb9631695e7f3d911c946e6e484244c0",
+      "rows": 6
+    },
+    {
+      "year": 2050,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2050_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2050-12-26T00%3A00%3A00Z&time_end=2050-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6d759a6f48f5d9b2f0dd869b89d0e3c61fc283609b2b9302fd03e2b114f6b68a",
+      "rows": 6
+    },
+    {
+      "year": 2050,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2050_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2050-12-26T00%3A00%3A00Z&time_end=2050-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b0879ff13a2d9dfed519ae0d4ddb6c9c9b55bea300a00f79dbe31c22d5365900",
+      "rows": 6
+    },
+    {
+      "year": 2050,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2050_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2050-12-26T00%3A00%3A00Z&time_end=2050-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "58817aa026f25ab5afb18c4f0cf29f8b6105223806bfcc7a6a0b402e85760319",
+      "rows": 6
+    },
+    {
+      "year": 2050,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2050_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2050-12-26T00%3A00%3A00Z&time_end=2050-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "89737aa98384c16c8036cda6d11b90c11ca3bd70808b79240c76cc407c548cee",
+      "rows": 6
+    },
+    {
+      "year": 2051,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2051_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2051-12-02T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9ea9d840626a015e464156ccdcab88ff56e383e71187a352c66d4786d50a15c0",
+      "rows": 30
+    },
+    {
+      "year": 2051,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2051_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2051-12-02T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f4a136a49d89af42db9d41de5979078bdc5a97b0bbad6a36e197708ec8ae05af",
+      "rows": 30
+    },
+    {
+      "year": 2051,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2051_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2051-12-02T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7f31dbd779317a43d1e41c75fcfe922f4d2ae502d02f605385501203e23adcce",
+      "rows": 30
+    },
+    {
+      "year": 2051,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2051_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2051-12-02T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f0c90f8457f59fad9d95af657d2182d48db0a440ab882b11c87c2dd77787e023",
+      "rows": 30
+    },
+    {
+      "year": 2051,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2051_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2051-12-02T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "bfa89a14770915226883e0c70b20dccfbeb4e4e220fdaa0138bfac58ffa60d48",
+      "rows": 30
+    },
+    {
+      "year": 2051,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2051_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2051-12-02T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "4b21942f775ed4d7ff9cef01d42cb0b915179dca476ad47fadc802c8dbc0bfc4",
+      "rows": 30
+    },
+    {
+      "year": 2052,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2052_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2052-12-08T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "67d20f0e38feab001f672ab7ee8c038d9429ad8176006091218915fdcf22b0ab",
+      "rows": 24
+    },
+    {
+      "year": 2052,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2052_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2052-12-08T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9ce065b732de24373a36408445e02d9ae1e80d6451d745a455333a0d959c7c63",
+      "rows": 24
+    },
+    {
+      "year": 2052,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2052_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2052-12-08T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "738e1435e98813101c74564636b708a178874285c260690843bb892f051335ae",
+      "rows": 24
+    },
+    {
+      "year": 2052,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2052_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2052-12-08T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7b5d20795cec16b14e959f68c23cbf90fa55c360ef9bda6d85a0126e4aa0e4ca",
+      "rows": 24
+    },
+    {
+      "year": 2052,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2052_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2052-12-08T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0c2d5591087c7232573fc4a20a3033cbda4af653e4e0184231585113fa141a72",
+      "rows": 24
+    },
+    {
+      "year": 2052,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2052_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2052-12-08T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5785d1efcae284fc5d94c6792035e0253ec07c6f3a3cb8a202ef793821910a28",
+      "rows": 24
+    },
+    {
+      "year": 2053,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2053_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2053-12-15T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3c6546b3092c66b7ba4dd25b9731c56896d9421610c314428a71dc6661264bd7",
+      "rows": 17
+    },
+    {
+      "year": 2053,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2053_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2053-12-15T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "17668b311374d46fc113e24d77c53cc16b7236b6622a4228b4b0fd0a878d67c0",
+      "rows": 17
+    },
+    {
+      "year": 2053,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2053_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2053-12-15T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "899aa2464300aa642e416c20fba6b0d37a5e5cdb09c7a4be21bec86fe05d21a3",
+      "rows": 17
+    },
+    {
+      "year": 2053,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2053_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2053-12-15T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0eddce7f503527a96ce7825d38f602322ad4a900dd698d99846b129341a8ef97",
+      "rows": 17
+    },
+    {
+      "year": 2053,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2053_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2053-12-15T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3dca1cdb97f373ccc4c9c95ce73000ac914105a59cac47b5eddfb9ceebf772aa",
+      "rows": 17
+    },
+    {
+      "year": 2053,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2053_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2053-12-15T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d5ca8324f35eb6923928d19709e8dcfd752d8a4f8e675c0d336d3ecd39b18391",
+      "rows": 17
+    },
+    {
+      "year": 2054,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2054_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2054-12-22T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "abcd90d642d2fe703697057def2df333bfd3a86d85f0dd4ccb8cb5b49c2f659c",
+      "rows": 10
+    },
+    {
+      "year": 2054,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2054_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2054-12-22T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e32b3162426266c483c54cf4023e31fd8de287d86bee82af880782dff46f398e",
+      "rows": 10
+    },
+    {
+      "year": 2054,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2054_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2054-12-22T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e7a87071013fe6501de4d23f336f791d2f00d32ff3b27c53876c81aac7750983",
+      "rows": 10
+    },
+    {
+      "year": 2054,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2054_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2054-12-22T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ca11dfbe763dd9f6be92e8da14a0b9256c0cdedf74dbc2b1bc8091f7fa3a7546",
+      "rows": 10
+    },
+    {
+      "year": 2054,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2054_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2054-12-22T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "56eb8fd2c45b8ece4034b4da47080eb82e6c24dd0677fc0f6209423fb112a809",
+      "rows": 10
+    },
+    {
+      "year": 2054,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2054_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2054-12-22T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fd9c0781ed81e4faf77f2d153c1761d25f2680654caaa9aa78429d214ca544c4",
+      "rows": 10
+    },
+    {
+      "year": 2055,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2055_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2055-12-29T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "965c92af078b0699b3de7c5555c79790e64b0f5ad08d2d96b77bf28f1ccc1f76",
+      "rows": 3
+    },
+    {
+      "year": 2055,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2055_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2055-12-29T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d6ba8f87ec03a9daad855d506bf56356b488af3bd47fa7b4ecf7f934cfdfb663",
+      "rows": 3
+    },
+    {
+      "year": 2055,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2055_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2055-12-29T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "91f9f069fd135c7886c93032528f4bff751c31bc6af3c27e1e994ea10d9dd8b2",
+      "rows": 3
+    },
+    {
+      "year": 2055,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2055_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2055-12-29T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "418a4bc045bec5d3c1719b3585b03884466e222d77441565485e758665761312",
+      "rows": 3
+    },
+    {
+      "year": 2055,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2055_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2055-12-29T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "39890c095bdad6b03ef621458b0a3fc8be470152394712ad62084b83e2b710db",
+      "rows": 3
+    },
+    {
+      "year": 2055,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2055_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2055-12-29T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "39816eba4ee8d2c49f1d531a0350cb04bcf40bd06a85c0b3a61c1cac0a5b5f21",
+      "rows": 3
+    },
+    {
+      "year": 2056,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2056_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2056-12-04T00%3A00%3A00Z&time_end=2056-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e4bfcab0bfc4495c23ce48deadaed49fa35bbd57528156671a2c53cd68fc659f",
+      "rows": 28
+    },
+    {
+      "year": 2056,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2056_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2056-12-04T00%3A00%3A00Z&time_end=2056-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d728c97aef93d9947e14173469e964376738776b6f7f87dded4e849d94dd5b6c",
+      "rows": 28
+    },
+    {
+      "year": 2056,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2056_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2056-12-04T00%3A00%3A00Z&time_end=2056-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c0eef0c71a56f48f77249ef9367dec5c02518fae80d02c07b5739656ad354f96",
+      "rows": 28
+    },
+    {
+      "year": 2056,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2056_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2056-12-04T00%3A00%3A00Z&time_end=2056-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c8f127262eeccee01b59c7dc589b2189c9d039a3e1afe021039c6b735af1139f",
+      "rows": 28
+    },
+    {
+      "year": 2056,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2056_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2056-12-04T00%3A00%3A00Z&time_end=2056-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0ed6949805b402918449bf29172c51d80ec64a347a5fcc4212edcc65d37a9628",
+      "rows": 28
+    },
+    {
+      "year": 2056,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2056_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2056-12-04T00%3A00%3A00Z&time_end=2056-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "164ce0edca98536a466ef19f94dd3b28237a5e36de4d66e2561c6b9d757918a4",
+      "rows": 28
+    },
+    {
+      "year": 2057,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2057_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2057-12-11T00%3A00%3A00Z&time_end=2057-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "e9d94da8f45f82879bc06b573a8369b046b298643ce3ba278854cff33c64630b",
+      "rows": 21
+    },
+    {
+      "year": 2057,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2057_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2057-12-11T00%3A00%3A00Z&time_end=2057-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8bb9ff821cf74b019433b25c15228a0b7e85c8df8f5426e135a2a8bb7e595897",
+      "rows": 21
+    },
+    {
+      "year": 2057,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2057_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2057-12-11T00%3A00%3A00Z&time_end=2057-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d7005b197dcdc234f46ec70895851d829532f46dcd3eb401e3c4996df6ad3f98",
+      "rows": 21
+    },
+    {
+      "year": 2057,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2057_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2057-12-11T00%3A00%3A00Z&time_end=2057-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "09bb4b3fab1af5977d6e6dd4030121ea50f888f58581a759c625dd9857b9d094",
+      "rows": 21
+    },
+    {
+      "year": 2057,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2057_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2057-12-11T00%3A00%3A00Z&time_end=2057-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b245241e0b7ee8668cd4eda415e61eff5cea01a6b3d4eef4da0e098c5d3cb3b5",
+      "rows": 21
+    },
+    {
+      "year": 2057,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2057_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2057-12-11T00%3A00%3A00Z&time_end=2057-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c69a2270009d5eff6f992f12837651cbcc0e388fc4313599d56964ce4097fc42",
+      "rows": 21
+    },
+    {
+      "year": 2058,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2058_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2058-12-18T00%3A00%3A00Z&time_end=2058-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3035dc8f9ed88780450d3353bd10a04f7083c40feca8a435926060d697ae46ff",
+      "rows": 14
+    },
+    {
+      "year": 2058,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2058_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2058-12-18T00%3A00%3A00Z&time_end=2058-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "54b98beb40bfd5d2747fd8f186f9404fbf2e4f79be97be284cb391763666d7ba",
+      "rows": 14
+    },
+    {
+      "year": 2058,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2058_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2058-12-18T00%3A00%3A00Z&time_end=2058-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "dd098332f8eb3c1fbfd5b5abff92cad4ed37a6e744eb38fe032f6be70539c3fe",
+      "rows": 14
+    },
+    {
+      "year": 2058,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2058_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2058-12-18T00%3A00%3A00Z&time_end=2058-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "189d17514a08714fa9ae142b044748e63e6a3da4ca63e8e49e84c47457c8f315",
+      "rows": 14
+    },
+    {
+      "year": 2058,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2058_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2058-12-18T00%3A00%3A00Z&time_end=2058-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ca788bee2cf4e4de9ba6addc3fb3c3de7c99f8e0f993d0b335d6ce3b1d00ae92",
+      "rows": 14
+    },
+    {
+      "year": 2058,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2058_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2058-12-18T00%3A00%3A00Z&time_end=2058-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c382d035fa860d0d5d652ef59b5965ba329dbe161c0b13b530fafed1c3a1393d",
+      "rows": 14
+    },
+    {
+      "year": 2059,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2059_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2059-12-25T00%3A00%3A00Z&time_end=2059-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a9c05e6b575dfacfb59cb8ac6e89d839cab95b15d86ced3a136d3692231916f1",
+      "rows": 7
+    },
+    {
+      "year": 2059,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2059_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2059-12-25T00%3A00%3A00Z&time_end=2059-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3957fab92be1648536b97a3b103e1a1c4443c38f858594f4fccd29ad047a0ed9",
+      "rows": 7
+    },
+    {
+      "year": 2059,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2059_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2059-12-25T00%3A00%3A00Z&time_end=2059-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "be25f8b10c0d0163063d1aebb70b7d73c0b051ead283748ef54a52aef31b05e2",
+      "rows": 7
+    },
+    {
+      "year": 2059,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2059_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2059-12-25T00%3A00%3A00Z&time_end=2059-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "780b9de9a7f654b29da96eed2a365339d26385499c05aa76b7ef40a69d09b1a0",
+      "rows": 7
+    },
+    {
+      "year": 2059,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2059_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2059-12-25T00%3A00%3A00Z&time_end=2059-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3d9c83c9164f6b297285367c2ac9f51cedd2f3bffa421edf73efec9fc65c684c",
+      "rows": 7
+    },
+    {
+      "year": 2059,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2059_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2059-12-25T00%3A00%3A00Z&time_end=2059-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "749b2b835b109fa41aa2f1cf2eadf34f98aa7fe6db9166adf621019d58584352",
+      "rows": 7
+    },
+    {
+      "year": 2061,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2061_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2061-12-07T00%3A00%3A00Z&time_end=2061-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7aeb977a09446aceaad2d5393984cbd304757c6ab4360706d70d741e6c6877a4",
+      "rows": 25
+    },
+    {
+      "year": 2061,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2061_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2061-12-07T00%3A00%3A00Z&time_end=2061-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "b07faed5fa358a98e4769eca3a493e1e957de7fe207eff87c372a048fe4a6a41",
+      "rows": 25
+    },
+    {
+      "year": 2061,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2061_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2061-12-07T00%3A00%3A00Z&time_end=2061-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "68a4b62632bfc44486034add28a91290ad851ca1bd4c79a8751793f3677335fd",
+      "rows": 25
+    },
+    {
+      "year": 2061,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2061_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2061-12-07T00%3A00%3A00Z&time_end=2061-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "79aa88e954dbe4d92ab21c08483be4e952d99410ef80065e0f6478e656a0929d",
+      "rows": 25
+    },
+    {
+      "year": 2061,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2061_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2061-12-07T00%3A00%3A00Z&time_end=2061-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5568c6f7c2e59409f13484864d8622ac497b2bd6b68f6aa784bcd11bac079316",
+      "rows": 25
+    },
+    {
+      "year": 2061,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2061_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2061-12-07T00%3A00%3A00Z&time_end=2061-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "451b53658689d8fb580e528de2e1c9509956a7dc99d04ad352d24dfd4db91d28",
+      "rows": 25
+    },
+    {
+      "year": 2062,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2062_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2062-12-14T00%3A00%3A00Z&time_end=2062-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6e3bd46ec28f97f09c1a54c850ca7dac4e665455fe70d10490ce136e6e0834b2",
+      "rows": 18
+    },
+    {
+      "year": 2062,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2062_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2062-12-14T00%3A00%3A00Z&time_end=2062-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fecf670a3af374f81924919d514584b2f1410b52ef73a6f413bdb301f1ada221",
+      "rows": 18
+    },
+    {
+      "year": 2062,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2062_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2062-12-14T00%3A00%3A00Z&time_end=2062-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "343dadca64a4ad7ccc555aae192f2201ad61904f4c6f122d955314703898d096",
+      "rows": 18
+    },
+    {
+      "year": 2062,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2062_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2062-12-14T00%3A00%3A00Z&time_end=2062-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d685ba69c113c804b012fc1d01ed7121c1c97ec2771df829e4299eba376616a7",
+      "rows": 18
+    },
+    {
+      "year": 2062,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2062_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2062-12-14T00%3A00%3A00Z&time_end=2062-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f47e65006055774402d9cc33d6a15afc18122c5b4307518102027586c90b562f",
+      "rows": 18
+    },
+    {
+      "year": 2062,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2062_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2062-12-14T00%3A00%3A00Z&time_end=2062-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "ac8de0480a934c46323c30bf5b1e98a61b3ce5342f25c54e46f6b003efa0ca90",
+      "rows": 18
+    },
+    {
+      "year": 2063,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2063_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2063-12-21T00%3A00%3A00Z&time_end=2063-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a07bd2a5caebec2130ef448f3b483625ff644e225dd9fd6df89b40b291a6528d",
+      "rows": 11
+    },
+    {
+      "year": 2063,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2063_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2063-12-21T00%3A00%3A00Z&time_end=2063-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "fdce8fa8fca59a1e3ffb98c8c954b1e3597c48cc91687194f7b28a76d3145650",
+      "rows": 11
+    },
+    {
+      "year": 2063,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2063_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2063-12-21T00%3A00%3A00Z&time_end=2063-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "619eff06ac71d1e51b6b696b837d672b8323e451a112c36c25e584c43e85e30f",
+      "rows": 11
+    },
+    {
+      "year": 2063,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2063_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2063-12-21T00%3A00%3A00Z&time_end=2063-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "053dedfb2758f719b4f44190cf73e10dce7849618f3f592b04ec0c45f3eac490",
+      "rows": 11
+    },
+    {
+      "year": 2063,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2063_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2063-12-21T00%3A00%3A00Z&time_end=2063-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "28fc6e2de00aa35632d0b050d8907e87bfa5bb3c9a6c37d5cd28a56b56f4fc78",
+      "rows": 11
+    },
+    {
+      "year": 2063,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2063_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2063-12-21T00%3A00%3A00Z&time_end=2063-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "a4a60fb7e20fc94fec8c7b25c9044e14b43ca24411d50014fab6956a9003dc43",
+      "rows": 11
+    },
+    {
+      "year": 2064,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2064_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2064-12-27T00%3A00%3A00Z&time_end=2064-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "08dfaa99555b3eb7c593f3d0945628fa7430ee9e23d33a0b8f67056989410511",
+      "rows": 5
+    },
+    {
+      "year": 2064,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2064_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2064-12-27T00%3A00%3A00Z&time_end=2064-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5ffa29c2d1c9b2646e71e34901458fe14dfdf1defd9583ba07077775ba9ce625",
+      "rows": 5
+    },
+    {
+      "year": 2064,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2064_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2064-12-27T00%3A00%3A00Z&time_end=2064-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "18dc8d2dc6f90759a963da9c1905809d67e1a9be623c9b78a5747b6e105da16f",
+      "rows": 5
+    },
+    {
+      "year": 2064,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2064_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2064-12-27T00%3A00%3A00Z&time_end=2064-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7c23eab13c6977f117e4a50c83fa967a0f8e263a7abe08c8cdf4a7459547a510",
+      "rows": 5
+    },
+    {
+      "year": 2064,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2064_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2064-12-27T00%3A00%3A00Z&time_end=2064-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "3a49dfe8143279e51a143f724a14ce908e725abf4527a279dc00bcbdcfde2a03",
+      "rows": 5
+    },
+    {
+      "year": 2064,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2064_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2064-12-27T00%3A00%3A00Z&time_end=2064-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0d1b571fa30ed82c0b2152aaa9111d5b1039fc95d9d03d405f24d33bc265a4f5",
+      "rows": 5
+    },
+    {
+      "year": 2065,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2065_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2065-12-03T00%3A00%3A00Z&time_end=2065-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "64e710161727cad81e974be4b6b5561a9798423fd9348d53a3945ff380f59c6e",
+      "rows": 29
+    },
+    {
+      "year": 2065,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2065_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2065-12-03T00%3A00%3A00Z&time_end=2065-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f2e62b633aa047a22cda76553ab4aef2efd7d895d1c3d5eae1dae61930ff51a8",
+      "rows": 29
+    },
+    {
+      "year": 2065,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2065_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2065-12-03T00%3A00%3A00Z&time_end=2065-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "48a7532326549e94516371883be249b2065ef821977464ef725c1528275a1347",
+      "rows": 29
+    },
+    {
+      "year": 2065,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2065_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2065-12-03T00%3A00%3A00Z&time_end=2065-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "96463e884d281ed9d40a9fafb23eb57beb366857529a4a059aeaae81f74826c9",
+      "rows": 29
+    },
+    {
+      "year": 2065,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2065_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2065-12-03T00%3A00%3A00Z&time_end=2065-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "031a25b23d55e68730c4557dd6f9ccbb1c55e255de63c672e4957a49f6a8d59f",
+      "rows": 29
+    },
+    {
+      "year": 2065,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2065_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2065-12-03T00%3A00%3A00Z&time_end=2065-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f7cc5bb7980759fd1d15bfafab5a661b8adcf78d3a1570cd6450e0cf3a54b0cb",
+      "rows": 29
+    },
+    {
+      "year": 2066,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2066_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2066-12-10T00%3A00%3A00Z&time_end=2066-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6eaecdd5d0490f730729f7e9c183dd5709ef27bd3903753a5cf8385b46caf9b8",
+      "rows": 22
+    },
+    {
+      "year": 2066,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2066_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2066-12-10T00%3A00%3A00Z&time_end=2066-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "88cac998acd41391dd13b3a90bd9d28db5a563e6fd9d0e6cae8a76a1b3f34be5",
+      "rows": 22
+    },
+    {
+      "year": 2066,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2066_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2066-12-10T00%3A00%3A00Z&time_end=2066-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0393c0037ebb137afbd6e11a39f96444cb8af3cae68b49bfb8a30f8229080a8f",
+      "rows": 22
+    },
+    {
+      "year": 2066,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2066_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2066-12-10T00%3A00%3A00Z&time_end=2066-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "189ef7daea56fb63e0f7b2fdf87de3b615eab06fe979ba2fd0cbccc401d20921",
+      "rows": 22
+    },
+    {
+      "year": 2066,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2066_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2066-12-10T00%3A00%3A00Z&time_end=2066-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "df6320ab129fce196234e1ac4bf6e31ae210fced136a8eb96890a3268aa20c97",
+      "rows": 22
+    },
+    {
+      "year": 2066,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2066_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2066-12-10T00%3A00%3A00Z&time_end=2066-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7f3c13187f72faaca94cc77972d8fc7d6810fc94f3e51d8d76989f8778078592",
+      "rows": 22
+    },
+    {
+      "year": 2067,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2067_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2067-12-17T00%3A00%3A00Z&time_end=2067-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "9a80abf12ae268aec45fc614354dfdcf9eeb56fe23198506309ea01e9e8db314",
+      "rows": 15
+    },
+    {
+      "year": 2067,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2067_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2067-12-17T00%3A00%3A00Z&time_end=2067-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f5ac4c12b79e0b47a7f8101fbc42f933e9711c5c223a6105aa07905cb9648717",
+      "rows": 15
+    },
+    {
+      "year": 2067,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2067_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2067-12-17T00%3A00%3A00Z&time_end=2067-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "d684fa5fc627854dd4b10e934ac4a88ead7d086d9f46803f193d7ea6d5d8e00a",
+      "rows": 15
+    },
+    {
+      "year": 2067,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2067_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2067-12-17T00%3A00%3A00Z&time_end=2067-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "bd2071344cd2ed5c3a4b78aac01e13a732ebd277593ccd298cfe9c03562d9cc6",
+      "rows": 15
+    },
+    {
+      "year": 2067,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2067_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2067-12-17T00%3A00%3A00Z&time_end=2067-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f321a3b8801cd270a35204101a268628ddd53b187620729504ccc0e3a98f2759",
+      "rows": 15
+    },
+    {
+      "year": 2067,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2067_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2067-12-17T00%3A00%3A00Z&time_end=2067-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "8638757da47761889be537a3fcfc5f2eabebc6a8a0dbf7588ddf6e724774a07d",
+      "rows": 15
+    },
+    {
+      "year": 2068,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2068_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2068-12-23T00%3A00%3A00Z&time_end=2068-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "7ef0b0d326aa5d6cd29a3d73c64108a7d60fb78a2b6f121d8c4112d24e5257ce",
+      "rows": 9
+    },
+    {
+      "year": 2068,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2068_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2068-12-23T00%3A00%3A00Z&time_end=2068-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5457297bad2e89c0905bba9af4d98279dc58d90cb6ac47d85ac3e138797ecd37",
+      "rows": 9
+    },
+    {
+      "year": 2068,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2068_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2068-12-23T00%3A00%3A00Z&time_end=2068-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0ebe7e539ef537b445546a5a31be82c00bfb6568b635c6d4d12958057536dc8d",
+      "rows": 9
+    },
+    {
+      "year": 2068,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2068_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2068-12-23T00%3A00%3A00Z&time_end=2068-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6f0cb7902c58d17eb5fa2ee52ae09f7de9619a563448e889178d3f8ecb60dee2",
+      "rows": 9
+    },
+    {
+      "year": 2068,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2068_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2068-12-23T00%3A00%3A00Z&time_end=2068-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "753e5314a2ca6d1d5ac4bc299b36e15678e48a33c67f8b88e21adf41eafbbfa2",
+      "rows": 9
+    },
+    {
+      "year": 2068,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2068_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2068-12-23T00%3A00%3A00Z&time_end=2068-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "61f62499a05f0cadf8ee3be1c3cee776feef9820e3e9377bdc521085b05e3026",
+      "rows": 9
+    },
+    {
+      "year": 2069,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2069_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2069-12-30T00%3A00%3A00Z&time_end=2069-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "0c8ea12406b2e72bb293d6155bf2c39dce10ee712b2e2dd7bb3397bb60078dbd",
+      "rows": 2
+    },
+    {
+      "year": 2069,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2069_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2069-12-30T00%3A00%3A00Z&time_end=2069-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "375ad4a2498db64e60480c3ca527ce646db6710f34614f0a9e50c53c989eeca9",
+      "rows": 2
+    },
+    {
+      "year": 2069,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2069_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2069-12-30T00%3A00%3A00Z&time_end=2069-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "c6e248b67791f54d01652cef8ceb3c3ce46e74bd471ba6f5613321ed5ef34194",
+      "rows": 2
+    },
+    {
+      "year": 2069,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2069_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2069-12-30T00%3A00%3A00Z&time_end=2069-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "6f0b62d5aba9f0295e44cb89e4be555408cbb0d1d1db65cc82be766f7ad2d4ce",
+      "rows": 2
+    },
+    {
+      "year": 2069,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2069_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2069-12-30T00%3A00%3A00Z&time_end=2069-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "138f7ac8566f6a025178e6ec2a7df212b8a0c58f8c44a3c0795d77860c01f0eb",
+      "rows": 2
+    },
+    {
+      "year": 2069,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2069_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2069-12-30T00%3A00%3A00Z&time_end=2069-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "f38332ae564d66097c48ded5b684486dc4d67496dd4f51443d5e8aaac1da64db",
+      "rows": 2
+    },
+    {
+      "year": 2070,
+      "variable": "hurs",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/hurs/hurs_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2070_v2.0.nc?var=hurs&latitude=41.7&longitude=-95.8&time_start=2070-12-06T00%3A00%3A00Z&time_end=2070-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "5ee0cf09565d29fdeb97b6587e551af854230beec1fbe2feba6d2dd05f5eae15",
+      "rows": 26
+    },
+    {
+      "year": 2070,
+      "variable": "pr",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/pr/pr_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2070_v2.0.nc?var=pr&latitude=41.7&longitude=-95.8&time_start=2070-12-06T00%3A00%3A00Z&time_end=2070-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "42de28533d906a5e2447a30f6d522d2188c041c4120119ed24ebfd922a106004",
+      "rows": 26
+    },
+    {
+      "year": 2070,
+      "variable": "rsds",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/rsds/rsds_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2070_v2.0.nc?var=rsds&latitude=41.7&longitude=-95.8&time_start=2070-12-06T00%3A00%3A00Z&time_end=2070-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "cf8823572c6e5dfa61a50d375656d31b3181e8019c93650c3fa5001c270ec340",
+      "rows": 26
+    },
+    {
+      "year": 2070,
+      "variable": "sfcWind",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/sfcWind/sfcWind_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2070_v2.0.nc?var=sfcWind&latitude=41.7&longitude=-95.8&time_start=2070-12-06T00%3A00%3A00Z&time_end=2070-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "81888f3696fdc5a293bde426541e68ae939e33e59e8319f9cba157be1646ac9f",
+      "rows": 26
+    },
+    {
+      "year": 2070,
+      "variable": "tasmax",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmax/tasmax_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2070_v2.0.nc?var=tasmax&latitude=41.7&longitude=-95.8&time_start=2070-12-06T00%3A00%3A00Z&time_end=2070-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "01d89cadf357184d2f484c23217dc1f598eb3b76814d8daa38f7533f6a4d3af0",
+      "rows": 26
+    },
+    {
+      "year": 2070,
+      "variable": "tasmin",
+      "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/MPI-ESM1-2-LR/ssp245/r1i1p1f1/tasmin/tasmin_day_MPI-ESM1-2-LR_ssp245_r1i1p1f1_gn_2070_v2.0.nc?var=tasmin&latitude=41.7&longitude=-95.8&time_start=2070-12-06T00%3A00%3A00Z&time_end=2070-12-31T23%3A59%3A59Z&accept=csv",
+      "sha256": "da6d7143674160271d377d27314c6c76593abbeeff9cd253555c998133c3a592",
+      "rows": 26
+    }
+  ]
+}

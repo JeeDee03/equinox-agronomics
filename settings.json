@@ -1,0 +1,220 @@
+{
+  "site": {
+    "id": "loess-hills-reference",
+    "latitude": 41.7,
+    "longitude": -95.8,
+    "reference_cycle": [
+      "maize",
+      "soybean"
+    ],
+    "reference_phase": 0,
+    "management_observed": false
+  },
+  "historical": [
+    1996,
+    2025
+  ],
+  "climate_baseline_start": 1998,
+  "future": [
+    2040,
+    2070
+  ],
+  "cycles": [
+    [
+      "maize",
+      "soybean"
+    ],
+    [
+      "maize",
+      "maize",
+      "soybean"
+    ],
+    [
+      "maize"
+    ],
+    [
+      "maize",
+      "sorghum",
+      "soybean"
+    ],
+    [
+      "maize",
+      "soybean",
+      "sorghum",
+      "sunflower"
+    ],
+    [
+      "soybean",
+      "winter_wheat"
+    ],
+    [
+      "maize",
+      "soybean",
+      "oats"
+    ],
+    [
+      "alfalfa",
+      "alfalfa",
+      "maize",
+      "oats"
+    ]
+  ],
+  "covers": [
+    "none",
+    "postharvest_rye",
+    "early_rye"
+  ],
+  "tillage": [
+    "no_till",
+    "conventional"
+  ],
+  "irrigation_alpha": [
+    1.0,
+    0.5
+  ],
+  "sowing": [
+    "temperature"
+  ],
+  "capacity_mm_day": 8.0,
+  "equipment": {
+    "cash_crop_planting": null,
+    "grain_harvest": null,
+    "direct_seeding": null,
+    "conventional_tillage": null,
+    "cover_drilling": null,
+    "interseeding": null,
+    "cover_termination": null,
+    "irrigation": null,
+    "hay_cutting_and_baling": null
+  },
+  "failure_limit": 0.1,
+  "failed_model_share_limit": 0.25,
+  "calendar_skip_limit": 0.1,
+  "tail_weight": 0.5,
+  "management_profiles": [
+    {
+      "name": "No-loss trial",
+      "max_yield_loss": 0.0,
+      "min_ks": 1.0
+    },
+    {
+      "name": "Moderate trial",
+      "max_yield_loss": 0.05,
+      "min_ks": 0.9
+    },
+    {
+      "name": "Flexible trial",
+      "max_yield_loss": 0.1,
+      "min_ks": 0.8
+    }
+  ],
+  "required_water_profile": null,
+  "initializations": [
+    "wet",
+    "dry"
+  ],
+  "pilot_management": {
+    "maize-soybean": [
+      [
+        "none",
+        "no_till",
+        1
+      ],
+      [
+        "none",
+        "no_till",
+        0.5
+      ],
+      [
+        "none",
+        "conventional",
+        1
+      ],
+      [
+        "postharvest_rye",
+        "no_till",
+        1
+      ],
+      [
+        "postharvest_rye",
+        "no_till",
+        0.5
+      ],
+      [
+        "early_rye",
+        "no_till",
+        1
+      ]
+    ],
+    "maize-maize-soybean": [
+      [
+        "none",
+        "no_till",
+        1
+      ],
+      [
+        "postharvest_rye",
+        "no_till",
+        1
+      ],
+      [
+        "early_rye",
+        "no_till",
+        1
+      ]
+    ],
+    "maize": [
+      [
+        "none",
+        "no_till",
+        1
+      ],
+      [
+        "none",
+        "no_till",
+        0.5
+      ]
+    ],
+    "maize-sorghum-soybean": [
+      [
+        "none",
+        "no_till",
+        1
+      ]
+    ],
+    "maize-soybean-sorghum-sunflower": [
+      [
+        "none",
+        "no_till",
+        1.0
+      ]
+    ],
+    "soybean-winter_wheat": [
+      [
+        "none",
+        "no_till",
+        1.0
+      ]
+    ],
+    "maize-soybean-oats": [
+      [
+        "none",
+        "no_till",
+        1.0
+      ]
+    ],
+    "alfalfa-alfalfa-maize-oats": [
+      [
+        "none",
+        "no_till",
+        1.0
+      ]
+    ]
+  },
+  "calibrated_climate_coefficients": {},
+  "coefficient_training_end": 2020,
+  "screen_all_cycles": true,
+  "unsown_cost_treatment": "committed",
+  "maize_after_maize_factor": 0.86,
+  "irrigation_cost_scale": 1.0
+}

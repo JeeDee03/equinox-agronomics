@@ -1,0 +1,61 @@
+{
+  "collection": "hls2-l30",
+  "primary_source": "https://hls.gsfc.nasa.gov/data-access-and-tools/",
+  "stac_api": "https://planetarycomputer.microsoft.com/api/stac/v1",
+  "point_api": "https://planetarycomputer.microsoft.com/api/data/v1/item/point/",
+  "period": [
+    "2016-01-01",
+    "2026-11-15"
+  ],
+  "metrics_period": "2016\u20132025 full historical years; 2026 incomplete rows archived separately",
+  "method": "One least-cloudy Landsat scene per month using T15TTG; per-point QA bits 0\u20135 off (cirrus/cloud/adjacent/shadow/snow/water), reject high aerosol and invalid reflectance. NDVI=(NIR-red)/(NIR+red); NDTI=(SWIR1-SWIR2)/(SWIR1+SWIR2). Nearest 30 m pixel at each coordinate.",
+  "interpretation": "Sparse sample of pixel greenness and spectral tillage proxies. Greenness can include weeds or other plants. Soil moisture, background and crop residues also affect NDTI. Neither crop identity nor tillage, residue percentage, rye or physiological maturity can be established by a threshold alone.",
+  "sha256": "f36eab12b623d04961fc39dafd076434d52559d5b31918e01610bae9941a9468",
+  "sites": {
+    "reference": {
+      "coordinate": [
+        41.7,
+        -95.8
+      ],
+      "sampled_dates": 85,
+      "accepted_dates": 45,
+      "earliest_accepted": "2017-08-17",
+      "latest_accepted": "2026-10-05",
+      "spring_median_ndti": 0.1387038158691702,
+      "summer_median_ndvi": 0.7197891321978913,
+      "nov_apr_sample_n": 15,
+      "nov_apr_samples_ndvi_over_0_35": 1,
+      "nov_apr_max_ndvi": 0.4073469387755102
+    },
+    "soil_pilot_A": {
+      "coordinate": [
+        41.725164,
+        -95.873096
+      ],
+      "sampled_dates": 85,
+      "accepted_dates": 57,
+      "earliest_accepted": "2017-08-17",
+      "latest_accepted": "2026-10-05",
+      "spring_median_ndti": 0.10281264143902816,
+      "summer_median_ndvi": 0.8792833173640315,
+      "nov_apr_sample_n": 19,
+      "nov_apr_samples_ndvi_over_0_35": 0,
+      "nov_apr_max_ndvi": 0.26688632619439867
+    },
+    "soil_pilot_B": {
+      "coordinate": [
+        41.726629,
+        -95.873042
+      ],
+      "sampled_dates": 85,
+      "accepted_dates": 55,
+      "earliest_accepted": "2017-11-21",
+      "latest_accepted": "2026-10-05",
+      "spring_median_ndti": 0.09561022479210729,
+      "summer_median_ndvi": 0.8536170212765958,
+      "nov_apr_sample_n": 18,
+      "nov_apr_samples_ndvi_over_0_35": 0,
+      "nov_apr_max_ndvi": 0.24899274778404512
+    }
+  }
+}

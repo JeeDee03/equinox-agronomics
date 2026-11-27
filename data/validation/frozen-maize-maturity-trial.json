@@ -1,0 +1,120 @@
+{
+  "crop": "maize",
+  "native_profile": "MaizeGDD",
+  "thermal_method": 3,
+  "tbase_c": 8.0,
+  "tupper_c": 30.0,
+  "native_maturity_gdd": 1700.0,
+  "fitted_maturity_gdd": 1820.9275,
+  "kappa": 1.0711338235294117,
+  "sowing_threshold_c": 14.75,
+  "fit": "Median thermal sum from predicted planting to estimated district 50% mature date, trained through 2015; this tests potential thermal timing only.",
+  "development": {
+    "n_reference": 18,
+    "n_matched": 18,
+    "unreached_events": 0,
+    "difference_of_median_calendar_dates_days": -2.0,
+    "median_signed_error_days": -0.5,
+    "median_absolute_error_days": 7.5,
+    "mae_days": 8.555555555555555,
+    "mean_bias_days": 1.1111111111111112,
+    "within_weekly_bracket_fraction": 0.2222222222222222,
+    "screen_pass": true
+  },
+  "held_out": {
+    "n_reference": 10,
+    "n_matched": 10,
+    "unreached_events": 0,
+    "difference_of_median_calendar_dates_days": -9.5,
+    "median_signed_error_days": -10.0,
+    "median_absolute_error_days": 10.0,
+    "mae_days": 9.0,
+    "mean_bias_days": -9.0,
+    "within_weekly_bracket_fraction": 0.1,
+    "screen_pass": false
+  },
+  "native_held_out": {
+    "n_reference": 10,
+    "n_matched": 10,
+    "unreached_events": 0,
+    "difference_of_median_calendar_dates_days": -19.0,
+    "median_signed_error_days": -19.5,
+    "median_absolute_error_days": 19.5,
+    "mae_days": 18.2,
+    "mean_bias_days": -18.2,
+    "within_weekly_bracket_fraction": 0.0,
+    "screen_pass": false
+  },
+  "held_out_matches": [
+    {
+      "year": 2016,
+      "predicted": "2016-09-11",
+      "estimated_district_median": "2016-09-20",
+      "error_days": -9,
+      "in_bracket": false
+    },
+    {
+      "year": 2017,
+      "predicted": "2017-09-14",
+      "estimated_district_median": "2017-09-24",
+      "error_days": -10,
+      "in_bracket": false
+    },
+    {
+      "year": 2018,
+      "predicted": "2018-09-03",
+      "estimated_district_median": "2018-09-15",
+      "error_days": -12,
+      "in_bracket": false
+    },
+    {
+      "year": 2019,
+      "predicted": "2019-09-25",
+      "estimated_district_median": "2019-10-05",
+      "error_days": -10,
+      "in_bracket": false
+    },
+    {
+      "year": 2020,
+      "predicted": "2020-09-11",
+      "estimated_district_median": "2020-09-11",
+      "error_days": 0,
+      "in_bracket": true
+    },
+    {
+      "year": 2021,
+      "predicted": "2021-09-07",
+      "estimated_district_median": "2021-09-18",
+      "error_days": -11,
+      "in_bracket": false
+    },
+    {
+      "year": 2022,
+      "predicted": "2022-09-07",
+      "estimated_district_median": "2022-09-19",
+      "error_days": -12,
+      "in_bracket": false
+    },
+    {
+      "year": 2023,
+      "predicted": "2023-09-06",
+      "estimated_district_median": "2023-09-14",
+      "error_days": -8,
+      "in_bracket": false
+    },
+    {
+      "year": 2024,
+      "predicted": "2024-09-08",
+      "estimated_district_median": "2024-09-18",
+      "error_days": -10,
+      "in_bracket": false
+    },
+    {
+      "year": 2025,
+      "predicted": "2025-09-09",
+      "estimated_district_median": "2025-09-17",
+      "error_days": -8,
+      "in_bracket": false
+    }
+  ]
+}

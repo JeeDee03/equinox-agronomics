@@ -1,0 +1,3540 @@
+{
+  "annual_brackets": [
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 1998,
+      "below_date": "1998-05-10",
+      "below_percent": 7.0,
+      "above_date": "1998-05-17",
+      "above_percent": 75.0,
+      "estimated_50pct_date": "1998-05-14"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 1999,
+      "below_date": "1999-05-16",
+      "below_percent": 12.0,
+      "above_date": "1999-05-23",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "1999-05-21"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2000,
+      "below_date": "2000-05-07",
+      "below_percent": 37.0,
+      "above_date": "2000-05-14",
+      "above_percent": 82.0,
+      "estimated_50pct_date": "2000-05-09"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2001,
+      "below_date": "2001-05-13",
+      "below_percent": 40.0,
+      "above_date": "2001-05-20",
+      "above_percent": 70.0,
+      "estimated_50pct_date": "2001-05-15"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2002,
+      "below_date": "2002-05-19",
+      "below_percent": 44.0,
+      "above_date": "2002-05-26",
+      "above_percent": 79.0,
+      "estimated_50pct_date": "2002-05-20"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2003,
+      "below_date": "2003-05-18",
+      "below_percent": 41.0,
+      "above_date": "2003-05-25",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2003-05-21"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2004,
+      "below_date": "2004-05-09",
+      "below_percent": 39.0,
+      "above_date": "2004-05-16",
+      "above_percent": 70.0,
+      "estimated_50pct_date": "2004-05-11"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2005,
+      "below_date": "2005-05-15",
+      "below_percent": 39.0,
+      "above_date": "2005-05-22",
+      "above_percent": 75.0,
+      "estimated_50pct_date": "2005-05-17"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2006,
+      "below_date": "2006-05-14",
+      "below_percent": 45.0,
+      "above_date": "2006-05-21",
+      "above_percent": 79.0,
+      "estimated_50pct_date": "2006-05-15"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2007,
+      "below_date": "2007-05-13",
+      "below_percent": 39.0,
+      "above_date": "2007-05-20",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2007-05-16"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2008,
+      "below_date": "2008-05-18",
+      "below_percent": 33.0,
+      "above_date": "2008-05-25",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2008-05-21"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2009,
+      "below_date": "2009-05-10",
+      "below_percent": 35.0,
+      "above_date": "2009-05-17",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2009-05-13"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2010,
+      "below_date": "2010-05-03",
+      "below_percent": 25.0,
+      "above_date": "2010-05-09",
+      "above_percent": 55.0,
+      "estimated_50pct_date": "2010-05-08"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2011,
+      "below_date": "2011-05-15",
+      "below_percent": 43.0,
+      "above_date": "2011-05-22",
+      "above_percent": 78.0,
+      "estimated_50pct_date": "2011-05-16"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2012,
+      "below_date": "2012-05-07",
+      "below_percent": 36.0,
+      "above_date": "2012-05-13",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2012-05-10"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2013,
+      "below_date": "2013-05-19",
+      "below_percent": 16.0,
+      "above_date": "2013-05-26",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2013-05-24"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2014,
+      "below_date": "2014-05-18",
+      "below_percent": 39.0,
+      "above_date": "2014-05-25",
+      "above_percent": 84.0,
+      "estimated_50pct_date": "2014-05-20"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2015,
+      "below_date": "2015-05-10",
+      "below_percent": 23.0,
+      "above_date": "2015-05-17",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2015-05-15"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2016,
+      "below_date": "2016-05-15",
+      "below_percent": 49.0,
+      "above_date": "2016-05-22",
+      "above_percent": 73.0,
+      "estimated_50pct_date": "2016-05-15"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2017,
+      "below_date": "2017-05-14",
+      "below_percent": 39.0,
+      "above_date": "2017-05-21",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2017-05-17"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2018,
+      "below_date": "2018-05-13",
+      "below_percent": 28.0,
+      "above_date": "2018-05-20",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2018-05-18"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2019,
+      "below_date": "2019-05-19",
+      "below_percent": 25.0,
+      "above_date": "2019-05-26",
+      "above_percent": 52.0,
+      "estimated_50pct_date": "2019-05-25"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2020,
+      "below_date": "2020-05-10",
+      "below_percent": 49.0,
+      "above_date": "2020-05-17",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2020-05-10"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2021,
+      "below_date": "2021-05-16",
+      "below_percent": 45.0,
+      "above_date": "2021-05-23",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2021-05-18"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2022,
+      "below_date": "2022-05-22",
+      "below_percent": 49.0,
+      "above_date": "2022-05-29",
+      "above_percent": 70.0,
+      "estimated_50pct_date": "2022-05-22"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2023,
+      "below_date": "2023-05-14",
+      "below_percent": 28.0,
+      "above_date": "2023-05-21",
+      "above_percent": 54.0,
+      "estimated_50pct_date": "2023-05-20"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2024,
+      "below_date": "2024-05-19",
+      "below_percent": 49.0,
+      "above_date": "2024-06-02",
+      "above_percent": 83.0,
+      "estimated_50pct_date": "2024-05-19"
+    },
+    {
+      "crop": "maize",
+      "stage": "emergence",
+      "year": 2025,
+      "below_date": "2025-05-11",
+      "below_percent": 34.0,
+      "above_date": "2025-05-18",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2025-05-15"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 1998,
+      "below_date": "1998-10-18",
+      "below_percent": 49.0,
+      "above_date": "1998-10-25",
+      "above_percent": 75.0,
+      "estimated_50pct_date": "1998-10-18"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 1999,
+      "below_date": "1999-10-17",
+      "below_percent": 50.0,
+      "above_date": "1999-10-17",
+      "above_percent": 50.0,
+      "estimated_50pct_date": "1999-10-17"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2000,
+      "below_date": "2000-09-24",
+      "below_percent": 30.0,
+      "above_date": "2000-10-01",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2000-09-29"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2001,
+      "below_date": "2001-10-28",
+      "below_percent": 50.0,
+      "above_date": "2001-10-28",
+      "above_percent": 50.0,
+      "estimated_50pct_date": "2001-10-28"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2002,
+      "below_date": "2002-10-20",
+      "below_percent": 33.0,
+      "above_date": "2002-10-27",
+      "above_percent": 55.0,
+      "estimated_50pct_date": "2002-10-25"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2003,
+      "below_date": "2003-10-19",
+      "below_percent": 46.0,
+      "above_date": "2003-10-26",
+      "above_percent": 76.0,
+      "estimated_50pct_date": "2003-10-20"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2004,
+      "below_date": "2004-10-24",
+      "below_percent": 45.0,
+      "above_date": "2004-10-31",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2004-10-26"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2005,
+      "below_date": "2005-10-16",
+      "below_percent": 43.0,
+      "above_date": "2005-10-23",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "2005-10-18"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2006,
+      "below_date": "2006-10-22",
+      "below_percent": 47.0,
+      "above_date": "2006-10-29",
+      "above_percent": 63.0,
+      "estimated_50pct_date": "2006-10-23"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2007,
+      "below_date": "2007-10-21",
+      "below_percent": 34.0,
+      "above_date": "2007-10-28",
+      "above_percent": 63.0,
+      "estimated_50pct_date": "2007-10-25"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2008,
+      "below_date": "2008-11-02",
+      "below_percent": 43.0,
+      "above_date": "2008-11-09",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2008-11-05"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2009,
+      "below_date": "2009-11-08",
+      "below_percent": 35.0,
+      "above_date": "2009-11-15",
+      "above_percent": 57.0,
+      "estimated_50pct_date": "2009-11-13"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2010,
+      "below_date": "2010-10-10",
+      "below_percent": 31.0,
+      "above_date": "2010-10-17",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "2010-10-15"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2011,
+      "below_date": "2011-10-16",
+      "below_percent": 47.0,
+      "above_date": "2011-10-24",
+      "above_percent": 73.0,
+      "estimated_50pct_date": "2011-10-17"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2012,
+      "below_date": "2012-09-16",
+      "below_percent": 31.0,
+      "above_date": "2012-09-23",
+      "above_percent": 52.0,
+      "estimated_50pct_date": "2012-09-22"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2013,
+      "below_date": "2013-10-27",
+      "below_percent": 45.0,
+      "above_date": "2013-11-03",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "2013-10-29"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2014,
+      "below_date": "2014-10-26",
+      "below_percent": 32.0,
+      "above_date": "2014-11-02",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2014-10-31"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2015,
+      "below_date": "2015-10-18",
+      "below_percent": 42.0,
+      "above_date": "2015-10-25",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2015-10-20"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2016,
+      "below_date": "2016-10-23",
+      "below_percent": 42.0,
+      "above_date": "2016-10-30",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2016-10-26"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2017,
+      "below_date": "2017-10-29",
+      "below_percent": 35.0,
+      "above_date": "2017-11-05",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2017-11-02"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2018,
+      "below_date": "2018-10-28",
+      "below_percent": 47.0,
+      "above_date": "2018-11-04",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2018-10-29"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2019,
+      "below_date": "2019-11-03",
+      "below_percent": 42.0,
+      "above_date": "2019-11-10",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2019-11-06"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2020,
+      "below_date": "2020-10-11",
+      "below_percent": 46.0,
+      "above_date": "2020-10-18",
+      "above_percent": 75.0,
+      "estimated_50pct_date": "2020-10-12"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2021,
+      "below_date": "2021-10-17",
+      "below_percent": 38.0,
+      "above_date": "2021-10-24",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "2021-10-22"
+    },
+    {
+      "crop": "maize",
+      "stage": "harvest",
+      "year": 2022,
+      "below_date": "2022-10-16",
+      "below_percent": 32.0,
+      "above_date": "2022-10-23",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2022-10-21"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 1998,
+      "below_date": "1998-09-06",
+      "below_percent": 28.0,
+      "above_date": "1998-09-13",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "1998-09-11"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 1999,
+      "below_date": "1999-09-12",
+      "below_percent": 41.0,
+      "above_date": "1999-09-19",
+      "above_percent": 69.0,
+      "estimated_50pct_date": "1999-09-14"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2000,
+      "below_date": "2000-09-03",
+      "below_percent": 43.0,
+      "above_date": "2000-09-10",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "2000-09-05"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2001,
+      "below_date": "2001-09-16",
+      "below_percent": 45.0,
+      "above_date": "2001-09-23",
+      "above_percent": 58.0,
+      "estimated_50pct_date": "2001-09-19"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2002,
+      "below_date": "2002-09-08",
+      "below_percent": 46.0,
+      "above_date": "2002-09-15",
+      "above_percent": 57.0,
+      "estimated_50pct_date": "2002-09-11"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2003,
+      "below_date": "2003-09-14",
+      "below_percent": 47.0,
+      "above_date": "2003-09-21",
+      "above_percent": 82.0,
+      "estimated_50pct_date": "2003-09-15"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2004,
+      "below_date": "2004-09-19",
+      "below_percent": 32.0,
+      "above_date": "2004-09-26",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2004-09-24"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2005,
+      "below_date": "2005-09-18",
+      "below_percent": 49.0,
+      "above_date": "2005-09-25",
+      "above_percent": 78.0,
+      "estimated_50pct_date": "2005-09-18"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2006,
+      "below_date": "2006-09-17",
+      "below_percent": 42.0,
+      "above_date": "2006-09-24",
+      "above_percent": 84.0,
+      "estimated_50pct_date": "2006-09-18"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2007,
+      "below_date": "2007-09-09",
+      "below_percent": 30.0,
+      "above_date": "2007-09-16",
+      "above_percent": 63.0,
+      "estimated_50pct_date": "2007-09-13"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2008,
+      "below_date": "2008-09-28",
+      "below_percent": 49.0,
+      "above_date": "2008-10-05",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "2008-09-28"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2009,
+      "below_date": "2009-09-20",
+      "below_percent": 27.0,
+      "above_date": "2009-09-27",
+      "above_percent": 51.0,
+      "estimated_50pct_date": "2009-09-27"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2010,
+      "below_date": "2010-09-05",
+      "below_percent": 37.0,
+      "above_date": "2010-09-12",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "2010-09-08"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2011,
+      "below_date": "2011-09-11",
+      "below_percent": 26.0,
+      "above_date": "2011-09-18",
+      "above_percent": 53.0,
+      "estimated_50pct_date": "2011-09-17"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2012,
+      "below_date": "2012-09-02",
+      "below_percent": 44.0,
+      "above_date": "2012-09-09",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2012-09-04"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2013,
+      "below_date": "2013-09-22",
+      "below_percent": 36.0,
+      "above_date": "2013-09-29",
+      "above_percent": 69.0,
+      "estimated_50pct_date": "2013-09-25"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2014,
+      "below_date": "2014-09-14",
+      "below_percent": 35.0,
+      "above_date": "2014-09-21",
+      "above_percent": 55.0,
+      "estimated_50pct_date": "2014-09-19"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2015,
+      "below_date": "2015-09-20",
+      "below_percent": 42.0,
+      "above_date": "2015-09-27",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2015-09-23"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2016,
+      "below_date": "2016-09-18",
+      "below_percent": 41.0,
+      "above_date": "2016-09-25",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "2016-09-20"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2017,
+      "below_date": "2017-09-24",
+      "below_percent": 49.0,
+      "above_date": "2017-10-01",
+      "above_percent": 79.0,
+      "estimated_50pct_date": "2017-09-24"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2018,
+      "below_date": "2018-09-09",
+      "below_percent": 26.0,
+      "above_date": "2018-09-16",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "2018-09-15"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2019,
+      "below_date": "2019-09-29",
+      "below_percent": 34.0,
+      "above_date": "2019-10-06",
+      "above_percent": 54.0,
+      "estimated_50pct_date": "2019-10-05"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2020,
+      "below_date": "2020-09-06",
+      "below_percent": 36.0,
+      "above_date": "2020-09-13",
+      "above_percent": 54.0,
+      "estimated_50pct_date": "2020-09-11"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2021,
+      "below_date": "2021-09-12",
+      "below_percent": 39.0,
+      "above_date": "2021-09-19",
+      "above_percent": 52.0,
+      "estimated_50pct_date": "2021-09-18"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2022,
+      "below_date": "2022-09-18",
+      "below_percent": 46.0,
+      "above_date": "2022-09-25",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2022-09-19"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2023,
+      "below_date": "2023-09-10",
+      "below_percent": 31.0,
+      "above_date": "2023-09-17",
+      "above_percent": 69.0,
+      "estimated_50pct_date": "2023-09-14"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2024,
+      "below_date": "2024-09-15",
+      "below_percent": 37.0,
+      "above_date": "2024-09-22",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2024-09-18"
+    },
+    {
+      "crop": "maize",
+      "stage": "maturity",
+      "year": 2025,
+      "below_date": "2025-09-14",
+      "below_percent": 40.0,
+      "above_date": "2025-09-21",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2025-09-17"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 1998,
+      "below_date": "1998-05-03",
+      "below_percent": 32.0,
+      "above_date": "1998-05-10",
+      "above_percent": 93.0,
+      "estimated_50pct_date": "1998-05-05"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 1999,
+      "below_date": "1999-05-02",
+      "below_percent": 11.0,
+      "above_date": "1999-05-09",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "1999-05-07"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2000,
+      "below_date": "2000-04-23",
+      "below_percent": 11.0,
+      "above_date": "2000-04-30",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2000-04-28"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2001,
+      "below_date": "2001-04-29",
+      "below_percent": 18.0,
+      "above_date": "2001-05-06",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "2001-05-03"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2002,
+      "below_date": "2002-05-05",
+      "below_percent": 45.0,
+      "above_date": "2002-05-12",
+      "above_percent": 87.0,
+      "estimated_50pct_date": "2002-05-06"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2003,
+      "below_date": "2003-04-27",
+      "below_percent": 24.0,
+      "above_date": "2003-05-04",
+      "above_percent": 51.0,
+      "estimated_50pct_date": "2003-05-04"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2004,
+      "below_date": "2004-04-25",
+      "below_percent": 32.0,
+      "above_date": "2004-05-02",
+      "above_percent": 63.0,
+      "estimated_50pct_date": "2004-04-29"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2005,
+      "below_date": "2005-05-02",
+      "below_percent": 50.0,
+      "above_date": "2005-05-02",
+      "above_percent": 50.0,
+      "estimated_50pct_date": "2005-05-02"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2006,
+      "below_date": "2006-04-23",
+      "below_percent": 26.0,
+      "above_date": "2006-04-30",
+      "above_percent": 57.0,
+      "estimated_50pct_date": "2006-04-28"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2007,
+      "below_date": "2007-05-06",
+      "below_percent": 50.0,
+      "above_date": "2007-05-06",
+      "above_percent": 50.0,
+      "estimated_50pct_date": "2007-05-06"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2008,
+      "below_date": "2008-05-04",
+      "below_percent": 37.0,
+      "above_date": "2008-05-11",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "2008-05-07"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2009,
+      "below_date": "2009-04-26",
+      "below_percent": 47.0,
+      "above_date": "2009-05-03",
+      "above_percent": 70.0,
+      "estimated_50pct_date": "2009-04-27"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2010,
+      "below_date": "2010-04-18",
+      "below_percent": 18.0,
+      "above_date": "2010-04-25",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "2010-04-23"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2011,
+      "below_date": "2011-05-01",
+      "below_percent": 14.0,
+      "above_date": "2011-05-08",
+      "above_percent": 81.0,
+      "estimated_50pct_date": "2011-05-05"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2012,
+      "below_date": "2012-04-22",
+      "below_percent": 11.0,
+      "above_date": "2012-04-29",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2012-04-28"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2013,
+      "below_date": "2013-05-12",
+      "below_percent": 18.0,
+      "above_date": "2013-05-19",
+      "above_percent": 78.0,
+      "estimated_50pct_date": "2013-05-16"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2014,
+      "below_date": "2014-05-04",
+      "below_percent": 41.0,
+      "above_date": "2014-05-11",
+      "above_percent": 80.0,
+      "estimated_50pct_date": "2014-05-06"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2015,
+      "below_date": "2015-04-26",
+      "below_percent": 10.0,
+      "above_date": "2015-05-03",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2015-05-01"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2016,
+      "below_date": "2016-05-01",
+      "below_percent": 46.0,
+      "above_date": "2016-05-08",
+      "above_percent": 75.0,
+      "estimated_50pct_date": "2016-05-02"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2017,
+      "below_date": "2017-04-30",
+      "below_percent": 31.0,
+      "above_date": "2017-05-07",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2017-05-05"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2018,
+      "below_date": "2018-05-06",
+      "below_percent": 41.0,
+      "above_date": "2018-05-13",
+      "above_percent": 79.0,
+      "estimated_50pct_date": "2018-05-08"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2019,
+      "below_date": "2019-04-28",
+      "below_percent": 32.0,
+      "above_date": "2019-05-05",
+      "above_percent": 57.0,
+      "estimated_50pct_date": "2019-05-03"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2020,
+      "below_date": "2020-04-26",
+      "below_percent": 44.0,
+      "above_date": "2020-05-03",
+      "above_percent": 82.0,
+      "estimated_50pct_date": "2020-04-27"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2021,
+      "below_date": "2021-04-25",
+      "below_percent": 17.0,
+      "above_date": "2021-05-02",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "2021-05-01"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2022,
+      "below_date": "2022-05-08",
+      "below_percent": 20.0,
+      "above_date": "2022-05-15",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2022-05-13"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2023,
+      "below_date": "2023-04-30",
+      "below_percent": 31.0,
+      "above_date": "2023-05-07",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2023-05-04"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2024,
+      "below_date": "2024-04-28",
+      "below_percent": 40.0,
+      "above_date": "2024-05-05",
+      "above_percent": 52.0,
+      "estimated_50pct_date": "2024-05-04"
+    },
+    {
+      "crop": "maize",
+      "stage": "planting",
+      "year": 2025,
+      "below_date": "2025-04-27",
+      "below_percent": 39.0,
+      "above_date": "2025-05-04",
+      "above_percent": 53.0,
+      "estimated_50pct_date": "2025-05-03"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 1998,
+      "below_date": "1998-07-19",
+      "below_percent": 43.0,
+      "above_date": "1998-07-26",
+      "above_percent": 84.0,
+      "estimated_50pct_date": "1998-07-20"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 1999,
+      "below_date": "1999-07-18",
+      "below_percent": 7.0,
+      "above_date": "1999-07-25",
+      "above_percent": 76.0,
+      "estimated_50pct_date": "1999-07-22"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2001,
+      "below_date": "2001-07-22",
+      "below_percent": 42.0,
+      "above_date": "2001-07-29",
+      "above_percent": 89.0,
+      "estimated_50pct_date": "2001-07-23"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2002,
+      "below_date": "2002-07-14",
+      "below_percent": 31.0,
+      "above_date": "2002-07-21",
+      "above_percent": 82.0,
+      "estimated_50pct_date": "2002-07-17"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2003,
+      "below_date": "2003-07-20",
+      "below_percent": 23.0,
+      "above_date": "2003-07-27",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2003-07-25"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2004,
+      "below_date": "2004-07-18",
+      "below_percent": 40.0,
+      "above_date": "2004-07-25",
+      "above_percent": 80.0,
+      "estimated_50pct_date": "2004-07-20"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2005,
+      "below_date": "2005-07-18",
+      "below_percent": 48.0,
+      "above_date": "2005-07-24",
+      "above_percent": 91.0,
+      "estimated_50pct_date": "2005-07-18"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2006,
+      "below_date": "2006-07-16",
+      "below_percent": 43.0,
+      "above_date": "2006-07-23",
+      "above_percent": 80.0,
+      "estimated_50pct_date": "2006-07-17"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2007,
+      "below_date": "2007-07-15",
+      "below_percent": 48.0,
+      "above_date": "2007-07-22",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2007-07-16"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2008,
+      "below_date": "2008-07-20",
+      "below_percent": 35.0,
+      "above_date": "2008-07-27",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2008-07-23"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2009,
+      "below_date": "2009-07-12",
+      "below_percent": 10.0,
+      "above_date": "2009-07-19",
+      "above_percent": 51.0,
+      "estimated_50pct_date": "2009-07-19"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2010,
+      "below_date": "2010-07-11",
+      "below_percent": 23.0,
+      "above_date": "2010-07-18",
+      "above_percent": 63.0,
+      "estimated_50pct_date": "2010-07-16"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2011,
+      "below_date": "2011-07-17",
+      "below_percent": 44.0,
+      "above_date": "2011-07-24",
+      "above_percent": 82.0,
+      "estimated_50pct_date": "2011-07-18"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2012,
+      "below_date": "2012-07-01",
+      "below_percent": 21.0,
+      "above_date": "2012-07-08",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2012-07-06"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2013,
+      "below_date": "2013-07-21",
+      "below_percent": 21.0,
+      "above_date": "2013-07-28",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2013-07-26"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2014,
+      "below_date": "2014-07-13",
+      "below_percent": 30.0,
+      "above_date": "2014-07-20",
+      "above_percent": 72.0,
+      "estimated_50pct_date": "2014-07-16"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2015,
+      "below_date": "2015-07-12",
+      "below_percent": 16.0,
+      "above_date": "2015-07-19",
+      "above_percent": 54.0,
+      "estimated_50pct_date": "2015-07-18"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2016,
+      "below_date": "2016-07-10",
+      "below_percent": 33.0,
+      "above_date": "2016-07-17",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2016-07-13"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2017,
+      "below_date": "2017-07-16",
+      "below_percent": 45.0,
+      "above_date": "2017-07-23",
+      "above_percent": 80.0,
+      "estimated_50pct_date": "2017-07-17"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2018,
+      "below_date": "2018-07-08",
+      "below_percent": 36.0,
+      "above_date": "2018-07-15",
+      "above_percent": 73.0,
+      "estimated_50pct_date": "2018-07-11"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2019,
+      "below_date": "2019-07-21",
+      "below_percent": 45.0,
+      "above_date": "2019-07-28",
+      "above_percent": 70.0,
+      "estimated_50pct_date": "2019-07-22"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2020,
+      "below_date": "2020-07-12",
+      "below_percent": 31.0,
+      "above_date": "2020-07-19",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "2020-07-16"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2021,
+      "below_date": "2021-07-11",
+      "below_percent": 20.0,
+      "above_date": "2021-07-18",
+      "above_percent": 58.0,
+      "estimated_50pct_date": "2021-07-17"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2022,
+      "below_date": "2022-07-17",
+      "below_percent": 37.0,
+      "above_date": "2022-07-24",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "2022-07-20"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2023,
+      "below_date": "2023-07-16",
+      "below_percent": 50.0,
+      "above_date": "2023-07-16",
+      "above_percent": 50.0,
+      "estimated_50pct_date": "2023-07-16"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2024,
+      "below_date": "2024-07-14",
+      "below_percent": 49.0,
+      "above_date": "2024-07-21",
+      "above_percent": 76.0,
+      "estimated_50pct_date": "2024-07-14"
+    },
+    {
+      "crop": "maize",
+      "stage": "silking",
+      "year": 2025,
+      "below_date": "2025-07-13",
+      "below_percent": 29.0,
+      "above_date": "2025-07-20",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "2025-07-18"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2009,
+      "below_date": "2009-04-26",
+      "below_percent": 32.0,
+      "above_date": "2009-05-03",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2009-04-30"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2010,
+      "below_date": "2010-04-18",
+      "below_percent": 18.0,
+      "above_date": "2010-04-25",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2010-04-23"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2011,
+      "below_date": "2011-04-24",
+      "below_percent": 27.0,
+      "above_date": "2011-05-01",
+      "above_percent": 55.0,
+      "estimated_50pct_date": "2011-04-30"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2012,
+      "below_date": "2012-04-15",
+      "below_percent": 40.0,
+      "above_date": "2012-04-22",
+      "above_percent": 55.0,
+      "estimated_50pct_date": "2012-04-20"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2013,
+      "below_date": "2013-05-05",
+      "below_percent": 26.0,
+      "above_date": "2013-05-12",
+      "above_percent": 58.0,
+      "estimated_50pct_date": "2013-05-10"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2014,
+      "below_date": "2014-04-27",
+      "below_percent": 38.0,
+      "above_date": "2014-05-04",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2014-04-30"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2015,
+      "below_date": "2015-04-19",
+      "below_percent": 31.0,
+      "above_date": "2015-04-26",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2015-04-23"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2016,
+      "below_date": "2016-04-17",
+      "below_percent": 28.0,
+      "above_date": "2016-04-24",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2016-04-22"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2017,
+      "below_date": "2017-04-23",
+      "below_percent": 39.0,
+      "above_date": "2017-04-30",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2017-04-26"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2018,
+      "below_date": "2018-05-06",
+      "below_percent": 37.0,
+      "above_date": "2018-05-13",
+      "above_percent": 73.0,
+      "estimated_50pct_date": "2018-05-09"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2019,
+      "below_date": "2019-05-05",
+      "below_percent": 34.0,
+      "above_date": "2019-05-12",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2019-05-09"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2020,
+      "below_date": "2020-04-26",
+      "below_percent": 32.0,
+      "above_date": "2020-05-03",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2020-04-30"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2021,
+      "below_date": "2021-05-02",
+      "below_percent": 44.0,
+      "above_date": "2021-05-09",
+      "above_percent": 70.0,
+      "estimated_50pct_date": "2021-05-04"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2022,
+      "below_date": "2022-05-08",
+      "below_percent": 47.0,
+      "above_date": "2022-05-15",
+      "above_percent": 72.0,
+      "estimated_50pct_date": "2022-05-09"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2023,
+      "below_date": "2023-04-30",
+      "below_percent": 39.0,
+      "above_date": "2023-05-07",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2023-05-03"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2024,
+      "below_date": "2024-04-28",
+      "below_percent": 43.0,
+      "above_date": "2024-05-05",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2024-05-01"
+    },
+    {
+      "crop": "oats",
+      "stage": "emergence",
+      "year": 2025,
+      "below_date": "2025-04-27",
+      "below_percent": 33.0,
+      "above_date": "2025-05-11",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "2025-05-04"
+    },
+    {
+      "crop": "oats",
+      "stage": "harvest",
+      "year": 2013,
+      "below_date": "2013-07-21",
+      "below_percent": 16.0,
+      "above_date": "2013-07-28",
+      "above_percent": 52.0,
+      "estimated_50pct_date": "2013-07-28"
+    },
+    {
+      "crop": "oats",
+      "stage": "harvest",
+      "year": 2016,
+      "below_date": "2016-07-17",
+      "below_percent": 32.0,
+      "above_date": "2016-07-24",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2016-07-22"
+    },
+    {
+      "crop": "oats",
+      "stage": "harvest",
+      "year": 2018,
+      "below_date": "2018-07-15",
+      "below_percent": 12.0,
+      "above_date": "2018-07-29",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2018-07-26"
+    },
+    {
+      "crop": "oats",
+      "stage": "harvest",
+      "year": 2021,
+      "below_date": "2021-07-18",
+      "below_percent": 40.0,
+      "above_date": "2021-07-25",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2021-07-21"
+    },
+    {
+      "crop": "oats",
+      "stage": "harvest",
+      "year": 2022,
+      "below_date": "2022-07-24",
+      "below_percent": 29.0,
+      "above_date": "2022-07-31",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2022-07-28"
+    },
+    {
+      "crop": "oats",
+      "stage": "harvest",
+      "year": 2023,
+      "below_date": "2023-07-23",
+      "below_percent": 42.0,
+      "above_date": "2023-07-30",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2023-07-26"
+    },
+    {
+      "crop": "oats",
+      "stage": "harvest",
+      "year": 2024,
+      "below_date": "2024-07-14",
+      "below_percent": 30.0,
+      "above_date": "2024-07-21",
+      "above_percent": 51.0,
+      "estimated_50pct_date": "2024-07-21"
+    },
+    {
+      "crop": "oats",
+      "stage": "harvest",
+      "year": 2025,
+      "below_date": "2025-07-27",
+      "below_percent": 46.0,
+      "above_date": "2025-08-03",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2025-07-28"
+    },
+    {
+      "crop": "oats",
+      "stage": "heading",
+      "year": 2013,
+      "below_date": "2013-06-16",
+      "below_percent": 26.0,
+      "above_date": "2013-06-23",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2013-06-21"
+    },
+    {
+      "crop": "oats",
+      "stage": "heading",
+      "year": 2014,
+      "below_date": "2014-06-08",
+      "below_percent": 33.0,
+      "above_date": "2014-06-15",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "2014-06-11"
+    },
+    {
+      "crop": "oats",
+      "stage": "heading",
+      "year": 2015,
+      "below_date": "2015-06-14",
+      "below_percent": 49.0,
+      "above_date": "2015-06-28",
+      "above_percent": 94.0,
+      "estimated_50pct_date": "2015-06-14"
+    },
+    {
+      "crop": "oats",
+      "stage": "heading",
+      "year": 2017,
+      "below_date": "2017-06-04",
+      "below_percent": 8.0,
+      "above_date": "2017-06-18",
+      "above_percent": 55.0,
+      "estimated_50pct_date": "2017-06-17"
+    },
+    {
+      "crop": "oats",
+      "stage": "heading",
+      "year": 2018,
+      "below_date": "2018-06-03",
+      "below_percent": 17.0,
+      "above_date": "2018-06-10",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "2018-06-09"
+    },
+    {
+      "crop": "oats",
+      "stage": "heading",
+      "year": 2019,
+      "below_date": "2019-06-16",
+      "below_percent": 35.0,
+      "above_date": "2019-06-23",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "2019-06-21"
+    },
+    {
+      "crop": "oats",
+      "stage": "heading",
+      "year": 2020,
+      "below_date": "2020-06-07",
+      "below_percent": 15.0,
+      "above_date": "2020-06-14",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2020-06-12"
+    },
+    {
+      "crop": "oats",
+      "stage": "heading",
+      "year": 2021,
+      "below_date": "2021-05-30",
+      "below_percent": 39.0,
+      "above_date": "2021-06-06",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2021-06-03"
+    },
+    {
+      "crop": "oats",
+      "stage": "heading",
+      "year": 2022,
+      "below_date": "2022-06-12",
+      "below_percent": 34.0,
+      "above_date": "2022-06-19",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2022-06-16"
+    },
+    {
+      "crop": "oats",
+      "stage": "heading",
+      "year": 2023,
+      "below_date": "2023-06-04",
+      "below_percent": 42.0,
+      "above_date": "2023-06-11",
+      "above_percent": 58.0,
+      "estimated_50pct_date": "2023-06-08"
+    },
+    {
+      "crop": "oats",
+      "stage": "heading",
+      "year": 2024,
+      "below_date": "2024-05-19",
+      "below_percent": 20.0,
+      "above_date": "2024-06-02",
+      "above_percent": 52.0,
+      "estimated_50pct_date": "2024-06-01"
+    },
+    {
+      "crop": "oats",
+      "stage": "heading",
+      "year": 2025,
+      "below_date": "2025-06-01",
+      "below_percent": 48.0,
+      "above_date": "2025-06-08",
+      "above_percent": 57.0,
+      "estimated_50pct_date": "2025-06-03"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2009,
+      "below_date": "2009-04-12",
+      "below_percent": 39.0,
+      "above_date": "2009-04-19",
+      "above_percent": 85.0,
+      "estimated_50pct_date": "2009-04-14"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2010,
+      "below_date": "2010-04-04",
+      "below_percent": 29.0,
+      "above_date": "2010-04-11",
+      "above_percent": 63.0,
+      "estimated_50pct_date": "2010-04-08"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2011,
+      "below_date": "2011-04-10",
+      "below_percent": 46.0,
+      "above_date": "2011-04-17",
+      "above_percent": 69.0,
+      "estimated_50pct_date": "2011-04-11"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2013,
+      "below_date": "2013-04-21",
+      "below_percent": 22.0,
+      "above_date": "2013-04-28",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2013-04-26"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2014,
+      "below_date": "2014-04-13",
+      "below_percent": 43.0,
+      "above_date": "2014-04-20",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2014-04-15"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2015,
+      "below_date": "2015-04-05",
+      "below_percent": 32.0,
+      "above_date": "2015-04-12",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2015-04-09"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2016,
+      "below_date": "2016-04-03",
+      "below_percent": 18.0,
+      "above_date": "2016-04-10",
+      "above_percent": 54.0,
+      "estimated_50pct_date": "2016-04-09"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2017,
+      "below_date": "2017-04-09",
+      "below_percent": 29.0,
+      "above_date": "2017-04-16",
+      "above_percent": 63.0,
+      "estimated_50pct_date": "2017-04-13"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2018,
+      "below_date": "2018-04-22",
+      "below_percent": 29.0,
+      "above_date": "2018-04-29",
+      "above_percent": 69.0,
+      "estimated_50pct_date": "2018-04-26"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2019,
+      "below_date": "2019-04-14",
+      "below_percent": 25.0,
+      "above_date": "2019-04-21",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2019-04-19"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2020,
+      "below_date": "2020-04-12",
+      "below_percent": 37.0,
+      "above_date": "2020-04-19",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2020-04-16"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2021,
+      "below_date": "2021-04-11",
+      "below_percent": 48.0,
+      "above_date": "2021-04-18",
+      "above_percent": 77.0,
+      "estimated_50pct_date": "2021-04-11"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2022,
+      "below_date": "2022-04-17",
+      "below_percent": 35.0,
+      "above_date": "2022-04-24",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2022-04-21"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2023,
+      "below_date": "2023-04-09",
+      "below_percent": 16.0,
+      "above_date": "2023-04-23",
+      "above_percent": 76.0,
+      "estimated_50pct_date": "2023-04-17"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2024,
+      "below_date": "2024-04-07",
+      "below_percent": 30.0,
+      "above_date": "2024-04-14",
+      "above_percent": 58.0,
+      "estimated_50pct_date": "2024-04-12"
+    },
+    {
+      "crop": "oats",
+      "stage": "planting",
+      "year": 2025,
+      "below_date": "2025-04-13",
+      "below_percent": 44.0,
+      "above_date": "2025-04-20",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2025-04-15"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 1998,
+      "below_date": "1998-05-24",
+      "below_percent": 43.0,
+      "above_date": "1998-05-31",
+      "above_percent": 80.0,
+      "estimated_50pct_date": "1998-05-25"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 1999,
+      "below_date": "1999-05-30",
+      "below_percent": 23.0,
+      "above_date": "1999-06-06",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "1999-06-03"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2000,
+      "below_date": "2000-05-21",
+      "below_percent": 49.0,
+      "above_date": "2000-05-28",
+      "above_percent": 87.0,
+      "estimated_50pct_date": "2000-05-21"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2001,
+      "below_date": "2001-05-27",
+      "below_percent": 24.0,
+      "above_date": "2001-06-03",
+      "above_percent": 53.0,
+      "estimated_50pct_date": "2001-06-02"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2002,
+      "below_date": "2002-05-26",
+      "below_percent": 16.0,
+      "above_date": "2002-06-02",
+      "above_percent": 69.0,
+      "estimated_50pct_date": "2002-05-30"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2003,
+      "below_date": "2003-06-01",
+      "below_percent": 23.0,
+      "above_date": "2003-06-08",
+      "above_percent": 63.0,
+      "estimated_50pct_date": "2003-06-06"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2004,
+      "below_date": "2004-05-23",
+      "below_percent": 46.0,
+      "above_date": "2004-05-30",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2004-05-24"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2005,
+      "below_date": "2005-05-23",
+      "below_percent": 15.0,
+      "above_date": "2005-05-29",
+      "above_percent": 55.0,
+      "estimated_50pct_date": "2005-05-28"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2006,
+      "below_date": "2006-05-21",
+      "below_percent": 21.0,
+      "above_date": "2006-05-28",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2006-05-26"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2007,
+      "below_date": "2007-05-27",
+      "below_percent": 34.0,
+      "above_date": "2007-06-03",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2007-05-31"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2008,
+      "below_date": "2008-06-01",
+      "below_percent": 42.0,
+      "above_date": "2008-06-08",
+      "above_percent": 74.0,
+      "estimated_50pct_date": "2008-06-03"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2009,
+      "below_date": "2009-05-24",
+      "below_percent": 32.0,
+      "above_date": "2009-05-31",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2009-05-27"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2010,
+      "below_date": "2010-05-23",
+      "below_percent": 29.0,
+      "above_date": "2010-05-30",
+      "above_percent": 69.0,
+      "estimated_50pct_date": "2010-05-27"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2011,
+      "below_date": "2011-05-22",
+      "below_percent": 24.0,
+      "above_date": "2011-05-29",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2011-05-27"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2012,
+      "below_date": "2012-05-20",
+      "below_percent": 30.0,
+      "above_date": "2012-05-27",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2012-05-23"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2013,
+      "below_date": "2013-06-09",
+      "below_percent": 42.0,
+      "above_date": "2013-06-16",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "2013-06-11"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2014,
+      "below_date": "2014-05-25",
+      "below_percent": 24.0,
+      "above_date": "2014-05-31",
+      "above_percent": 75.0,
+      "estimated_50pct_date": "2014-05-28"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2015,
+      "below_date": "2015-05-31",
+      "below_percent": 46.0,
+      "above_date": "2015-06-07",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2015-06-01"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2016,
+      "below_date": "2016-05-29",
+      "below_percent": 49.0,
+      "above_date": "2016-06-05",
+      "above_percent": 72.0,
+      "estimated_50pct_date": "2016-05-29"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2017,
+      "below_date": "2017-05-28",
+      "below_percent": 37.0,
+      "above_date": "2017-06-04",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2017-06-01"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2018,
+      "below_date": "2018-05-27",
+      "below_percent": 49.0,
+      "above_date": "2018-06-03",
+      "above_percent": 75.0,
+      "estimated_50pct_date": "2018-05-27"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2019,
+      "below_date": "2019-06-09",
+      "below_percent": 39.0,
+      "above_date": "2019-06-16",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2019-06-12"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2020,
+      "below_date": "2020-05-24",
+      "below_percent": 49.0,
+      "above_date": "2020-05-31",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2020-05-24"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2021,
+      "below_date": "2021-05-23",
+      "below_percent": 45.0,
+      "above_date": "2021-05-30",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2021-05-25"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2022,
+      "below_date": "2022-05-29",
+      "below_percent": 39.0,
+      "above_date": "2022-06-05",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "2022-06-01"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2023,
+      "below_date": "2023-05-21",
+      "below_percent": 37.0,
+      "above_date": "2023-05-28",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "2023-05-24"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2024,
+      "below_date": "2024-05-26",
+      "below_percent": 38.0,
+      "above_date": "2024-06-02",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "2024-05-31"
+    },
+    {
+      "crop": "soybean",
+      "stage": "emergence",
+      "year": 2025,
+      "below_date": "2025-05-18",
+      "below_percent": 38.0,
+      "above_date": "2025-06-01",
+      "above_percent": 77.0,
+      "estimated_50pct_date": "2025-05-22"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 1998,
+      "below_date": "1998-07-12",
+      "below_percent": 36.0,
+      "above_date": "1998-07-19",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "1998-07-15"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 1999,
+      "below_date": "1999-07-11",
+      "below_percent": 35.0,
+      "above_date": "1999-07-18",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "1999-07-16"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2000,
+      "below_date": "2000-07-09",
+      "below_percent": 40.0,
+      "above_date": "2000-07-16",
+      "above_percent": 80.0,
+      "estimated_50pct_date": "2000-07-11"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2001,
+      "below_date": "2001-07-15",
+      "below_percent": 47.0,
+      "above_date": "2001-07-22",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2001-07-17"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2002,
+      "below_date": "2002-07-07",
+      "below_percent": 50.0,
+      "above_date": "2002-07-07",
+      "above_percent": 50.0,
+      "estimated_50pct_date": "2002-07-07"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2003,
+      "below_date": "2003-07-13",
+      "below_percent": 36.0,
+      "above_date": "2003-07-20",
+      "above_percent": 63.0,
+      "estimated_50pct_date": "2003-07-17"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2004,
+      "below_date": "2004-07-11",
+      "below_percent": 31.0,
+      "above_date": "2004-07-18",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2004-07-15"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2005,
+      "below_date": "2005-07-10",
+      "below_percent": 43.0,
+      "above_date": "2005-07-18",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "2005-07-12"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2006,
+      "below_date": "2006-07-02",
+      "below_percent": 26.0,
+      "above_date": "2006-07-09",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2006-07-07"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2007,
+      "below_date": "2007-07-08",
+      "below_percent": 42.0,
+      "above_date": "2007-07-15",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2007-07-10"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2008,
+      "below_date": "2008-07-13",
+      "below_percent": 34.0,
+      "above_date": "2008-07-20",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2008-07-17"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2009,
+      "below_date": "2009-07-12",
+      "below_percent": 39.0,
+      "above_date": "2009-07-19",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2009-07-16"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2010,
+      "below_date": "2010-07-04",
+      "below_percent": 24.0,
+      "above_date": "2010-07-11",
+      "above_percent": 54.0,
+      "estimated_50pct_date": "2010-07-10"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2011,
+      "below_date": "2011-07-11",
+      "below_percent": 26.0,
+      "above_date": "2011-07-17",
+      "above_percent": 73.0,
+      "estimated_50pct_date": "2011-07-14"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2012,
+      "below_date": "2012-07-01",
+      "below_percent": 29.0,
+      "above_date": "2012-07-08",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2012-07-05"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2013,
+      "below_date": "2013-07-21",
+      "below_percent": 35.0,
+      "above_date": "2013-07-28",
+      "above_percent": 69.0,
+      "estimated_50pct_date": "2013-07-24"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2014,
+      "below_date": "2014-07-06",
+      "below_percent": 32.0,
+      "above_date": "2014-07-13",
+      "above_percent": 63.0,
+      "estimated_50pct_date": "2014-07-10"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2015,
+      "below_date": "2015-07-12",
+      "below_percent": 34.0,
+      "above_date": "2015-07-19",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2015-07-16"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2016,
+      "below_date": "2016-07-10",
+      "below_percent": 42.0,
+      "above_date": "2016-07-17",
+      "above_percent": 70.0,
+      "estimated_50pct_date": "2016-07-12"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2017,
+      "below_date": "2017-07-09",
+      "below_percent": 31.0,
+      "above_date": "2017-07-16",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2017-07-14"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2018,
+      "below_date": "2018-07-01",
+      "below_percent": 22.0,
+      "above_date": "2018-07-08",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "2018-07-07"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2019,
+      "below_date": "2019-07-14",
+      "below_percent": 34.0,
+      "above_date": "2019-07-21",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "2019-07-19"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2020,
+      "below_date": "2020-07-05",
+      "below_percent": 45.0,
+      "above_date": "2020-07-12",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2020-07-07"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2021,
+      "below_date": "2021-07-04",
+      "below_percent": 34.0,
+      "above_date": "2021-07-11",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2021-07-08"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2022,
+      "below_date": "2022-07-10",
+      "below_percent": 32.0,
+      "above_date": "2022-07-17",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2022-07-14"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2023,
+      "below_date": "2023-07-09",
+      "below_percent": 50.0,
+      "above_date": "2023-07-09",
+      "above_percent": 50.0,
+      "estimated_50pct_date": "2023-07-09"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2024,
+      "below_date": "2024-07-07",
+      "below_percent": 28.0,
+      "above_date": "2024-07-14",
+      "above_percent": 53.0,
+      "estimated_50pct_date": "2024-07-13"
+    },
+    {
+      "crop": "soybean",
+      "stage": "flowering",
+      "year": 2025,
+      "below_date": "2025-07-13",
+      "below_percent": 43.0,
+      "above_date": "2025-07-20",
+      "above_percent": 53.0,
+      "estimated_50pct_date": "2025-07-18"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 1998,
+      "below_date": "1998-09-27",
+      "below_percent": 16.0,
+      "above_date": "1998-10-04",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "1998-10-03"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 1999,
+      "below_date": "1999-11-03",
+      "below_percent": 28.0,
+      "above_date": "1999-11-10",
+      "above_percent": 77.0,
+      "estimated_50pct_date": "1999-11-06"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2000,
+      "below_date": "2000-10-01",
+      "below_percent": 32.0,
+      "above_date": "2000-10-08",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "2000-10-05"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2001,
+      "below_date": "2001-10-07",
+      "below_percent": 32.0,
+      "above_date": "2001-10-14",
+      "above_percent": 58.0,
+      "estimated_50pct_date": "2001-10-12"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2002,
+      "below_date": "2002-10-06",
+      "below_percent": 16.0,
+      "above_date": "2002-10-13",
+      "above_percent": 55.0,
+      "estimated_50pct_date": "2002-10-12"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2003,
+      "below_date": "2003-09-28",
+      "below_percent": 14.0,
+      "above_date": "2003-10-05",
+      "above_percent": 53.0,
+      "estimated_50pct_date": "2003-10-04"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2004,
+      "below_date": "2004-10-03",
+      "below_percent": 48.0,
+      "above_date": "2004-10-10",
+      "above_percent": 86.0,
+      "estimated_50pct_date": "2004-10-03"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2005,
+      "below_date": "2005-09-25",
+      "below_percent": 32.0,
+      "above_date": "2005-10-02",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2005-09-29"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2006,
+      "below_date": "2006-10-01",
+      "below_percent": 26.0,
+      "above_date": "2006-10-08",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2006-10-05"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2007,
+      "below_date": "2007-09-30",
+      "below_percent": 21.0,
+      "above_date": "2007-10-07",
+      "above_percent": 51.0,
+      "estimated_50pct_date": "2007-10-07"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2008,
+      "below_date": "2008-10-05",
+      "below_percent": 35.0,
+      "above_date": "2008-10-12",
+      "above_percent": 75.0,
+      "estimated_50pct_date": "2008-10-08"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2009,
+      "below_date": "2009-10-18",
+      "below_percent": 48.0,
+      "above_date": "2009-10-25",
+      "above_percent": 55.0,
+      "estimated_50pct_date": "2009-10-20"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2010,
+      "below_date": "2010-10-03",
+      "below_percent": 35.0,
+      "above_date": "2010-10-10",
+      "above_percent": 85.0,
+      "estimated_50pct_date": "2010-10-05"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2011,
+      "below_date": "2011-10-02",
+      "below_percent": 27.0,
+      "above_date": "2011-10-09",
+      "above_percent": 81.0,
+      "estimated_50pct_date": "2011-10-05"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2012,
+      "below_date": "2012-09-23",
+      "below_percent": 30.0,
+      "above_date": "2012-09-30",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2012-09-28"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2014,
+      "below_date": "2014-10-12",
+      "below_percent": 27.0,
+      "above_date": "2014-10-19",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2014-10-17"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2015,
+      "below_date": "2015-10-04",
+      "below_percent": 19.0,
+      "above_date": "2015-10-11",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2015-10-09"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2016,
+      "below_date": "2016-10-09",
+      "below_percent": 42.0,
+      "above_date": "2016-10-16",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2016-10-12"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2017,
+      "below_date": "2017-10-15",
+      "below_percent": 24.0,
+      "above_date": "2017-10-22",
+      "above_percent": 58.0,
+      "estimated_50pct_date": "2017-10-20"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2018,
+      "below_date": "2018-10-21",
+      "below_percent": 44.0,
+      "above_date": "2018-10-28",
+      "above_percent": 77.0,
+      "estimated_50pct_date": "2018-10-22"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2019,
+      "below_date": "2019-10-13",
+      "below_percent": 20.0,
+      "above_date": "2019-10-20",
+      "above_percent": 58.0,
+      "estimated_50pct_date": "2019-10-19"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2020,
+      "below_date": "2020-09-27",
+      "below_percent": 45.0,
+      "above_date": "2020-10-04",
+      "above_percent": 75.0,
+      "estimated_50pct_date": "2020-09-28"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2021,
+      "below_date": "2021-10-03",
+      "below_percent": 45.0,
+      "above_date": "2021-10-10",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2021-10-05"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2022,
+      "below_date": "2022-10-02",
+      "below_percent": 32.0,
+      "above_date": "2022-10-09",
+      "above_percent": 62.0,
+      "estimated_50pct_date": "2022-10-06"
+    },
+    {
+      "crop": "soybean",
+      "stage": "harvest",
+      "year": 2023,
+      "below_date": "2023-10-01",
+      "below_percent": 32.0,
+      "above_date": "2023-10-08",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2023-10-05"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 1998,
+      "below_date": "1998-09-13",
+      "below_percent": 28.0,
+      "above_date": "1998-09-20",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "1998-09-17"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 1999,
+      "below_date": "1999-09-21",
+      "below_percent": 31.0,
+      "above_date": "1999-09-28",
+      "above_percent": 73.0,
+      "estimated_50pct_date": "1999-09-24"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2000,
+      "below_date": "2000-09-10",
+      "below_percent": 32.0,
+      "above_date": "2000-09-17",
+      "above_percent": 87.0,
+      "estimated_50pct_date": "2000-09-12"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2001,
+      "below_date": "2001-09-23",
+      "below_percent": 21.0,
+      "above_date": "2001-09-30",
+      "above_percent": 69.0,
+      "estimated_50pct_date": "2001-09-27"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2002,
+      "below_date": "2002-09-15",
+      "below_percent": 49.0,
+      "above_date": "2002-09-22",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2002-09-15"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2003,
+      "below_date": "2003-09-14",
+      "below_percent": 26.0,
+      "above_date": "2003-09-21",
+      "above_percent": 63.0,
+      "estimated_50pct_date": "2003-09-19"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2004,
+      "below_date": "2004-09-12",
+      "below_percent": 26.0,
+      "above_date": "2004-09-19",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2004-09-17"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2005,
+      "below_date": "2005-09-11",
+      "below_percent": 36.0,
+      "above_date": "2005-09-18",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2005-09-14"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2006,
+      "below_date": "2006-09-10",
+      "below_percent": 38.0,
+      "above_date": "2006-09-17",
+      "above_percent": 53.0,
+      "estimated_50pct_date": "2006-09-16"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2007,
+      "below_date": "2007-09-16",
+      "below_percent": 46.0,
+      "above_date": "2007-09-23",
+      "above_percent": 88.0,
+      "estimated_50pct_date": "2007-09-17"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2008,
+      "below_date": "2008-09-21",
+      "below_percent": 46.0,
+      "above_date": "2008-09-28",
+      "above_percent": 76.0,
+      "estimated_50pct_date": "2008-09-22"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2009,
+      "below_date": "2009-09-20",
+      "below_percent": 43.0,
+      "above_date": "2009-09-27",
+      "above_percent": 78.0,
+      "estimated_50pct_date": "2009-09-21"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2010,
+      "below_date": "2010-09-12",
+      "below_percent": 32.0,
+      "above_date": "2010-09-19",
+      "above_percent": 53.0,
+      "estimated_50pct_date": "2010-09-18"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2011,
+      "below_date": "2011-09-18",
+      "below_percent": 26.0,
+      "above_date": "2011-09-25",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2011-09-22"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2012,
+      "below_date": "2012-09-09",
+      "below_percent": 25.0,
+      "above_date": "2012-09-16",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "2012-09-15"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2013,
+      "below_date": "2013-09-22",
+      "below_percent": 23.0,
+      "above_date": "2013-09-29",
+      "above_percent": 58.0,
+      "estimated_50pct_date": "2013-09-27"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2014,
+      "below_date": "2014-09-21",
+      "below_percent": 33.0,
+      "above_date": "2014-09-28",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2014-09-25"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2015,
+      "below_date": "2015-09-20",
+      "below_percent": 44.0,
+      "above_date": "2015-09-27",
+      "above_percent": 73.0,
+      "estimated_50pct_date": "2015-09-21"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2016,
+      "below_date": "2016-09-18",
+      "below_percent": 39.0,
+      "above_date": "2016-09-25",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2016-09-21"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2017,
+      "below_date": "2017-09-17",
+      "below_percent": 30.0,
+      "above_date": "2017-09-24",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2017-09-22"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2018,
+      "below_date": "2018-09-16",
+      "below_percent": 48.0,
+      "above_date": "2018-09-23",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2018-09-17"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2019,
+      "below_date": "2019-09-22",
+      "below_percent": 26.0,
+      "above_date": "2019-09-29",
+      "above_percent": 53.0,
+      "estimated_50pct_date": "2019-09-28"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2020,
+      "below_date": "2020-09-06",
+      "below_percent": 27.0,
+      "above_date": "2020-09-13",
+      "above_percent": 51.0,
+      "estimated_50pct_date": "2020-09-13"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2021,
+      "below_date": "2021-09-12",
+      "below_percent": 29.0,
+      "above_date": "2021-09-19",
+      "above_percent": 52.0,
+      "estimated_50pct_date": "2021-09-18"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2022,
+      "below_date": "2022-09-18",
+      "below_percent": 39.0,
+      "above_date": "2022-09-25",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "2022-09-21"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2023,
+      "below_date": "2023-09-10",
+      "below_percent": 37.0,
+      "above_date": "2023-09-17",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2023-09-13"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2024,
+      "below_date": "2024-09-15",
+      "below_percent": 33.0,
+      "above_date": "2024-09-22",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2024-09-18"
+    },
+    {
+      "crop": "soybean",
+      "stage": "leaf_drop",
+      "year": 2025,
+      "below_date": "2025-09-14",
+      "below_percent": 40.0,
+      "above_date": "2025-09-21",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2025-09-16"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 1998,
+      "below_date": "1998-05-10",
+      "below_percent": 17.0,
+      "above_date": "1998-05-17",
+      "above_percent": 72.0,
+      "estimated_50pct_date": "1998-05-14"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 1999,
+      "below_date": "1999-05-23",
+      "below_percent": 35.0,
+      "above_date": "1999-05-30",
+      "above_percent": 73.0,
+      "estimated_50pct_date": "1999-05-26"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2000,
+      "below_date": "2000-05-07",
+      "below_percent": 45.0,
+      "above_date": "2000-05-14",
+      "above_percent": 77.0,
+      "estimated_50pct_date": "2000-05-08"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2001,
+      "below_date": "2001-05-13",
+      "below_percent": 15.0,
+      "above_date": "2001-05-20",
+      "above_percent": 55.0,
+      "estimated_50pct_date": "2001-05-19"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2002,
+      "below_date": "2002-05-19",
+      "below_percent": 43.0,
+      "above_date": "2002-05-26",
+      "above_percent": 83.0,
+      "estimated_50pct_date": "2002-05-20"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2003,
+      "below_date": "2003-05-18",
+      "below_percent": 12.0,
+      "above_date": "2003-05-25",
+      "above_percent": 51.0,
+      "estimated_50pct_date": "2003-05-25"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2004,
+      "below_date": "2004-05-09",
+      "below_percent": 46.0,
+      "above_date": "2004-05-16",
+      "above_percent": 69.0,
+      "estimated_50pct_date": "2004-05-10"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2005,
+      "below_date": "2005-05-16",
+      "below_percent": 41.0,
+      "above_date": "2005-05-23",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2005-05-18"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2006,
+      "below_date": "2006-05-14",
+      "below_percent": 46.0,
+      "above_date": "2006-05-21",
+      "above_percent": 77.0,
+      "estimated_50pct_date": "2006-05-15"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2007,
+      "below_date": "2007-05-20",
+      "below_percent": 39.0,
+      "above_date": "2007-05-27",
+      "above_percent": 84.0,
+      "estimated_50pct_date": "2007-05-22"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2008,
+      "below_date": "2008-05-18",
+      "below_percent": 47.0,
+      "above_date": "2008-05-25",
+      "above_percent": 82.0,
+      "estimated_50pct_date": "2008-05-19"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2009,
+      "below_date": "2009-05-10",
+      "below_percent": 31.0,
+      "above_date": "2009-05-17",
+      "above_percent": 51.0,
+      "estimated_50pct_date": "2009-05-17"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2010,
+      "below_date": "2010-05-09",
+      "below_percent": 47.0,
+      "above_date": "2010-05-16",
+      "above_percent": 57.0,
+      "estimated_50pct_date": "2010-05-11"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2011,
+      "below_date": "2011-05-08",
+      "below_percent": 13.0,
+      "above_date": "2011-05-15",
+      "above_percent": 51.0,
+      "estimated_50pct_date": "2011-05-15"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2012,
+      "below_date": "2012-05-13",
+      "below_percent": 38.0,
+      "above_date": "2012-05-20",
+      "above_percent": 86.0,
+      "estimated_50pct_date": "2012-05-15"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2013,
+      "below_date": "2013-05-26",
+      "below_percent": 43.0,
+      "above_date": "2013-06-02",
+      "above_percent": 52.0,
+      "estimated_50pct_date": "2013-05-31"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2014,
+      "below_date": "2014-05-18",
+      "below_percent": 48.0,
+      "above_date": "2014-05-25",
+      "above_percent": 87.0,
+      "estimated_50pct_date": "2014-05-18"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2015,
+      "below_date": "2015-05-17",
+      "below_percent": 41.0,
+      "above_date": "2015-05-24",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2015-05-20"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2016,
+      "below_date": "2016-05-15",
+      "below_percent": 29.0,
+      "above_date": "2016-05-22",
+      "above_percent": 67.0,
+      "estimated_50pct_date": "2016-05-19"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2017,
+      "below_date": "2017-05-14",
+      "below_percent": 33.0,
+      "above_date": "2017-05-21",
+      "above_percent": 57.0,
+      "estimated_50pct_date": "2017-05-19"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2018,
+      "below_date": "2018-05-13",
+      "below_percent": 35.0,
+      "above_date": "2018-05-20",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2018-05-17"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2019,
+      "below_date": "2019-06-02",
+      "below_percent": 46.0,
+      "above_date": "2019-06-09",
+      "above_percent": 73.0,
+      "estimated_50pct_date": "2019-06-03"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2020,
+      "below_date": "2020-04-26",
+      "below_percent": 16.0,
+      "above_date": "2020-05-03",
+      "above_percent": 51.0,
+      "estimated_50pct_date": "2020-05-03"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2021,
+      "below_date": "2021-05-02",
+      "below_percent": 35.0,
+      "above_date": "2021-05-09",
+      "above_percent": 58.0,
+      "estimated_50pct_date": "2021-05-07"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2022,
+      "below_date": "2022-05-15",
+      "below_percent": 36.0,
+      "above_date": "2022-05-22",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "2022-05-18"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2023,
+      "below_date": "2023-05-07",
+      "below_percent": 35.0,
+      "above_date": "2023-05-14",
+      "above_percent": 57.0,
+      "estimated_50pct_date": "2023-05-12"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2024,
+      "below_date": "2024-05-12",
+      "below_percent": 43.0,
+      "above_date": "2024-05-19",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2024-05-14"
+    },
+    {
+      "crop": "soybean",
+      "stage": "planting",
+      "year": 2025,
+      "below_date": "2025-05-04",
+      "below_percent": 32.0,
+      "above_date": "2025-05-11",
+      "above_percent": 61.0,
+      "estimated_50pct_date": "2025-05-08"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 1998,
+      "below_date": "1998-07-26",
+      "below_percent": 45.0,
+      "above_date": "1998-08-02",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "1998-07-27"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 1999,
+      "below_date": "1999-07-25",
+      "below_percent": 28.0,
+      "above_date": "1999-08-01",
+      "above_percent": 51.0,
+      "estimated_50pct_date": "1999-08-01"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2000,
+      "below_date": "2000-07-23",
+      "below_percent": 33.0,
+      "above_date": "2000-07-30",
+      "above_percent": 85.0,
+      "estimated_50pct_date": "2000-07-25"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2001,
+      "below_date": "2001-07-29",
+      "below_percent": 43.0,
+      "above_date": "2001-08-01",
+      "above_percent": 66.0,
+      "estimated_50pct_date": "2001-07-30"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2002,
+      "below_date": "2002-07-28",
+      "below_percent": 47.0,
+      "above_date": "2002-08-04",
+      "above_percent": 77.0,
+      "estimated_50pct_date": "2002-07-29"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2003,
+      "below_date": "2003-08-03",
+      "below_percent": 49.0,
+      "above_date": "2003-08-10",
+      "above_percent": 80.0,
+      "estimated_50pct_date": "2003-08-03"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2004,
+      "below_date": "2004-07-25",
+      "below_percent": 43.0,
+      "above_date": "2004-08-01",
+      "above_percent": 70.0,
+      "estimated_50pct_date": "2004-07-27"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2006,
+      "below_date": "2006-07-23",
+      "below_percent": 48.0,
+      "above_date": "2006-07-30",
+      "above_percent": 58.0,
+      "estimated_50pct_date": "2006-07-24"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2007,
+      "below_date": "2007-07-22",
+      "below_percent": 30.0,
+      "above_date": "2007-07-29",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2007-07-27"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2008,
+      "below_date": "2008-07-27",
+      "below_percent": 36.0,
+      "above_date": "2008-08-03",
+      "above_percent": 63.0,
+      "estimated_50pct_date": "2008-07-31"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2009,
+      "below_date": "2009-07-26",
+      "below_percent": 48.0,
+      "above_date": "2009-08-02",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "2009-07-27"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2010,
+      "below_date": "2010-07-25",
+      "below_percent": 47.0,
+      "above_date": "2010-08-08",
+      "above_percent": 86.0,
+      "estimated_50pct_date": "2010-07-26"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2011,
+      "below_date": "2011-07-24",
+      "below_percent": 35.0,
+      "above_date": "2011-07-31",
+      "above_percent": 57.0,
+      "estimated_50pct_date": "2011-07-29"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2012,
+      "below_date": "2012-07-22",
+      "below_percent": 46.0,
+      "above_date": "2012-07-29",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2012-07-24"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2013,
+      "below_date": "2013-08-04",
+      "below_percent": 37.0,
+      "above_date": "2013-08-11",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2013-08-08"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2014,
+      "below_date": "2014-07-27",
+      "below_percent": 45.0,
+      "above_date": "2014-08-03",
+      "above_percent": 71.0,
+      "estimated_50pct_date": "2014-07-28"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2015,
+      "below_date": "2015-07-26",
+      "below_percent": 33.0,
+      "above_date": "2015-08-02",
+      "above_percent": 60.0,
+      "estimated_50pct_date": "2015-07-30"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2016,
+      "below_date": "2016-07-24",
+      "below_percent": 40.0,
+      "above_date": "2016-07-31",
+      "above_percent": 70.0,
+      "estimated_50pct_date": "2016-07-26"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2017,
+      "below_date": "2017-07-30",
+      "below_percent": 49.0,
+      "above_date": "2017-08-06",
+      "above_percent": 74.0,
+      "estimated_50pct_date": "2017-07-30"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2018,
+      "below_date": "2018-07-15",
+      "below_percent": 30.0,
+      "above_date": "2018-07-22",
+      "above_percent": 55.0,
+      "estimated_50pct_date": "2018-07-21"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2019,
+      "below_date": "2019-08-04",
+      "below_percent": 46.0,
+      "above_date": "2019-08-11",
+      "above_percent": 68.0,
+      "estimated_50pct_date": "2019-08-05"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2020,
+      "below_date": "2020-07-19",
+      "below_percent": 34.0,
+      "above_date": "2020-07-26",
+      "above_percent": 65.0,
+      "estimated_50pct_date": "2020-07-23"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2021,
+      "below_date": "2021-07-18",
+      "below_percent": 35.0,
+      "above_date": "2021-07-25",
+      "above_percent": 56.0,
+      "estimated_50pct_date": "2021-07-23"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2022,
+      "below_date": "2022-07-24",
+      "below_percent": 32.0,
+      "above_date": "2022-07-31",
+      "above_percent": 55.0,
+      "estimated_50pct_date": "2022-07-29"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2023,
+      "below_date": "2023-07-23",
+      "below_percent": 40.0,
+      "above_date": "2023-07-30",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2023-07-26"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2024,
+      "below_date": "2024-07-21",
+      "below_percent": 36.0,
+      "above_date": "2024-07-28",
+      "above_percent": 59.0,
+      "estimated_50pct_date": "2024-07-25"
+    },
+    {
+      "crop": "soybean",
+      "stage": "pod_set",
+      "year": 2025,
+      "below_date": "2025-07-27",
+      "below_percent": 49.0,
+      "above_date": "2025-08-03",
+      "above_percent": 64.0,
+      "estimated_50pct_date": "2025-07-27"
+    }
+  ],
+  "geography": "West Central crop reporting district (Harrison is one of 12 counties).",
+  "original_report_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/nass_iowa.py",
+  "district_lookup": "https://data.nass.usda.gov/Statistics_by_State/Iowa/Publications/Crop_Report/IA_Ag_Districts_Map.pdf",
+  "raw_workbook_sha256": "4a7e2f78ee1e7b339e44bbdf96e1ee25c2640e26a567f8f3bfe3996c345a4818",
+  "method": "Weekly district crop-area percentages. Linear interpolation of 50% only for bracketing reports at most 14 days apart. This interpolated district date is not an observed field event.",
+  "test_split": "1998\u20132015 development; 2016\u20132025 held out. 2026 regional rows archived, not used in model testing."
+}

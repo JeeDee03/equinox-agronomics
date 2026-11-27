@@ -1,0 +1,150 @@
+{
+  "as_of": "2026-11-15",
+  "prices": {
+    "source_grains": "https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.pdf",
+    "source_sunflower": "https://release.nass.usda.gov/reports/agpr1026.pdf",
+    "scope": "WASDE November 10, 2026 U.S. 2026/27 marketing-year forecasts. Sunflower uses the US all-sunflower September 2026 average from NASS Agricultural Prices, October 30, p.16. Constant planning prices apply in every modeled year.",
+    "standard_units": "https://ask.ifas.ufl.edu/publication/AG442",
+    "maize": {
+      "price": 4.6,
+      "unit": "bu",
+      "lb_per_unit": 56,
+      "moisture": 0.155
+    },
+    "soybean": {
+      "price": 12.1,
+      "unit": "bu",
+      "lb_per_unit": 60,
+      "moisture": 0.13
+    },
+    "sorghum": {
+      "price": 4.45,
+      "unit": "bu",
+      "lb_per_unit": 56,
+      "moisture": 0.13
+    },
+    "sunflower": {
+      "price": 29.1,
+      "unit": "cwt",
+      "lb_per_unit": 100,
+      "moisture": 0.1
+    },
+    "winter_wheat": {
+      "price": 6.2,
+      "unit": "bu",
+      "lb_per_unit": 60,
+      "moisture": 0.135
+    },
+    "oats": {
+      "price": 3.35,
+      "unit": "bu",
+      "lb_per_unit": 32,
+      "moisture": 0.135
+    },
+    "alfalfa": {
+      "price": 142.0,
+      "unit": "short ton",
+      "lb_per_unit": 2000,
+      "moisture": 0.13,
+      "source": "USDA Agricultural Prices, October 2026, p.18, Iowa September 2026 alfalfa hay. USDA Crop Production 2025 Summary uses 13% moisture for dry hay equivalent."
+    }
+  },
+  "iowa": {
+    "source": "https://www.extension.iastate.edu/agdm/crops/pdf/a1-20_2026.pdf",
+    "scope": "2026 ISU middle column. USD/acre operating costs including labor, excluding rent and ownership. Harvest variable cost scales with yield. No-till soybean uses the drilled soybean column on p.6. No-till maize is an operations substitution scenario: remove tillage fuel and repairs, add the no-till planter differential and the published reduced-tillage herbicide differential; keep conventional labor constant (conservative).",
+    "maize_maize": {
+      "base": 515.46,
+      "harvest": 64.65,
+      "units": 193,
+      "no_till_delta": 14.8
+    },
+    "maize_break": {
+      "base": 466.21,
+      "harvest": 69.41,
+      "units": 211,
+      "no_till_delta": 20.3
+    },
+    "soybean_break": {
+      "base": 320.33,
+      "harvest": 14.76,
+      "units": 61,
+      "no_till_base": 323.47
+    },
+    "operations_usd_acre": {
+      "chisel": 5.5,
+      "disk": 4.9,
+      "field_cultivator": 3.8,
+      "planter": 6.8,
+      "no_till_planter": 8.8,
+      "reduced_tillage_herbicide_difference": 27
+    }
+  },
+  "nebraska": {
+    "source": "https://cap.unl.edu/crop-budget-reports/",
+    "scope": "2026 dryland no-till enterprise transfers. Operating costs excluding ownership and land. All unit-dependent trucking separated from the base. Conventional transfer adds disk and field cultivator operating costs from ISU. No local specialty-crop basis or market access is assumed.",
+    "sorghum": {
+      "number": 48,
+      "total": 291.9,
+      "units": 135,
+      "hauling_per_unit": 0.15
+    },
+    "sunflower": {
+      "number": 71,
+      "total": 174.59,
+      "units": 13,
+      "hauling_per_unit": 0.3
+    },
+    "oats": {
+      "number": 55,
+      "total": 182.63,
+      "units": 85,
+      "hauling_per_unit": 0.15
+    },
+    "winter_wheat": {
+      "number": 75,
+      "total": 194.85,
+      "units": 55,
+      "hauling_per_unit": 0.15
+    }
+  },
+  "cover": {
+    "custom_source": "https://www.extension.iastate.edu/agdm/crops/pdf/a3-10.pdf",
+    "materials_source": "https://cap.unl.edu/cropbudgets/about/",
+    "rate_source": "https://practicalfarmers.org/resources/research-reports/terminating-cereal-rye-after-planting-soybeans/",
+    "scope": "Iowa 2026 mean custom application rates, Nebraska 2026 rye seed, Iowa trial 55 lb/acre fall rye rate. A separate spring ground pass and UNL budget 48 material benchmark are charged per termination. Early broadcast uses the same seed rate as an explicit comparison assumption; actual contract rates and herbicide program may differ.",
+    "seed_lb_acre": 55,
+    "seed_usd_lb": 0.25,
+    "drilling_usd_acre": 19.05,
+    "aerial_usd_acre": 14.7,
+    "termination_pass_usd_acre": 8.5,
+    "termination_material_usd_acre": 5.0
+  },
+  "water": {
+    "source": "https://cap.unl.edu/sites/unl.edu.ianr.agecon.center-for-ag-profitability/files/media/file/2025-Crop%20Budgets%20103124%20FINAL%20%281%29_1.pdf",
+    "scope": "UNL 2025 budget 10, 16 acre-inches. Latest verified applied-volume basis. Conditional annual connection fee only when water is delivered. Net water scenario; no assumed water right, equipment purchase or gross efficiency.",
+    "reference_acre_inches": 16,
+    "energy_usd_acre": 33.98,
+    "repair_usd_acre": 16.92,
+    "operator_usd_acre": 15,
+    "connection_usd_acre": 52
+  },
+  "alfalfa": {
+    "source": "https://www.extension.iastate.edu/agdm/crops/pdf/a1-20_2026.pdf",
+    "scope": "ISU pp.9\u201310. Charge full establishment once, including one hour of labor; charge variable harvest cost per actual cutting, and use a 4-ton-per-acre established fertility and insurance benchmark. No-till seedbed replaces two disk passes and harrow and offsets drill differential, valued from the ISU machinery table. Annual costs carry no second amortized seeding fee.",
+    "establishment_variable": 160.3,
+    "establishment_labor": 20.4,
+    "no_till_delta": -6.9,
+    "fertilizer_first": 73.95,
+    "fertilizer_established": 120.94,
+    "cut_cost": 48.86333333333333
+  },
+  "seed_usd_acre": {
+    "maize": 113.7,
+    "soybean_conventional": 63.1,
+    "soybean_no_till": 72.11,
+    "winter_wheat": 36.9,
+    "oats": 24.0,
+    "sorghum": 14.8,
+    "sunflower": 42
+  }
+}

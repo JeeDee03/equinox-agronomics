@@ -1,0 +1,77 @@
+{
+  "coordinate": [
+    41.7,
+    -95.8
+  ],
+  "source": "https://pdi.scinet.usda.gov/image/rest/services/CDL_WM/ImageServer",
+  "method": "Nearest native raster cell per annual catalog item; one point is not a farm boundary.",
+  "legend": {
+    "121": "Developed, open space",
+    "122": "Developed, low intensity",
+    "176": "Grassland/pasture"
+  },
+  "requests": [
+    "https://pdi.scinet.usda.gov/image/rest/services/CDL_WM/ImageServer/getSamples?geometry=%7B%22x%22%3A+-95.8%2C+%22y%22%3A+41.7%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&outFields=Year%2CName&returnFirstValueOnly=false&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicAttribute%22%2C+%22where%22%3A+%22Year+%3D+2016%22%7D&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&f=pjson",
+    "https://pdi.scinet.usda.gov/image/rest/services/CDL_WM/ImageServer/getSamples?geometry=%7B%22x%22%3A+-95.8%2C+%22y%22%3A+41.7%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&outFields=Year%2CName&returnFirstValueOnly=false&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicAttribute%22%2C+%22where%22%3A+%22Year+%3D+2017%22%7D&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&f=pjson",
+    "https://pdi.scinet.usda.gov/image/rest/services/CDL_WM/ImageServer/getSamples?geometry=%7B%22x%22%3A+-95.8%2C+%22y%22%3A+41.7%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&outFields=Year%2CName&returnFirstValueOnly=false&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicAttribute%22%2C+%22where%22%3A+%22Year+%3D+2018%22%7D&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&f=pjson",
+    "https://pdi.scinet.usda.gov/image/rest/services/CDL_WM/ImageServer/getSamples?geometry=%7B%22x%22%3A+-95.8%2C+%22y%22%3A+41.7%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&outFields=Year%2CName&returnFirstValueOnly=false&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicAttribute%22%2C+%22where%22%3A+%22Year+%3D+2019%22%7D&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&f=pjson",
+    "https://pdi.scinet.usda.gov/image/rest/services/CDL_WM/ImageServer/getSamples?geometry=%7B%22x%22%3A+-95.8%2C+%22y%22%3A+41.7%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&outFields=Year%2CName&returnFirstValueOnly=false&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicAttribute%22%2C+%22where%22%3A+%22Year+%3D+2020%22%7D&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&f=pjson",
+    "https://pdi.scinet.usda.gov/image/rest/services/CDL_WM/ImageServer/getSamples?geometry=%7B%22x%22%3A+-95.8%2C+%22y%22%3A+41.7%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&outFields=Year%2CName&returnFirstValueOnly=false&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicAttribute%22%2C+%22where%22%3A+%22Year+%3D+2021%22%7D&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&f=pjson",
+    "https://pdi.scinet.usda.gov/image/rest/services/CDL_WM/ImageServer/getSamples?geometry=%7B%22x%22%3A+-95.8%2C+%22y%22%3A+41.7%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&outFields=Year%2CName&returnFirstValueOnly=false&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicAttribute%22%2C+%22where%22%3A+%22Year+%3D+2022%22%7D&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&f=pjson",
+    "https://pdi.scinet.usda.gov/image/rest/services/CDL_WM/ImageServer/getSamples?geometry=%7B%22x%22%3A+-95.8%2C+%22y%22%3A+41.7%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&outFields=Year%2CName&returnFirstValueOnly=false&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicAttribute%22%2C+%22where%22%3A+%22Year+%3D+2023%22%7D&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&f=pjson",
+    "https://pdi.scinet.usda.gov/image/rest/services/CDL_WM/ImageServer/getSamples?geometry=%7B%22x%22%3A+-95.8%2C+%22y%22%3A+41.7%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&outFields=Year%2CName&returnFirstValueOnly=false&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicAttribute%22%2C+%22where%22%3A+%22Year+%3D+2024%22%7D&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&f=pjson",
+    "https://pdi.scinet.usda.gov/image/rest/services/CDL_WM/ImageServer/getSamples?geometry=%7B%22x%22%3A+-95.8%2C+%22y%22%3A+41.7%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPoint&outFields=Year%2CName&returnFirstValueOnly=false&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A+%22esriMosaicAttribute%22%2C+%22where%22%3A+%22Year+%3D+2025%22%7D&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&f=pjson"
+  ],
+  "samples": [
+    {
+      "year": 2016,
+      "class": 176,
+      "raster_name": "2016_30m_cdls"
+    },
+    {
+      "year": 2017,
+      "class": 176,
+      "raster_name": "2017_30m_cdls"
+    },
+    {
+      "year": 2018,
+      "class": 176,
+      "raster_name": "2018_30m_cdls"
+    },
+    {
+      "year": 2019,
+      "class": 121,
+      "raster_name": "2019_30m_cdls"
+    },
+    {
+      "year": 2020,
+      "class": 121,
+      "raster_name": "2020_30m_cdls"
+    },
+    {
+      "year": 2021,
+      "class": 122,
+      "raster_name": "2021_30m_cdls"
+    },
+    {
+      "year": 2022,
+      "class": 122,
+      "raster_name": "2022_30m_cdls"
+    },
+    {
+      "year": 2023,
+      "class": 122,
+      "raster_name": "2023_30m_cdls"
+    },
+    {
+      "year": 2024,
+      "class": 122,
+      "raster_name": "2024_10m_cdls"
+    },
+    {
+      "year": 2025,
+      "class": 122,
+      "raster_name": "2025_10m_cdls"
+    }
+  ]
+}

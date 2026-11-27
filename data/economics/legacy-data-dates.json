@@ -1,0 +1,88 @@
+{
+  "as_of": "2026-11-15",
+  "weather": {
+    "last_complete_day": "2026-11-10",
+    "last_complete_year": 2025,
+    "continuous_complete_inputs_through": "2026-09-06",
+    "last_valid_per_parameter": {
+      "T2M_MAX": "20261112",
+      "T2M_MIN": "20261112",
+      "T2MDEW": "20261112",
+      "RH2M": "20261112",
+      "WS2M": "20261112",
+      "ALLSKY_SFC_SW_DWN": "20261110",
+      "PRECTOTCORR": "20261112",
+      "PS": "20261112"
+    },
+    "current_year_complete_days": 313,
+    "requested_last_day": "2026-11-15",
+    "fill_days_excluded": [
+      "20260907",
+      "20261111",
+      "20261112",
+      "20261113",
+      "20261114",
+      "20261115"
+    ]
+  },
+  "crop_costs": {
+    "year": 2026,
+    "source": "https://www.extension.iastate.edu/agdm/crops/pdf/a1-20.pdf",
+    "method": "Middle yield column; variable costs plus labor, ownership and rent excluded; harvest variable divided by reference yield.",
+    "maize_after_maize": {
+      "base_usd_acre": 515.46,
+      "harvest_usd_bushel": 0.3349740932642487,
+      "reference_bu_acre": 193
+    },
+    "maize_after_soybean": {
+      "base_usd_acre": 466.21,
+      "harvest_usd_bushel": 0.32895734597156395,
+      "reference_bu_acre": 211
+    },
+    "soybean_after_maize": {
+      "base_usd_acre": 320.33,
+      "harvest_usd_bushel": 0.24196721311475408,
+      "reference_bu_acre": 61
+    }
+  },
+  "prices": {
+    "release": "2026-11-10",
+    "marketing_year": "2026/27",
+    "maize_usd_bushel": 4.6,
+    "soybean_usd_bushel": 12.1,
+    "type": "USDA season-average farm-price projection, not local cash quote",
+    "source": "https://esmis.nal.usda.gov/sites/default/release-files/796142/wasde1126.pdf"
+  },
+  "nass": {
+    "release": "2026-05-05",
+    "source": "https://www.extension.iastate.edu/agdm/crops/pdf/a1-12.pdf",
+    "maize_latest_year": 2025,
+    "maize_2025_bu_acre": 186.2,
+    "soybean_latest_year": 2023,
+    "missing_not_imputed": {
+      "maize": [
+        2019,
+        2021,
+        2024
+      ],
+      "soybean": [
+        2019,
+        2021,
+        2024,
+        2025
+      ]
+    }
+  },
+  "irrigation_cost": {
+    "status": "2025 normalized per-water baseline retained",
+    "reason": "2026 UNL enterprise report gives operation dollars per acre but no water application volume; cannot derive a verified 2026 cost per m3 without importing an undocumented water quantity. No guessed normalization.",
+    "reviewed_2026_source": "https://cap.unl.edu/cropbudgets/about/",
+    "2026_electricity_usd_kWh": 0.12
+  },
+  "source_files_sha256": {
+    "v2-power-2026-current.json": "c1bdd81bc1a830d4ff59b0af0fd2f4590625f8563dd33a5596dd61a08013a62a",
+    "isu-costs-2026.pdf": "d522d8e90f0c22ac3cc2c587c78d808e20263c87f2c47be6a8dd3b7788d0c195",
+    "nass-iowa-release-2026.pdf": "83e5d1b6aaa5bb7bfdc634a097af47f3b3eda91b383ab382a43400628d00915d",
+    "usda-wasde-2026-11.pdf": "c9d63b4b07dd48626ebf4bb5ab57bd52046f11cd5d6c968043fefd5e3283bcc2"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "scope": "Regional precipitation intercomparison at the fixed coordinate. No precipitation correction or parameter fit; not an EI30 estimate or field validation.",
+  "site_lat_lon": [
+    41.7,
+    -95.8
+  ],
+  "period_requested": [
+    "2001-01",
+    "2025-12"
+  ],
+  "source_manifest": "imerg-source.json",
+  "holdout_rule": "Five recent complete calendar years 2021\u20132025 withheld from the prespecified transition diagnostic.",
+  "units": "mm per calendar month, after summing only complete, paired daily records",
+  "time_support": "IMERG daily UTC vs POWER local solar days. Day boundaries can shift precipitation across a calendar-month boundary.",
+  "footprint": "Arithmetic mean across the central four nominal 0.1-degree cells",
+  "break_reference": "https://gpm.nasa.gov/resources/documents/imerg-v07-technical-documentation",
+  "service": "https://climateserv.servirglobal.net/develop-api",
+  "all": {
+    "months": 296,
+    "from": "2001-01",
+    "through": "2025-12",
+    "mean_power_mm_month": 64.95158783783783,
+    "mean_imerg_mm_month": 68.56258598142426,
+    "power_minus_imerg_mean_bias_mm_month": -3.61099814358643,
+    "rmse_mm_month": 33.34729789068457,
+    "precipitation_total_ratio_imerg_to_power": 1.0555952250559584,
+    "correlation": 0.8475047228413791
+  },
+  "pre_holdout": {
+    "months": 239,
+    "from": "2001-01",
+    "through": "2020-12",
+    "mean_power_mm_month": 67.08606694560669,
+    "mean_imerg_mm_month": 69.96401827094995,
+    "power_minus_imerg_mean_bias_mm_month": -2.877951325343269,
+    "rmse_mm_month": 34.00090409473157,
+    "precipitation_total_ratio_imerg_to_power": 1.0428993896404257,
+    "correlation": 0.85423527966607
+  },
+  "holdout": {
+    "months": 57,
+    "from": "2021-01",
+    "through": "2025-12",
+    "mean_power_mm_month": 56.00175438596491,
+    "mean_imerg_mm_month": 62.68640497797442,
+    "power_minus_imerg_mean_bias_mm_month": -6.684650592009503,
+    "rmse_mm_month": 30.45440086702061,
+    "precipitation_total_ratio_imerg_to_power": 1.1193650210659258,
+    "correlation": 0.7996583027873375
+  },
+  "transition_test_pre_holdout": {
+    "pre_months": 161,
+    "post_months": 78,
+    "pre_median_ratio": 1.0565475947849008,
+    "post_median_ratio": 0.9617336907488363,
+    "mann_whitney_u": 6836.0,
+    "mann_whitney_two_sided_p_nominal": 0.26681515870415407,
+    "pettitt_k": 1304.0,
+    "pettitt_split_after_month": "2014-01",
+    "pettitt_p_nominal": 0.9502126452656506,
+    "nominal_break_flag_0_05": false,
+    "whole_year_block_sensitivity": {
+      "complete_years": 19,
+      "permutations": 1999,
+      "seed": 20140601,
+      "mann_whitney_year_block_p": 0.5565,
+      "pettitt_year_block_p": 0.6795
+    },
+    "interpretation": "Mann\u2013Whitney tests the prespecified June 2014 division. Pettitt screens any one change within the same series. Monthly serial dependence and seasonality can affect these nominal p-values. A detected difference cannot identify a sensor discontinuity, and a non-rejection cannot establish continuity."
+  },
+  "incomplete_months": [
+    {
+      "month": "2014-06",
+      "expected_days": 30,
+      "power_days": 30,
+      "imerg_days": 23
+    },
+    {
+      "month": "2023-12",
+      "expected_days": 31,
+      "power_days": 31,
+      "imerg_days": 30
+    },
+    {
+      "month": "2024-01",
+      "expected_days": 31,
+      "power_days": 31,
+      "imerg_days": 30
+    },
+    {
+      "month": "2024-05",
+      "expected_days": 31,
+      "power_days": 31,
+      "imerg_days": 0
+    }
+  ]
+}

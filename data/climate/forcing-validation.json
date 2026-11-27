@@ -1,0 +1,530 @@
+{
+  "observed_source": {
+    "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX%2CT2M_MIN%2CT2MDEW%2CRH2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN%2CWS2M%2CPS&community=AG&longitude=-95.8&latitude=41.7&start=20150101&end=20251231&format=JSON&time-standard=UTC",
+    "sha256": "f99d0fe9ee7a584b3e57e6f289194edd24ae1e4c7fed8e5a9d49bdeb2bd7c753"
+  },
+  "humidity_proxy": {
+    "source": {
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=RH2M&community=AG&longitude=-95.8&latitude=41.7&start=20210101&end=20251231&format=JSON&time-standard=UTC",
+      "sha256": "a0bbf420fcaffdadfac3714bbde853dc7b7757df5c3db47d4976130cafe932b3"
+    },
+    "metric": "hours with 2 m air RH >= 90%; no canopy wetness measurements",
+    "hourly_diagnostics": {
+      "development": {
+        "years": [
+          2021,
+          2023
+        ],
+        "valid_days": 1095,
+        "bias_h_day": 0.7351598173515982,
+        "mae_h_day": 3.2684931506849315,
+        "rmse_h_day": 4.215756484870305,
+        "pearson_r": 0.5637437393425168
+      },
+      "held_out": {
+        "years": [
+          2024,
+          2025
+        ],
+        "valid_days": 731,
+        "bias_h_day": 0.42270861833105333,
+        "mae_h_day": 3.462380300957592,
+        "rmse_h_day": 4.468004509340343,
+        "pearson_r": 0.5660568155331864
+      }
+    }
+  },
+  "scope": "Free-running GCM climatologies compared with POWER gridded weather on UTC dates. No year-to-year alignment, no second bias adjustment.",
+  "periods": {
+    "development": {
+      "years": [
+        2015,
+        2020
+      ],
+      "power": {
+        "mean_tmax_c": 16.254169708029195,
+        "mean_tmin_c": 5.518302919708029,
+        "p95_tmax_c": 32.3745,
+        "p05_tmin_c": -13.549,
+        "mean_annual_precip_mm": 877.4083333333333,
+        "wet_days_percent": 29.607664233576642,
+        "mean_solar_mj_m2": 14.819183394160584,
+        "mean_rh_percent": 75.92821624087591,
+        "mean_wind2_m_s": 3.320059306569343
+      },
+      "power_by_season": {
+        "winter": {
+          "mean_tmax_c": 1.4435239852398525,
+          "p95_tmax_c": 10.929499999999999,
+          "mean_precip_mm_day": 1.0028044280442805,
+          "wet_days_percent": 14.760147601476014
+        },
+        "spring": {
+          "mean_tmax_c": 16.46961956521739,
+          "p95_tmax_c": 26.95849999999999,
+          "mean_precip_mm_day": 2.689021739130435,
+          "wet_days_percent": 34.23913043478261
+        },
+        "summer": {
+          "mean_tmax_c": 29.308695652173917,
+          "p95_tmax_c": 34.929,
+          "mean_precip_mm_day": 3.367373188405797,
+          "wet_days_percent": 41.66666666666667
+        },
+        "autumn": {
+          "mean_tmax_c": 17.540512820512824,
+          "p95_tmax_c": 31.0,
+          "mean_precip_mm_day": 2.5234432234432234,
+          "wet_days_percent": 27.472527472527474
+        }
+      },
+      "models": {
+        "gfdl_esm4": {
+          "distribution": {
+            "mean_tmax_c": 16.917300853102187,
+            "mean_tmin_c": 4.866290615875913,
+            "p95_tmax_c": 33.9145,
+            "p05_tmin_c": -15.759,
+            "mean_annual_precip_mm": 800.8020499999999,
+            "wet_days_percent": 25.364963503649633,
+            "mean_solar_mj_m2": 18.70535601277372,
+            "mean_rh_percent": 75.08174607208029,
+            "mean_wind2_m_s": 2.7192860743918654
+          },
+          "by_season": {
+            "winter": {
+              "mean_tmax_c": 1.168013782287823,
+              "p95_tmax_c": 10.815499999999995,
+              "mean_precip_mm_day": 0.9340632841328413,
+              "wet_days_percent": 17.52767527675277
+            },
+            "spring": {
+              "mean_tmax_c": 16.800652173913043,
+              "p95_tmax_c": 28.034999999999993,
+              "mean_precip_mm_day": 2.8020108695652173,
+              "wet_days_percent": 32.608695652173914
+            },
+            "summer": {
+              "mean_tmax_c": 30.68655797101449,
+              "p95_tmax_c": 36.832499999999996,
+              "mean_precip_mm_day": 3.241449275362319,
+              "wet_days_percent": 32.427536231884055
+            },
+            "autumn": {
+              "mean_tmax_c": 18.74857142857143,
+              "p95_tmax_c": 31.225,
+              "mean_precip_mm_day": 1.762930402930403,
+              "wet_days_percent": 18.681318681318682
+            }
+          },
+          "difference_from_power": {
+            "mean_tmax_c": 0.6631311450729918,
+            "mean_tmin_c": -0.652012303832116,
+            "p95_tmax_c": 1.5399999999999991,
+            "p05_tmin_c": -2.210000000000001,
+            "mean_annual_precip_mm": -76.60628333333341,
+            "wet_days_percent": -4.242700729927009,
+            "mean_solar_mj_m2": 3.886172618613136,
+            "mean_rh_percent": -0.8464701687956193,
+            "mean_wind2_m_s": -0.6007732321774775
+          }
+        },
+        "mpi_esm1_2_lr": {
+          "distribution": {
+            "mean_tmax_c": 16.87651282390511,
+            "mean_tmin_c": 5.170558613138686,
+            "p95_tmax_c": 32.9745,
+            "p05_tmin_c": -16.159,
+            "mean_annual_precip_mm": 875.2629033333333,
+            "wet_days_percent": 29.927007299270077,
+            "mean_solar_mj_m2": 18.598256510036496,
+            "mean_rh_percent": 76.44001110401459,
+            "mean_wind2_m_s": 2.6918815393990516
+          },
+          "by_season": {
+            "winter": {
+              "mean_tmax_c": 2.151284335793358,
+              "p95_tmax_c": 12.107999999999997,
+              "mean_precip_mm_day": 0.8254933948339483,
+              "wet_days_percent": 15.682656826568268
+            },
+            "spring": {
+              "mean_tmax_c": 17.134039855072462,
+              "p95_tmax_c": 27.98,
+              "mean_precip_mm_day": 2.6955072463768115,
+              "wet_days_percent": 37.5
+            },
+            "summer": {
+              "mean_tmax_c": 30.021666666666665,
+              "p95_tmax_c": 35.699,
+              "mean_precip_mm_day": 3.425144927536232,
+              "wet_days_percent": 40.76086956521739
+            },
+            "autumn": {
+              "mean_tmax_c": 17.943901098901097,
+              "p95_tmax_c": 29.765,
+              "mean_precip_mm_day": 2.610915750915751,
+              "wet_days_percent": 25.457875457875456
+            }
+          },
+          "difference_from_power": {
+            "mean_tmax_c": 0.6223431158759141,
+            "mean_tmin_c": -0.34774430656934285,
+            "p95_tmax_c": 0.6000000000000014,
+            "p05_tmin_c": -2.6099999999999994,
+            "mean_annual_precip_mm": -2.145430000000033,
+            "wet_days_percent": 0.3193430656934346,
+            "mean_solar_mj_m2": 3.779073115875912,
+            "mean_rh_percent": 0.5117948631386753,
+            "mean_wind2_m_s": -0.6281777671702913
+          }
+        },
+        "giss_e2_1_g": {
+          "distribution": {
+            "mean_tmax_c": 17.628029580291972,
+            "mean_tmin_c": 5.334561998175182,
+            "p95_tmax_c": 35.02349999999999,
+            "p05_tmin_c": -13.751731999999999,
+            "mean_annual_precip_mm": 919.3332183333332,
+            "wet_days_percent": 31.843065693430656,
+            "mean_solar_mj_m2": 18.524303526459853,
+            "mean_rh_percent": 75.17419350821169,
+            "mean_wind2_m_s": 2.750887925195627
+          },
+          "by_season": {
+            "winter": {
+              "mean_tmax_c": 2.3978244280442804,
+              "p95_tmax_c": 11.89349999999999,
+              "mean_precip_mm_day": 0.8394821217712177,
+              "wet_days_percent": 16.605166051660518
+            },
+            "spring": {
+              "mean_tmax_c": 17.526702898550724,
+              "p95_tmax_c": 28.575999999999993,
+              "mean_precip_mm_day": 2.952916666666667,
+              "wet_days_percent": 37.86231884057971
+            },
+            "summer": {
+              "mean_tmax_c": 31.157916666666665,
+              "p95_tmax_c": 37.3845,
+              "mean_precip_mm_day": 3.8321739130434778,
+              "wet_days_percent": 44.927536231884055
+            },
+            "autumn": {
+              "mean_tmax_c": 19.170531135531135,
+              "p95_tmax_c": 31.922500000000003,
+              "mean_precip_mm_day": 2.409578754578755,
+              "wet_days_percent": 27.655677655677657
+            }
+          },
+          "difference_from_power": {
+            "mean_tmax_c": 1.373859872262777,
+            "mean_tmin_c": -0.1837409215328467,
+            "p95_tmax_c": 2.648999999999994,
+            "p05_tmin_c": -0.20273199999999925,
+            "mean_annual_precip_mm": 41.924884999999904,
+            "wet_days_percent": 2.235401459854014,
+            "mean_solar_mj_m2": 3.7051201322992693,
+            "mean_rh_percent": -0.7540227326642253,
+            "mean_wind2_m_s": -0.569171381373716
+          }
+        },
+        "mri_esm2_0": {
+          "distribution": {
+            "mean_tmax_c": 17.57274688868613,
+            "mean_tmin_c": 5.063716336678832,
+            "p95_tmax_c": 34.802719999999994,
+            "p05_tmin_c": -17.2863255,
+            "mean_annual_precip_mm": 687.0670716666667,
+            "wet_days_percent": 23.996350364963504,
+            "mean_solar_mj_m2": 18.993042422445257,
+            "mean_rh_percent": 73.7015504698905,
+            "mean_wind2_m_s": 2.9121551374011214
+          },
+          "by_season": {
+            "winter": {
+              "mean_tmax_c": 1.3625516420664205,
+              "p95_tmax_c": 11.184753499999996,
+              "mean_precip_mm_day": 0.676955479704797,
+              "wet_days_percent": 12.361623616236162
+            },
+            "spring": {
+              "mean_tmax_c": 18.1376865942029,
+              "p95_tmax_c": 29.557618999999995,
+              "mean_precip_mm_day": 2.2488359601449277,
+              "wet_days_percent": 28.6231884057971
+            },
+            "summer": {
+              "mean_tmax_c": 31.51245351449275,
+              "p95_tmax_c": 36.961791,
+              "mean_precip_mm_day": 2.6992103079710144,
+              "wet_days_percent": 33.51449275362319
+            },
+            "autumn": {
+              "mean_tmax_c": 19.000148076923075,
+              "p95_tmax_c": 31.93166,
+              "mean_precip_mm_day": 1.8757710989010994,
+              "wet_days_percent": 21.245421245421245
+            }
+          },
+          "difference_from_power": {
+            "mean_tmax_c": 1.3185771806569342,
+            "mean_tmin_c": -0.4545865830291973,
+            "p95_tmax_c": 2.428219999999996,
+            "p05_tmin_c": -3.7373255000000007,
+            "mean_annual_precip_mm": -190.34126166666658,
+            "wet_days_percent": -5.611313868613138,
+            "mean_solar_mj_m2": 4.173859028284673,
+            "mean_rh_percent": -2.226665770985406,
+            "mean_wind2_m_s": -0.4079041691682215
+          }
+        }
+      }
+    },
+    "held_out": {
+      "years": [
+        2021,
+        2025
+      ],
+      "power": {
+        "mean_tmax_c": 18.02012595837897,
+        "mean_tmin_c": 6.190821467688937,
+        "p95_tmax_c": 34.5875,
+        "p05_tmin_c": -12.4925,
+        "mean_annual_precip_mm": 693.1659999999999,
+        "wet_days_percent": 24.75355969331873,
+        "mean_solar_mj_m2": 15.34988499452355,
+        "mean_rh_percent": 67.87328039430449,
+        "mean_wind2_m_s": 3.359928806133625
+      },
+      "power_by_season": {
+        "winter": {
+          "mean_tmax_c": 2.4189578713968958,
+          "p95_tmax_c": 13.19,
+          "mean_precip_mm_day": 0.6868514412416851,
+          "wet_days_percent": 12.195121951219512
+        },
+        "spring": {
+          "mean_tmax_c": 18.101021739130438,
+          "p95_tmax_c": 29.04099999999999,
+          "mean_precip_mm_day": 2.3417608695652175,
+          "wet_days_percent": 28.695652173913043
+        },
+        "summer": {
+          "mean_tmax_c": 31.162630434782606,
+          "p95_tmax_c": 37.17999999999999,
+          "mean_precip_mm_day": 3.1233260869565216,
+          "wet_days_percent": 40.65217391304348
+        },
+        "autumn": {
+          "mean_tmax_c": 20.115428571428573,
+          "p95_tmax_c": 32.713,
+          "mean_precip_mm_day": 1.411252747252747,
+          "wet_days_percent": 17.142857142857142
+        }
+      },
+      "models": {
+        "gfdl_esm4": {
+          "distribution": {
+            "mean_tmax_c": 17.54595500547645,
+            "mean_tmin_c": 4.951252031763418,
+            "p95_tmax_c": 34.644999999999996,
+            "p05_tmin_c": -15.17,
+            "mean_annual_precip_mm": 796.3769800000001,
+            "wet_days_percent": 25.575027382256298,
+            "mean_solar_mj_m2": 18.69789257393209,
+            "mean_rh_percent": 74.6814560569551,
+            "mean_wind2_m_s": 2.720670602282234
+          },
+          "by_season": {
+            "winter": {
+              "mean_tmax_c": 2.31504177383592,
+              "p95_tmax_c": 12.9945,
+              "mean_precip_mm_day": 0.9882592017738359,
+              "wet_days_percent": 19.955654101995567
+            },
+            "spring": {
+              "mean_tmax_c": 16.908521739130435,
+              "p95_tmax_c": 28.514499999999998,
+              "mean_precip_mm_day": 2.5709565217391304,
+              "wet_days_percent": 29.347826086956523
+            },
+            "summer": {
+              "mean_tmax_c": 31.15858695652174,
+              "p95_tmax_c": 38.44,
+              "mean_precip_mm_day": 3.2378695652173914,
+              "wet_days_percent": 32.17391304347826
+            },
+            "autumn": {
+              "mean_tmax_c": 19.52518681318681,
+              "p95_tmax_c": 30.461999999999996,
+              "mean_precip_mm_day": 1.8991648351648351,
+              "wet_days_percent": 20.659340659340657
+            }
+          },
+          "difference_from_power": {
+            "mean_tmax_c": -0.47417095290251865,
+            "mean_tmin_c": -1.2395694359255192,
+            "p95_tmax_c": 0.05749999999999744,
+            "p05_tmin_c": -2.6775,
+            "mean_annual_precip_mm": 103.21098000000018,
+            "wet_days_percent": 0.8214676889375667,
+            "mean_solar_mj_m2": 3.3480075794085415,
+            "mean_rh_percent": 6.808175662650612,
+            "mean_wind2_m_s": -0.6392582038513912
+          }
+        },
+        "mpi_esm1_2_lr": {
+          "distribution": {
+            "mean_tmax_c": 16.834311095290253,
+            "mean_tmin_c": 5.39160721796276,
+            "p95_tmax_c": 32.72,
+            "p05_tmin_c": -15.3375,
+            "mean_annual_precip_mm": 857.863674,
+            "wet_days_percent": 31.051478641840085,
+            "mean_solar_mj_m2": 18.662046489594744,
+            "mean_rh_percent": 76.55683978094193,
+            "mean_wind2_m_s": 2.590582605308243
+          },
+          "by_season": {
+            "winter": {
+              "mean_tmax_c": 0.7631974722838137,
+              "p95_tmax_c": 12.34,
+              "mean_precip_mm_day": 0.8918367405764966,
+              "wet_days_percent": 18.625277161862527
+            },
+            "spring": {
+              "mean_tmax_c": 18.137804347826087,
+              "p95_tmax_c": 28.332499999999996,
+              "mean_precip_mm_day": 2.725630434782609,
+              "wet_days_percent": 36.95652173913043
+            },
+            "summer": {
+              "mean_tmax_c": 29.455543478260868,
+              "p95_tmax_c": 34.651999999999994,
+              "mean_precip_mm_day": 3.775695652173913,
+              "wet_days_percent": 45.65217391304348
+            },
+            "autumn": {
+              "mean_tmax_c": 18.686395604395603,
+              "p95_tmax_c": 29.33499999999999,
+              "mean_precip_mm_day": 1.9703076923076923,
+              "wet_days_percent": 22.63736263736264
+            }
+          },
+          "difference_from_power": {
+            "mean_tmax_c": -1.1858148630887158,
+            "mean_tmin_c": -0.7992142497261767,
+            "p95_tmax_c": -1.8674999999999997,
+            "p05_tmin_c": -2.8450000000000006,
+            "mean_annual_precip_mm": 164.697674,
+            "wet_days_percent": 6.297918948521353,
+            "mean_solar_mj_m2": 3.3121614950711944,
+            "mean_rh_percent": 8.683559386637441,
+            "mean_wind2_m_s": -0.7693462008253822
+          }
+        },
+        "giss_e2_1_g": {
+          "distribution": {
+            "mean_tmax_c": 17.443896007667032,
+            "mean_tmin_c": 5.152521456736035,
+            "p95_tmax_c": 35.08,
+            "p05_tmin_c": -14.17368,
+            "mean_annual_precip_mm": 918.9478740000001,
+            "wet_days_percent": 31.92771084337349,
+            "mean_solar_mj_m2": 18.501349534501646,
+            "mean_rh_percent": 74.97556055312158,
+            "mean_wind2_m_s": 2.637585190302255
+          },
+          "by_season": {
+            "winter": {
+              "mean_tmax_c": 1.9904969179600884,
+              "p95_tmax_c": 11.947865,
+              "mean_precip_mm_day": 0.757759135254989,
+              "wet_days_percent": 18.181818181818183
+            },
+            "spring": {
+              "mean_tmax_c": 17.788804347826087,
+              "p95_tmax_c": 27.67099999999999,
+              "mean_precip_mm_day": 3.6753478260869565,
+              "wet_days_percent": 41.73913043478261
+            },
+            "summer": {
+              "mean_tmax_c": 30.772891304347826,
+              "p95_tmax_c": 37.4305,
+              "mean_precip_mm_day": 3.948369565217391,
+              "wet_days_percent": 47.608695652173914
+            },
+            "autumn": {
+              "mean_tmax_c": 18.937274725274726,
+              "p95_tmax_c": 32.19499999999999,
+              "mean_precip_mm_day": 1.6397362637362636,
+              "wet_days_percent": 19.78021978021978
+            }
+          },
+          "difference_from_power": {
+            "mean_tmax_c": -0.5762299507119373,
+            "mean_tmin_c": -1.0383000109529021,
+            "p95_tmax_c": 0.4924999999999997,
+            "p05_tmin_c": -1.6811799999999995,
+            "mean_annual_precip_mm": 225.78187400000013,
+            "wet_days_percent": 7.174151150054758,
+            "mean_solar_mj_m2": 3.1514645399780967,
+            "mean_rh_percent": 7.102280158817095,
+            "mean_wind2_m_s": -0.7223436158313703
+          }
+        },
+        "mri_esm2_0": {
+          "distribution": {
+            "mean_tmax_c": 17.365734802847754,
+            "mean_tmin_c": 4.980804112814896,
+            "p95_tmax_c": 34.7868275,
+            "p05_tmin_c": -16.429132499999998,
+            "mean_annual_precip_mm": 757.735512,
+            "wet_days_percent": 25.410733844468787,
+            "mean_solar_mj_m2": 18.955354446878424,
+            "mean_rh_percent": 74.33123608433735,
+            "mean_wind2_m_s": 2.860832922686154
+          },
+          "by_season": {
+            "winter": {
+              "mean_tmax_c": 1.5754379157427938,
+              "p95_tmax_c": 11.53745,
+              "mean_precip_mm_day": 0.8360258093126386,
+              "wet_days_percent": 17.738359201773836
+            },
+            "spring": {
+              "mean_tmax_c": 17.631457586956518,
+              "p95_tmax_c": 29.439007999999998,
+              "mean_precip_mm_day": 2.489249347826087,
+              "wet_days_percent": 31.30434782608696
+            },
+            "summer": {
+              "mean_tmax_c": 31.195895239130436,
+              "p95_tmax_c": 37.062635,
+              "mean_precip_mm_day": 2.878574086956522,
+              "wet_days_percent": 33.04347826086956
+            },
+            "autumn": {
+              "mean_tmax_c": 18.766432857142856,
+              "p95_tmax_c": 31.949332999999996,
+              "mean_precip_mm_day": 2.0712772307692306,
+              "wet_days_percent": 19.340659340659343
+            }
+          },
+          "difference_from_power": {
+            "mean_tmax_c": -0.654391155531215,
+            "mean_tmin_c": -1.210017354874041,
+            "p95_tmax_c": 0.19932750000000254,
+            "p05_tmin_c": -3.936632499999998,
+            "mean_annual_precip_mm": 64.56951200000003,
+            "wet_days_percent": 0.6571741511500555,
+            "mean_solar_mj_m2": 3.6054694523548747,
+            "mean_rh_percent": 6.457955690032861,
+            "mean_wind2_m_s": -0.49909588344747124
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "statewide_benchmark_source": "https://release.nass.usda.gov/reports/cropan26.pdf",
+  "conversion_source": "https://www.usda.gov/sites/default/files/documents/USDA-Methods-Report-Chapter-3.pdf",
+  "comparison_scope": "Rainfed reference point vs. Iowa state yields; out-of-scale plausibility check. Each oats crop follows common maize/soybean prehistory. Alfalfa stand established in 2022. State crop statistics cover many cultivars, stands, soils, and management systems.",
+  "dry_mass_fractions": {
+    "oats": 0.865,
+    "alfalfa_hay": 0.87
+  },
+  "comparison": [
+    {
+      "year": 2023,
+      "oats_bu_ac_model": 33.22725815331909,
+      "oats_bu_ac_state": 80,
+      "alfalfa_short_ton_ac_model": 3.852199042486222,
+      "alfalfa_short_ton_ac_state": 3.2,
+      "hay_cuts": 4
+    },
+    {
+      "year": 2024,
+      "oats_bu_ac_model": 82.76189901228817,
+      "oats_bu_ac_state": 82,
+      "alfalfa_short_ton_ac_model": 5.9305247727868915,
+      "alfalfa_short_ton_ac_state": 3.8,
+      "hay_cuts": 4
+    },
+    {
+      "year": 2025,
+      "oats_bu_ac_model": 61.67993525055465,
+      "oats_bu_ac_state": 92,
+      "alfalfa_short_ton_ac_model": 6.671519623097172,
+      "alfalfa_short_ton_ac_state": 4.2,
+      "hay_cuts": 4
+    }
+  ],
+  "oats_rmse_bu_ac": 32.18475931436979,
+  "alfalfa_rmse_short_ton_ac": 1.9211896180780774,
+  "latest_observed_state_only_2026": {
+    "oats_bu_ac": 100,
+    "alfalfa_short_ton_ac": 4.3,
+    "source": "https://www.nass.usda.gov/Quick_Stats/Ag_Overview/stateOverview.php?state=Iowa&year=2026",
+    "coverage": "The 2026 weather forcing is incomplete. No 2026 model/survey pair is scored."
+  },
+  "continuous_rotation_check": {
+    "period": [
+      1996,
+      2025
+    ],
+    "rotation": [
+      "alfalfa",
+      "alfalfa",
+      "oats",
+      "maize"
+    ],
+    "irrigation_alpha": 0.65,
+    "soil": {
+      "years": 30,
+      "delta_soc_30_mg_c_ha": -4.453512389024105,
+      "erosion_constraint": "fail",
+      "violation_count": 7,
+      "max_erosion_ratio": 1.179638541279601,
+      "max_carbon_residual_mg_ha": 1.4210854715202004e-14
+    },
+    "max_daily_water_balance_error_mm": 2.9398705692074145e-13,
+    "max_annual_water_balance_error_mm": 3.581135388230905e-12,
+    "max_interyear_water_gap_mm": 0.0,
+    "alfalfa_cut_counts": [
+      3,
+      3,
+      3,
+      4,
+      3,
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      3,
+      3,
+      3,
+      4
+    ]
+  }
+}

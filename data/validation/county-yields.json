@@ -1,0 +1,22 @@
+{
+  "source": "https://www.extension.iastate.edu/agdm/crops/pdf/a1-12.pdf",
+  "publisher": "Iowa State University; original USDA NASS, release May 5 2026",
+  "location": "Table 4, printed page 3; Harrison County 19085; non-irrigated bushels/acre",
+  "maize": {
+    "2016": 204.6,
+    "2017": 193.2,
+    "2018": 176.0,
+    "2020": 180.2,
+    "2022": 172.4,
+    "2023": 190.3,
+    "2025": 186.2
+  },
+  "soybean": {
+    "2016": 58.2,
+    "2017": 53.7,
+    "2018": 52.6,
+    "2020": 52.1,
+    "2022": 52.4,
+    "2023": 55.4
+  }
+}

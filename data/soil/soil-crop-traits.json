@@ -1,0 +1,10 @@
+{
+  "maize": {"root_c_cap_mg_ha": 0.81070, "root_shoot_ratio": 0.13, "root_carbon_fraction": 0.3962, "root_fraction_0_30": 0.73, "exudate_ratio": 0.645, "fall_height_ft": [0, 0.1, 0.5, 1.0, 1.7, 2.5, 3.0]},
+  "soybean": {"root_c_cap_mg_ha": 0.60751, "root_shoot_ratio": 0.26, "root_carbon_fraction": 0.4141, "root_fraction_0_30": 0.69, "exudate_ratio": 0.651, "fall_height_ft": [0, 0.1, 0.2, 0.5, 1.0, 1.3, 1.6]},
+  "sorghum": {"root_shoot_ratio": 0.18, "root_carbon_fraction": 0.45, "root_fraction_0_30": 0.7, "exudate_ratio": 0.65, "fall_height_ft": [0, 0.1, 0.5, 1.0, 1.5, 2.0, 2.2]},
+  "sunflower": {"root_shoot_ratio": 0.06, "root_carbon_fraction": 0.45, "root_fraction_0_30": 0.7, "exudate_ratio": 0.65, "fall_height_ft": [0, 0.1, 0.5, 1.0, 1.7, 2.5, 3.0]},
+  "winter_wheat": {"root_shoot_ratio": 0.2, "root_carbon_fraction": 0.45, "root_fraction_0_30": 0.7, "exudate_ratio": 0.651, "fall_height_ft": [0, 0.1, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.5, 1, 1.3, 1.5]},
+  "oats": {"root_c_cap_mg_ha": 0.36, "root_shoot_ratio": 0.4, "root_carbon_fraction": 0.45, "root_fraction_0_30": 0.7, "exudate_ratio": 0.651, "fall_height_ft": [0, 0.1, 0.3, 0.8, 1.3, 1.5]},
+  "alfalfa": {"root_c_cap_mg_ha": 1.5, "root_shoot_ratio": 0.87, "root_carbon_fraction": 0.45, "root_fraction_0_30": 0.7, "exudate_ratio": 0.5, "fall_height_ft": [0, 0.2]},
+  "cover_rye": {"root_fraction_0_30": 0.7}
+}

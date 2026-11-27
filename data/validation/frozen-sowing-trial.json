@@ -1,0 +1,359 @@
+{
+  "split": "1998\u20132015 development; 2016\u20132025 held out. 2026 regional rows archived, not used in model testing.",
+  "fit": "Minimize mean absolute day error on development years; missed sowings incur a 90-day loss. Choose nearest existing threshold on ties. Windows held fixed.",
+  "threshold_bounds_c": [
+    2,
+    22
+  ],
+  "threshold_step_c": 0.25,
+  "crops": {
+    "maize": {
+      "frozen_threshold_c": 14.75,
+      "original_threshold_c": 10.0,
+      "window": [
+        "04-20",
+        "05-31"
+      ],
+      "development": {
+        "n_reference": 18,
+        "n_matched": 18,
+        "unreached_events": 0,
+        "difference_of_median_calendar_dates_days": -5.5,
+        "median_signed_error_days": -2.0,
+        "median_absolute_error_days": 4.0,
+        "mae_days": 6.833333333333333,
+        "mean_bias_days": -3.5,
+        "within_weekly_bracket_fraction": 0.4444444444444444,
+        "screen_pass": false
+      },
+      "held_out": {
+        "n_reference": 10,
+        "n_matched": 10,
+        "unreached_events": 0,
+        "difference_of_median_calendar_dates_days": -3.5,
+        "median_signed_error_days": -4.5,
+        "median_absolute_error_days": 6.0,
+        "mae_days": 7.2,
+        "mean_bias_days": -3.0,
+        "within_weekly_bracket_fraction": 0.5,
+        "screen_pass": true
+      },
+      "original_held_out": {
+        "n_reference": 10,
+        "n_matched": 10,
+        "unreached_events": 0,
+        "difference_of_median_calendar_dates_days": -13.5,
+        "median_signed_error_days": -13.0,
+        "median_absolute_error_days": 13.0,
+        "mae_days": 12.1,
+        "mean_bias_days": -12.1,
+        "within_weekly_bracket_fraction": 0.1,
+        "screen_pass": false
+      },
+      "held_out_matches": [
+        {
+          "year": 2016,
+          "predicted": "2016-04-20",
+          "estimated_district_median": "2016-05-02",
+          "error_days": -12,
+          "in_bracket": false
+        },
+        {
+          "year": 2017,
+          "predicted": "2017-04-20",
+          "estimated_district_median": "2017-05-05",
+          "error_days": -15,
+          "in_bracket": false
+        },
+        {
+          "year": 2018,
+          "predicted": "2018-05-02",
+          "estimated_district_median": "2018-05-08",
+          "error_days": -6,
+          "in_bracket": false
+        },
+        {
+          "year": 2019,
+          "predicted": "2019-05-17",
+          "estimated_district_median": "2019-05-03",
+          "error_days": 14,
+          "in_bracket": false
+        },
+        {
+          "year": 2020,
+          "predicted": "2020-05-01",
+          "estimated_district_median": "2020-04-27",
+          "error_days": 4,
+          "in_bracket": true
+        },
+        {
+          "year": 2021,
+          "predicted": "2021-04-29",
+          "estimated_district_median": "2021-05-01",
+          "error_days": -2,
+          "in_bracket": true
+        },
+        {
+          "year": 2022,
+          "predicted": "2022-05-10",
+          "estimated_district_median": "2022-05-13",
+          "error_days": -3,
+          "in_bracket": true
+        },
+        {
+          "year": 2023,
+          "predicted": "2023-05-07",
+          "estimated_district_median": "2023-05-04",
+          "error_days": 3,
+          "in_bracket": true
+        },
+        {
+          "year": 2024,
+          "predicted": "2024-04-28",
+          "estimated_district_median": "2024-05-04",
+          "error_days": -6,
+          "in_bracket": true
+        },
+        {
+          "year": 2025,
+          "predicted": "2025-04-26",
+          "estimated_district_median": "2025-05-03",
+          "error_days": -7,
+          "in_bracket": false
+        }
+      ]
+    },
+    "soybean": {
+      "frozen_threshold_c": 17.75,
+      "original_threshold_c": 10.0,
+      "window": [
+        "04-20",
+        "05-31"
+      ],
+      "development": {
+        "n_reference": 18,
+        "n_matched": 18,
+        "unreached_events": 0,
+        "difference_of_median_calendar_dates_days": -7.0,
+        "median_signed_error_days": -3.5,
+        "median_absolute_error_days": 9.0,
+        "mae_days": 10.61111111111111,
+        "mean_bias_days": -6.055555555555555,
+        "within_weekly_bracket_fraction": 0.2777777777777778,
+        "screen_pass": false
+      },
+      "held_out": {
+        "n_reference": 10,
+        "n_matched": 10,
+        "unreached_events": 0,
+        "difference_of_median_calendar_dates_days": -5.0,
+        "median_signed_error_days": -3.5,
+        "median_absolute_error_days": 7.0,
+        "mae_days": 8.3,
+        "mean_bias_days": -1.3,
+        "within_weekly_bracket_fraction": 0.4,
+        "screen_pass": true
+      },
+      "original_held_out": {
+        "n_reference": 10,
+        "n_matched": 10,
+        "unreached_events": 0,
+        "difference_of_median_calendar_dates_days": -25.5,
+        "median_signed_error_days": -23.0,
+        "median_absolute_error_days": 23.0,
+        "mae_days": 23.2,
+        "mean_bias_days": -23.2,
+        "within_weekly_bracket_fraction": 0.0,
+        "screen_pass": false
+      },
+      "held_out_matches": [
+        {
+          "year": 2016,
+          "predicted": "2016-05-26",
+          "estimated_district_median": "2016-05-19",
+          "error_days": 7,
+          "in_bracket": false
+        },
+        {
+          "year": 2017,
+          "predicted": "2017-05-10",
+          "estimated_district_median": "2017-05-19",
+          "error_days": -9,
+          "in_bracket": false
+        },
+        {
+          "year": 2018,
+          "predicted": "2018-05-08",
+          "estimated_district_median": "2018-05-17",
+          "error_days": -9,
+          "in_bracket": false
+        },
+        {
+          "year": 2019,
+          "predicted": "2019-05-18",
+          "estimated_district_median": "2019-06-03",
+          "error_days": -16,
+          "in_bracket": false
+        },
+        {
+          "year": 2020,
+          "predicted": "2020-05-24",
+          "estimated_district_median": "2020-05-03",
+          "error_days": 21,
+          "in_bracket": false
+        },
+        {
+          "year": 2021,
+          "predicted": "2021-05-03",
+          "estimated_district_median": "2021-05-07",
+          "error_days": -4,
+          "in_bracket": true
+        },
+        {
+          "year": 2022,
+          "predicted": "2022-05-11",
+          "estimated_district_median": "2022-05-18",
+          "error_days": -7,
+          "in_bracket": false
+        },
+        {
+          "year": 2023,
+          "predicted": "2023-05-09",
+          "estimated_district_median": "2023-05-12",
+          "error_days": -3,
+          "in_bracket": true
+        },
+        {
+          "year": 2024,
+          "predicted": "2024-05-19",
+          "estimated_district_median": "2024-05-14",
+          "error_days": 5,
+          "in_bracket": true
+        },
+        {
+          "year": 2025,
+          "predicted": "2025-05-10",
+          "estimated_district_median": "2025-05-08",
+          "error_days": 2,
+          "in_bracket": true
+        }
+      ]
+    },
+    "oats": {
+      "frozen_threshold_c": 11.5,
+      "original_threshold_c": 4.4,
+      "window": [
+        "03-20",
+        "04-25"
+      ],
+      "development": {
+        "n_reference": 6,
+        "n_matched": 6,
+        "unreached_events": 0,
+        "difference_of_median_calendar_dates_days": -2.5,
+        "median_signed_error_days": -4.5,
+        "median_absolute_error_days": 5.5,
+        "mae_days": 6.166666666666667,
+        "mean_bias_days": -4.5,
+        "within_weekly_bracket_fraction": 0.3333333333333333,
+        "screen_pass": true
+      },
+      "held_out": {
+        "n_reference": 10,
+        "n_matched": 9,
+        "unreached_events": 1,
+        "difference_of_median_calendar_dates_days": -4.0,
+        "median_signed_error_days": -3.0,
+        "median_absolute_error_days": 5.0,
+        "mae_days": 6.555555555555555,
+        "mean_bias_days": -2.5555555555555554,
+        "within_weekly_bracket_fraction": 0.4,
+        "screen_pass": false
+      },
+      "original_held_out": {
+        "n_reference": 10,
+        "n_matched": 10,
+        "unreached_events": 0,
+        "difference_of_median_calendar_dates_days": -25.5,
+        "median_signed_error_days": -25.0,
+        "median_absolute_error_days": 25.0,
+        "mae_days": 24.4,
+        "mean_bias_days": -24.4,
+        "within_weekly_bracket_fraction": 0.0,
+        "screen_pass": false
+      },
+      "held_out_matches": [
+        {
+          "year": 2016,
+          "predicted": "2016-04-17",
+          "estimated_district_median": "2016-04-09",
+          "error_days": 8,
+          "in_bracket": false
+        },
+        {
+          "year": 2017,
+          "predicted": "2017-04-10",
+          "estimated_district_median": "2017-04-13",
+          "error_days": -3,
+          "in_bracket": true
+        },
+        {
+          "year": 2018,
+          "predicted": null,
+          "estimated_district_median": "2018-04-26",
+          "error_days": null,
+          "in_bracket": false
+        },
+        {
+          "year": 2019,
+          "predicted": "2019-04-09",
+          "estimated_district_median": "2019-04-19",
+          "error_days": -10,
+          "in_bracket": false
+        },
+        {
+          "year": 2020,
+          "predicted": "2020-04-23",
+          "estimated_district_median": "2020-04-16",
+          "error_days": 7,
+          "in_bracket": false
+        },
+        {
+          "year": 2021,
+          "predicted": "2021-04-06",
+          "estimated_district_median": "2021-04-11",
+          "error_days": -5,
+          "in_bracket": false
+        },
+        {
+          "year": 2022,
+          "predicted": "2022-04-24",
+          "estimated_district_median": "2022-04-21",
+          "error_days": 3,
+          "in_bracket": true
+        },
+        {
+          "year": 2023,
+          "predicted": "2023-04-12",
+          "estimated_district_median": "2023-04-17",
+          "error_days": -5,
+          "in_bracket": true
+        },
+        {
+          "year": 2024,
+          "predicted": "2024-04-11",
+          "estimated_district_median": "2024-04-12",
+          "error_days": -1,
+          "in_bracket": true
+        },
+        {
+          "year": 2025,
+          "predicted": "2025-03-29",
+          "estimated_district_median": "2025-04-15",
+          "error_days": -17,
+          "in_bracket": false
+        }
+      ]
+    }
+  }
+}

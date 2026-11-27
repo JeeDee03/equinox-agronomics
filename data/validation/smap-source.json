@@ -1,0 +1,45 @@
+{
+  "source": "https://nasa-power-smap.s3.amazonaws.com/smap/temporal/power_smap_daily_temporal_utc.zarr",
+  "documentation": "https://power.larc.nasa.gov/docs/methodology/data/sources_hydrology/",
+  "source_version": "POWER Version 10.0.0",
+  "product": {
+    "long_name": "Root Zone Soil Moisture",
+    "standard_name": "Root_Zone_Soil_Moisture",
+    "definition": "Root zone soil moisture (0-100 cm).",
+    "base": "float32",
+    "units": "m3 m-3",
+    "valid_min": 0.0,
+    "valid_max": 0.9,
+    "significant_digits": 2,
+    "cell_methods": "time: mean",
+    "status": "reviewing",
+    "_ARRAY_DIMENSIONS": [
+      "time",
+      "lat",
+      "lon"
+    ]
+  },
+  "source_type": "Satellite-assimilated level-4 analysis",
+  "grid_center_lat_lon": [
+    41.66643546971418,
+    -95.83506706979968
+  ],
+  "site_lat_lon": [
+    41.7,
+    -95.8
+  ],
+  "time_standard": "UTC daily mean",
+  "start": "2015-03-31",
+  "last_valid": "2026-09-13",
+  "days": 4184,
+  "as_of": "2026-11-15",
+  "source_chunk_sha256": {
+    "lat/0": "62aff5bc8aaee2c71645ae5ed69b26fd6bff62352b27bb3ffb078cff3c29a610",
+    "lon/0": "b4ac3699a71965967cb73794884048274260703826e3c8ceee5850767a6ab7f2",
+    "time/0": "542e11598d8b8401ed51b053fa63a0a0e8bd5aa1c051967ac6303d071216fb08",
+    "RZMC/0.46.39": "164e6256896d91d041964af7fd200c10964e3b0a447a8b25ad495bd0e096181a",
+    "RZMC/1.46.39": "e7f05a08833d75c4115a8f7316bf56c1a3b657bc2bacc8b14cc555dee70d7577",
+    "RZMC/2.46.39": "45cc6186334f149fcbc98774875252599539aa21bf9270a10cd98d257447de81"
+  },
+  "file_sha256": "48f9326ab77cb664e4a31c194c0d0898cc74e10bdb4af6be0a8d616473c1d64f"
+}

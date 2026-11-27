@@ -1,0 +1,45 @@
+{
+  "scenario": "Fixed point; hypothetical maize in even years / soybean in odd years, temperature sowing; rainfed, no till, no rye. Wet initialization; 1994\u201395 one rotation warm-up.",
+  "depth_m": [
+    0,
+    1
+  ],
+  "comparison": "9 km satellite-assimilated, nominal UTC daily mean vs hypothetical site mean of adjacent end-of-day LST model storage. Monthly windows require at least 25 paired days. Land cover differs.",
+  "paired_dates": [
+    "2015-03-31",
+    "2025-12-31"
+  ],
+  "all_paired_days": {
+    "n": 3928,
+    "mean_bias_m3_m3": -0.10611975642941199,
+    "mae_m3_m3": 0.10611975642941199,
+    "rmse_m3_m3": 0.10818966392025275,
+    "centered_rmse_m3_m3": 0.02106182980036435,
+    "pearson_r": 0.891418623938078
+  },
+  "all_paired_months": {
+    "n": 129,
+    "mean_bias_m3_m3": -0.10605619615766013,
+    "mae_m3_m3": 0.10605619615766013,
+    "rmse_m3_m3": 0.10785529118129843,
+    "centered_rmse_m3_m3": 0.01961752003619701,
+    "pearson_r": 0.8997507789534117
+  },
+  "unfrozen_season_months_Apr_to_Oct": {
+    "n": 77,
+    "mean_bias_m3_m3": -0.1102123684332833,
+    "mae_m3_m3": 0.1102123684332833,
+    "rmse_m3_m3": 0.11188092488302964,
+    "centered_rmse_m3_m3": 0.019250329789599313,
+    "pearson_r": 0.9113453152764519
+  },
+  "held_out_2021_2025_months": {
+    "n": 60,
+    "mean_bias_m3_m3": -0.1080698937519851,
+    "mae_m3_m3": 0.1080698937519851,
+    "rmse_m3_m3": 0.10897272980730931,
+    "centered_rmse_m3_m3": 0.01399835369218423,
+    "pearson_r": 0.9071179205248376
+  },
+  "validation_scope": "Regional consistency check only. No SMAP measurements were used to fit the crop or moisture model."
+}
