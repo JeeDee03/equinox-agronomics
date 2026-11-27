@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Equinox Agronomics: crop rotation decision support with NASA Earth observations"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - given-names: Güney
+    family-names: Doğrul
+  - given-names: Bora
+    family-names: Beceren
+  - given-names: Yarkın
+    family-names: Eşer
+keywords:
+  - crop rotation
+  - soil health
+  - water efficiency
+  - climate resilience
+  - NASA Space Apps Challenge
