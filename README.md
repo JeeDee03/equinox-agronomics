@@ -6,8 +6,11 @@ Equinox Agronomics compares crop rotations for water use, soil health and climat
 
 Built for the NASA Space Apps Challenge 2026 (*Field Shift: Adapting Farms with NASA Data*).
 
-- [Yarkın Eser](https://www.linkedin.com/in/yarkineser/)
-- [Bora Beceren](https://www.linkedin.com/in/bora-beceren-842b94264/)
+| Member | Contribution |
+|---|---|
+| [Güney Doğrul](https://www.linkedin.com/in/guneydogrul/) | Soil health model: erosion and soil organic carbon |
+| [Bora Beceren](https://www.linkedin.com/in/bora-beceren-842b94264/) | Water efficiency model |
+| [Yarkın Eser](https://www.linkedin.com/in/yarkineser/) | Climate resilience model |
 
 ## Open the results
 
