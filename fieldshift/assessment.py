@@ -251,7 +251,7 @@ def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output)
             block["failed_plans"]+=1
             if len(s["failed_constraints"])==1:
                 block["only_failed_constraint"]+=1
-    reference_id=Plan(("maize","soybean"),0,"none","no_till",1.).id
+    reference_id=cfg.get("reference_plan_id") or Plan(("maize","soybean"),0,"none","no_till",1.).id
     reference=index[reference_id]
     for s in status:
         s["against_reference"]={k:s[k]-reference[k] if s[k] is not None and reference[k] is not None else None for k in OBJECTIVES}

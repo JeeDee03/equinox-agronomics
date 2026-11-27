@@ -20,8 +20,15 @@ def main():
     p.add_argument("--prepare-history",action="store_true",help="Cache historical chains for a later complete run.")
     p.add_argument("--prepare-future",action="store_true",help="Cache the projection chains for a later complete run.")
     p.add_argument("--prepare-model",help="Build the cache for one published climate member, then return.")
+    p.add_argument("--site",help="Site file to evaluate instead of the one in the settings.")
+    p.add_argument("--segment",help="Slope segment id inside the site file (default: the first).")
     args=p.parse_args()
-    cfg=check(json.loads(args.settings.read_text()))
+    raw=json.loads(args.settings.read_text())
+    if args.site:
+        raw["site"]={"file":args.site}
+    if args.segment:
+        raw["site"]={**raw["site"],"segment":args.segment}
+    cfg=check(raw)
     if args.pilot:
         cfg["screen_all_cycles"]=False
     site_module.select(cfg["site"]["file"], cfg["site"].get("segment"))
@@ -39,15 +46,16 @@ def main():
     if args.workers<1:
         raise ValueError("At least one worker required")
     plans,excluded=make_plans(cfg,(*SUPPORTED_CROPS,"winter_wheat"),full_catalog=args.catalog)
-    ref=Plan(("maize","soybean"),0,"none","no_till",1.0)
-    # Keep both baseline phases for the county and weather comparison even when
-    # the user's available equipment precludes adopting the benchmark.
+    # The field's reference (observed or requested) management is always evaluated.
+    # Both maize-soybean phases are kept for the county yield comparison, even when
+    # the available equipment or the screen would not otherwise include them.
+    ref=Plan(**site_module.reference_plan_fields(field, cfg["historical"][0]))
+    cfg["reference_plan_id"]=ref.id
     cfg["comparison_only_ids"]=[]
-    for phase in (0,1):
-        ref=Plan(("maize","soybean"),phase,"none","no_till",1.0)
-        if ref not in plans:
-            plans.append(ref)
-            cfg["comparison_only_ids"].append(ref.id)
+    for extra in (ref, *(Plan(("maize","soybean"),phase,"none","no_till",1.0) for phase in (0,1))):
+        if extra not in plans:
+            plans.append(extra)
+            cfg["comparison_only_ids"].append(extra.id)
     # Independent calibration chains provide a frozen per-crop denominator with equal years.
     calibration=[]
     for crop in sorted({c for p in plans for c in p.cycle}):

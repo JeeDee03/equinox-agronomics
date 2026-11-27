@@ -97,6 +97,29 @@ def select(site_path=None, segment=None) -> None:
         os.environ.pop(SEGMENT_ENV, None)
 
 
+def reference_plan_fields(site: dict, first_year: int) -> dict:
+    """Reference management as Plan fields, with the phase checked against observed years.
+
+    Plan.crop(i) is cycle[(i + phase) % n] for simulated year first_year + i. When the
+    site records observed crops by year, the phase must reproduce every one of them.
+    """
+    ref = site["reference_management"]
+    cycle = tuple(ref["cycle"])
+    phase = int(ref["phase"])
+    if not 0 <= phase < len(cycle):
+        raise ValueError(f"{site['id']}: reference phase {phase} outside cycle {cycle}")
+    observed = ref.get("observed_years") or {}
+    wrong = {y: c for y, c in observed.items()
+             if cycle[(int(y) - first_year + phase) % len(cycle)] != c}
+    if wrong:
+        fits = [p for p in range(len(cycle))
+                if all(cycle[(int(y) - first_year + p) % len(cycle)] == c for y, c in observed.items())]
+        hint = f" Phase {fits[0]} matches all observed years." if fits else ""
+        raise ValueError(f"{site['id']}: reference phase {phase} contradicts observed crops {wrong}.{hint}")
+    return {"cycle": cycle, "phase": phase, "cover": ref["cover"],
+            "tillage": ref["tillage"], "alpha": float(ref["irrigation_alpha"])}
+
+
 def input_files(site: dict | None = None, segment: dict | None = None) -> list[Path]:
     """Physical input files that must invalidate cached simulations when changed."""
     site = active_site() if site is None else site

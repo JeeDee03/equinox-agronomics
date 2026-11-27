@@ -16,7 +16,7 @@
   },
   "reference_management": {
     "cycle": ["maize", "maize", "soybean"],
-    "phase": 0,
+    "phase": 2,
     "cover": "none",
     "tillage": "no_till",
     "irrigation_alpha": 1.0,

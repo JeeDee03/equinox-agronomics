@@ -35,9 +35,14 @@ def check(settings):
     ref = field["reference_management"]
     if settings["site"].get("segment") and settings["site"]["segment"] not in {s["id"] for s in field["segments"]}:
         raise ValueError(f"Segment {settings['site']['segment']!r} is not defined in {settings['site']['file']}")
-    if ref["cycle"]!=["maize","soybean"] or ref["phase"]!=0:
-        # Lifted in the next step, when the reference plan is generalised.
-        raise ValueError("This release still requires a maize-first maize-soybean reference")
+    from .site import reference_plan_fields
+    fields = reference_plan_fields(field, settings["historical"][0])
+    if fields["cycle"] != ("maize",) and rotation_issue(fields["cycle"]):
+        raise ValueError(f"Reference rotation {fields['cycle']}: {rotation_issue(fields['cycle'])}")
+    if fields["cover"] not in {"none","postharvest_rye","early_rye"} or fields["tillage"] not in {"no_till","conventional"}:
+        raise ValueError("Reference management uses an unknown cover or tillage mode")
+    if not 0 <= fields["alpha"] <= 1:
+        raise ValueError("Reference irrigation alpha must lie in [0, 1]")
     for k,v in settings["equipment"].items():
         if v is not None and type(v) is not bool:
             raise ValueError(f"Equipment availability for {k} must be true, false or null")
