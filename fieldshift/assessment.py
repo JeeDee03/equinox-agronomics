@@ -144,6 +144,30 @@ def soil_sensitivity(rows, till):
     return result
 
 
+def support_option_effects(rows, till):
+    """Soil outcome of the active segment's hillslope practice options (historical weather).
+
+    Options come from the site file (segments[].support_options): a shorter slope
+    length (another contour grass strip, terraces) and/or a different P factor.
+    Applied after simulation, like every other erosion input.
+    """
+    from .site import active_segment
+    from .soil import load_site, ls_factor
+    options=active_segment().get("support_options") or []
+    if not options:
+        return {}
+    site=load_site()
+    base_ls=ls_factor(site["slope_pct"],site["slope_length_m"])
+    out={}
+    for opt in options:
+        length=opt.get("slope_length_m",site["slope_length_m"])
+        s=evaluate_soil(rows,tillage=till,ls_scale=ls_factor(site["slope_pct"],length)/base_ls,
+                        p_factor=opt.get("p_factor",site["p_factor"]))
+        out[opt["id"]]={"label":opt["label"],"violations":s["violation_count"],
+                        "max_a_over_t":s["max_erosion_ratio"],"soc":s["delta_soc_30_mg_c_ha"]}
+    return out
+
+
 def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output):
     output=Path(output)
     input_modes=cfg["initializations"]
@@ -175,7 +199,7 @@ def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output)
         io.TextIOWrapper(compressed, encoding="utf-8", newline="\n") as archive,
     ):
         for plan in plans:
-            by_mode={}
+            by_mode={}; support={}
             h=completed_chain(hist_root,"historical",plan)
             rf=completed_chain(hist_root,"historical",plan.rainfed()) if plan.alpha!=1 else h
             benchmarks=completed_chain(hist_root,"historical",plan.rainfed(),"adequate")
@@ -210,6 +234,12 @@ def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output)
                                "max_daily_water_residual_mm":max_water_error,"calendar_skip_rate":skip_rate}
                 if mode==input_modes[0]:
                     sensitivity=soil_sensitivity(history,plan.tillage)
+                for key,val in support_option_effects(history,plan.tillage).items():
+                    worst=support.setdefault(key,val)
+                    if worst is not val:
+                        worst.update(violations=max(worst["violations"],val["violations"]),
+                                     max_a_over_t=max(worst["max_a_over_t"],val["max_a_over_t"]),
+                                     soc=None if None in (worst["soc"],val["soc"]) else min(worst["soc"],val["soc"]))
             water_rows=[v["water"] for v in by_mode.values()]
             soil_hist=[v["soil"]["historical"] for v in by_mode.values()]
             issues=[]
@@ -238,7 +268,7 @@ def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output)
                 "evidence_limits":(["Interseeded rye establishment and its maize yield effect are transferred from Iowa trials, not observed on this field"] if plan.cover in ("early_rye","early_rye_green") else [])+
                                   (["Planting green before maize carries seedling-disease risk; Iowa State recommends terminating rye at least 10 days before planting maize"] if plan.cover=="early_rye_green" else [])+
                                   (["Regional crop/market parameters transferred"] if set(plan.cycle)-{"maize","soybean"} else []),
-                "soil_sensitivity":sensitivity,"by_initialization":by_mode})
+                "soil_sensitivity":sensitivity,"support_options":support,"by_initialization":by_mode})
     archive_temp.replace(archive_path)
     index={s["id"]:s for s in status}
     for p in plans:

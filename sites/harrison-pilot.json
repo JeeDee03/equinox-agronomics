@@ -58,7 +58,15 @@
       "slope_pct": 7,
       "slope_length_m": 213,
       "p_factor": 0.5,
-      "notes": "Slope length measured on Web Soil Survey from the 10B ridge to the first grass strip (213 m). P = 0.5 for contour farming at 7-8% slope (USDA AH-537). Area share: Monona 10B/10C/10D/10D2 cropped acres in the Web Soil Survey AOI (54 of 84.5 ac, excluding wooded 10F/1F3 and Napier footslopes)."
+      "notes": "Slope length measured on Web Soil Survey from the 10B ridge to the first grass strip (213 m). P = 0.5 for contour farming at 7-8% slope (USDA AH-537). Area share: Monona 10B/10C/10D/10D2 cropped acres in the Web Soil Survey AOI (54 of 84.5 ac, excluding wooded 10F/1F3 and Napier footslopes).",
+      "support_options": [
+        {
+          "id": "extra_grass_strip",
+          "label": "One more contour grass strip (slope length 213 -> 107 m)",
+          "slope_length_m": 107,
+          "evidence": "Geometric: a contour grass strip ends the overland-flow path; slope length halves when a strip is added midway."
+        }
+      ]
     },
     {
       "id": "B",
@@ -72,11 +80,25 @@
       "slope_pct": 17,
       "slope_length_m": 86,
       "p_factor": 0.8,
-      "notes": "Slope length measured between grass strips (86 m). P = 0.8 for contour farming at 17-20% slope (USDA AH-537). Area share: Ida 1E/1E3 acres in the AOI (30.5 of 84.5 ac)."
+      "notes": "Slope length measured between grass strips (86 m). P = 0.8 for contour farming at 17-20% slope (USDA AH-537). Area share: Ida 1E/1E3 acres in the AOI (30.5 of 84.5 ac).",
+      "support_options": [
+        {
+          "id": "extra_grass_strip",
+          "label": "One more contour grass strip (slope length 86 -> 43 m)",
+          "slope_length_m": 43,
+          "evidence": "Geometric: a contour grass strip ends the overland-flow path; slope length halves when a strip is added midway. Takes part of the segment out of crops."
+        },
+        {
+          "id": "two_extra_grass_strips",
+          "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+          "slope_length_m": 29,
+          "evidence": "Geometric, as above; roughly the spacing of narrow-base terraces on this slope."
+        }
+      ]
     }
   ],
   "soil_calibration": {
-    "k_ref": 0.02132,
+    "k_ref": 0.01258,
     "method": "Equilibrium under the observed reference (maize-maize-soybean.p2.none.no_till.a1.temperature) on segment A, historical 1996-2025, mean over initial water states",
     "tool": "tools/calibrate_soil_decay.py",
     "plot_trial_alternative": 0.04

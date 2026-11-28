@@ -7,6 +7,9 @@ writes field-results.json and field-plans.csv next to them.
 Rules
 - Area-weighted means: operating margin, net irrigation, 30-year SOC change,
   climate score.
+- Support options (extra grass strips, terraces) from the site file are
+  reported per segment with the least intrusive one that keeps the historical
+  record within T; they do not change the strict constraint_pass.
 - Hard limits apply to every hillslope: a plan passes the field only if it
   passes on every segment. Annual soil loss is never averaged across segments,
   because tolerance T protects each slope, not the field mean.
@@ -69,6 +72,20 @@ def combine(site_file, segment_dirs):
                                "j_clim": r["j_clim"], "constraint_pass": r["constraint_pass"]}
                            for k, r in zip(order, rows)}
         row["historical_erosion_pass_all_segments"] = all(r["historical_erosion_violations"] == 0 for r in rows)
+        # Least intrusive hillslope option that keeps each segment within T in the
+        # historical record (options are listed from least to most intrusive).
+        needed, feasible = {}, True
+        for k, r in zip(order, rows):
+            if r["historical_erosion_violations"] == 0:
+                needed[k] = None
+                continue
+            ok = [oid for oid, o in (r.get("support_options") or {}).items() if o["violations"] == 0]
+            needed[k] = ok[0] if ok else "none sufficient"
+            feasible &= bool(ok)
+        row["historical_erosion_pass_with_support"] = feasible
+        row["support_needed"] = needed
+        for k, r in zip(order, rows):
+            row["segments"][k]["support_options"] = r.get("support_options") or {}
         plans.append(row)
     index = {p["id"]: p for p in plans}
     reference = index[reference_id]
