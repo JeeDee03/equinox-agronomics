@@ -5,6 +5,7 @@ earlier days. Native calendar-day conversions use a frozen historical thermal no
 """
 import copy
 import importlib
+from . import residue as residue_model
 from importlib.metadata import version
 import json
 import math
@@ -40,7 +41,7 @@ HYDRO = ("th", "thini", "th_fc_Adj", "surface_storage", "stage2", "w_stage_2",
          "w_surf", "evap_z", "day_submerged", "wt_in_soil", "z_gw")
 MASS_TO_COVER = {"maize": .00030, "soybean": .00032, "sorghum": .00030,
                  "sunflower": .00021, "rye": .00065, "oats": .00065, "alfalfa": .00065}
-DECAY = .97 ** (24 / 365.25)
+DECAY = .97 ** (24 / 365.25)  # superseded by fieldshift.residue; kept for legacy comparisons
 WATER_PRODUCTIVITY_RYE = 47.0  # kg shoot DM/ha/mm of transpiration (Iowa experiment)
 DZ = np.array(PROFILE["soil_compartment_depths_m"])
 TOP = np.cumsum(DZ) - DZ
@@ -97,7 +98,8 @@ def _initial(mode="wet"):
     if mode not in ("wet","dry","FC","WP"):
         raise ValueError("Initialization must be wet (FC) or dry (WP).")
     return {"water": "FC" if mode in ("wet","FC") else "WP", "snow":0.0,
-            "residue_index":0.0, "rye_live":False, "rye_biomass":0.0,
+            "residue_index":0.0, "residue_rate":residue_model.rate("maize"), "residue_wetness_mm":residue_model.DEFAULT_WETNESS_MM,
+            "rye_live":False, "rye_biomass":0.0,
             "source":"field-capacity seed" if mode in ("wet","FC") else "wilting-point seed"}
 
 
@@ -256,7 +258,7 @@ class DailyEngine:
         layer applies the predecessor penalty once, after this native grain yield.
         """
         if crop not in CROPS: raise ValueError(f"Unsupported spring crop: {crop}")
-        if cover not in ("none","postharvest_rye","early_rye"): raise ValueError("Unknown cover strategy")
+        if cover not in ("none","postharvest_rye","early_rye","early_rye_green"): raise ValueError("Unknown cover strategy")
         if tillage not in ("no_till","conventional"): raise ValueError("Unknown tillage")
         if not 0<=irrigation_alpha<=1 or not 0<=retention<=1 or not np.isfinite(capacity_mm) or capacity_mm<=0:
             raise ValueError("Invalid irrigation, residue retention, or capacity.")
@@ -305,6 +307,8 @@ class DailyEngine:
         storage=lambda x:float(np.dot(x.th,DZ)*1000+x.surface_storage)
         start_storage=storage(cond)+snow
         residue=state["residue_index"]
+        residue_k=state.get("residue_rate",residue_model.rate("maize"))
+        wetness=state.get("residue_wetness_mm",residue_model.DEFAULT_WETNESS_MM)
         live=state["rye_live"]
         rye=state["rye_biomass"]
         germ=flower=grain=target=maturity=frost=harvest=ended=seed_day=termination=None
@@ -319,7 +323,11 @@ class DailyEngine:
         potential_yield=0.
         cutoff=_date(year,"10-06")
         harvest_floor=_date(year,CROPS[crop][6])
-        terminate=earliest-pd.Timedelta(days=10 if crop=="maize" else 0)
+        if cover=="early_rye_green":
+            # Planting green: rye stays alive about a week after the cash crop is sown.
+            terminate=(plant if plant is not None else earliest)+pd.Timedelta(days=7)
+        else:
+            terminate=earliest-pd.Timedelta(days=10 if crop=="maize" else 0)
         targets=np.full(4,100. if benchmark else 100*(1-irrigation_alpha))
         cap=1000. if benchmark else capacity_mm
         cn_active,cn_bare=_adjusted_cn(78),_adjusted_cn(86)
@@ -335,11 +343,12 @@ class DailyEngine:
             last_cash=float(cond.canopy_cover) if cond.growing_season and not crop_ended else 0.
             if live and day==terminate:
                 termination=day; term_count+=1; cover_mass+=rye
-                residue+=rye*MASS_TO_COVER["rye"]
+                residue,residue_k=residue_model.add(residue,residue_k,"rye",rye*MASS_TO_COVER["rye"])
                 rye=0.; live=False
             if tillage=="conventional" and plant is not None and day==plant and not (forage and old_stand):
                 residue*=.30
-            residue*=DECAY
+            wetness=residue_model.update_wetness(wetness,rain[i])
+            residue=residue_model.decay(residue,residue_k,temp,wetness)
             ground=0. if legacy else -math.expm1(-residue)
             rye_cc=min(1.,rye/2000) if live else 0.
             # Residue extinction is shared with erosion. Live rye also shades exposed soil.
@@ -411,16 +420,16 @@ class DailyEngine:
             # Sowing in standing maize gets only exposed light. If native growth ends
             # early, postharvest sowing still waits for the operational harvest.
             if forage is not None and not forage_residue_transferred and (ended is not None or day==dates[-1]):
-                residue += forage.standing * retention * MASS_TO_COVER[crop]
+                residue, residue_k = residue_model.add(residue, residue_k, crop, forage.standing * retention * MASS_TO_COVER[crop])
                 forage_residue_transferred = True
             if forage is None and plant is not None and harvest is None:
                 operation_ready=ended is not None and day>=harvest_floor and (day-ended).days>=14
                 if operation_ready or day==dates[-1]:
                     harvest=day
                     if not legacy:
-                        residue+=max(0.,biomass-yield_kg)*retention*MASS_TO_COVER[crop]
+                        residue,residue_k=residue_model.add(residue,residue_k,crop,max(0.,biomass-yield_kg)*retention*MASS_TO_COVER[crop])
                         if tillage=="conventional":residue*=.30
-            early=cover=="early_rye" and crop=="maize" and day==_date(year,"09-01")
+            early=cover in ("early_rye","early_rye_green") and crop=="maize" and day==_date(year,"09-01")
             after_harvest=harvest==day and cover!="none"
             if not live and (early or after_harvest):
                 live=True;rye=0.;seed_count+=1;seed_day=day
@@ -455,7 +464,7 @@ class DailyEngine:
                     "temp_c":temp,"moisture_availability_fraction":frac})
             if day in checkpoint_dates:
                 checkpoints[day.date().isoformat()]={"water":_carry(cond),"snow":float(snow),
-                    "residue_index":residue,"rye_live":live,"rye_biomass":rye,"as_of":day.date().isoformat(),
+                    "residue_index":residue,"residue_rate":residue_k,"residue_wetness_mm":wetness,"rye_live":live,"rye_biomass":rye,"as_of":day.date().isoformat(),
                     "source":"end-of-day shared field checkpoint"}
             if i+1<len(dates):
                 model._clock_struct,cond,p=update_time(model._clock_struct,cond,p,model._weather,model.crop)
@@ -483,7 +492,7 @@ class DailyEngine:
                 "end_water_storage_mm":after+snow,"initial_state_source":state["source"],**s}
         if trace:record["daily"]=daily
         if checkpoints:record["checkpoints"]=checkpoints
-        next_state={"water":_carry(cond),"snow":float(snow),"residue_index":residue,"rye_live":live,
+        next_state={"water":_carry(cond),"snow":float(snow),"residue_index":residue,"residue_rate":residue_k,"residue_wetness_mm":wetness,"rye_live":live,
                     "rye_biomass":rye,"source":"previous simulation year","next_year":year+1}
         if forage is not None:
             forage.report(record, next_state)

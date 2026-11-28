@@ -55,7 +55,8 @@
   "covers": [
     "none",
     "postharvest_rye",
-    "early_rye"
+    "early_rye",
+    "early_rye_green"
   ],
   "tillage": [
     "no_till",
@@ -152,6 +153,11 @@
       ],
       [
         "early_rye",
+        "no_till",
+        1
+      ],
+      [
+        "early_rye_green",
         "no_till",
         1
       ]

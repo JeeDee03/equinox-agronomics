@@ -4,7 +4,7 @@
 
   const metrics = ["margin", "water", "roi", "soil", "climate", "erosion"];
   const priorities = ["margin", "water", "soil", "climate", "water_return"];
-  const covers = ["none", "postharvest_rye", "early_rye"];
+  const covers = ["none", "postharvest_rye", "early_rye", "early_rye_green"];
   const pretty = value => value.replaceAll("_", " ");
   const isNumber = value => typeof value === "number" && Number.isFinite(value);
 

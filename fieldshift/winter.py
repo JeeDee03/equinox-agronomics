@@ -16,6 +16,7 @@ from aquacrop.solution.irrigation import irrigation
 from aquacrop.timestep.run_single_timestep import solution_single_time_step
 from aquacrop.timestep.update_time import update_time
 
+from . import residue as residue_model
 from .engine import DECAY, DEPTH30, DZ, TOP, _adjusted_cn, _carry, _date, _year_weather, _rye_uptake, WATER_PRODUCTIVITY_RYE
 
 # Critical photoperiod, photoperiod sensitivity, maximum pre- and post-TS rates.
@@ -110,7 +111,7 @@ def run_wheat_pair(engine,year,predecessor,state,*,irrigation_alpha=1.,capacity_
     """
     if predecessor=="alfalfa":raise ValueError("Alfalfa termination must be accounted before autumn wheat sowing.")
     if cultivar not in CULTIVARS: raise ValueError("Unknown winter wheat cultivar.")
-    if cover not in ("none","early_rye","postharvest_rye"):raise ValueError("Unsupported wheat cover strategy.")
+    if cover not in ("none","early_rye","early_rye_green","postharvest_rye"):raise ValueError("Unsupported wheat cover strategy.")
     if not first_year_only and year+1 not in engine.frames: raise ValueError("Winter wheat requires the following full calendar year.")
     apply_predecessor_policy=policy_start_year is None or year>=policy_start_year
     pre_args=dict(irrigation_alpha=irrigation_alpha if apply_predecessor_policy else 1.,capacity_mm=capacity_mm,
@@ -179,6 +180,8 @@ def _wheat_days(engine,year,start,plant,seed,alpha,capacity,benchmark,cultivar,t
     forcing=_year_weather(weather,seed["snow"])
     rain=weather.precip_mm.to_numpy()
     residue=seed["residue_index"]*(.30 if tillage=="conventional" else 1.)
+    residue_k=seed.get("residue_rate",residue_model.rate("maize"))
+    wetness=seed.get("residue_wetness_mm",residue_model.DEFAULT_WETNESS_MM)
     stage=chilling=0.
     emerg=anthesis=grain=phys=mature=ended=harvest=frost=ts=None
     gdd=0.;anthesis_gdd=None;anthesis_dap=None;ks_min=1.
@@ -190,7 +193,8 @@ def _wheat_days(engine,year,start,plant,seed,alpha,capacity,benchmark,cultivar,t
     for i,day in enumerate(dates):
         low,high,liquid,et,snow=forcing[i];temp=(low+high)/2
         before=float(np.dot(cond.th,DZ)*1000+cond.surface_storage)
-        residue*=DECAY
+        wetness=residue_model.update_wetness(wetness,rain[i])
+        residue=residue_model.decay(residue,residue_k,temp,wetness)
         surface=-math.expm1(-residue)
         rye_cc=min(1.,rye/2000) if live else 0.
         shade=1-(1-.5*surface)*(1-rye_cc)
@@ -262,7 +266,7 @@ def _wheat_days(engine,year,start,plant,seed,alpha,capacity,benchmark,cultivar,t
                 ended=day;cond.crop_dead=True
         if ended is not None and harvest is None and (day-ended).days>=10:
             harvest=day
-            residue+=max(0.,bio-y)*.00065
+            residue,residue_k=residue_model.add(residue,residue_k,"winter_wheat",max(0.,bio-y)*.00065)
             if tillage=="conventional":residue*=.30
         rows.append({"date":fmt(day),"canopy_species":"winter_wheat","canopy_planting":fmt(plant),"irrigation_mm":I,"precip_mm":float(rain[i]),"liquid_mm":float(liquid),
             "runoff_mm":Q,"drainage_mm":D+tile,"capillary_and_groundwater_mm":cr+gw,"evaporation_mm":E,
@@ -284,7 +288,7 @@ def _wheat_days(engine,year,start,plant,seed,alpha,capacity,benchmark,cultivar,t
         "initial_state_source":"previous calendar year, standing wheat carryover",
         "crop_evidence_status":"regional cultivar parameter transfer; local wheat assessment pending"}
     return rows,record,{"water":_carry(cond),"snow":float(snow),"rye_live":live,"rye_biomass":rye,
-                        "residue_index":residue,"next_year":following+1,"source":"previous simulation year"}
+                        "residue_index":residue,"residue_rate":residue_k,"residue_wetness_mm":wetness,"next_year":following+1,"source":"previous simulation year"}
 
 
 def run_wheat_chain(engine, plan, first, last, mode="wet", *, capacity_mm=8., benchmark=False, cultivar="Arapahoe"):

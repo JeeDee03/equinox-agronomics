@@ -215,8 +215,6 @@ def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output)
             issues=[]
             if plan.id in cfg.get("comparison_only_ids",[]):
                 issues.append("Reference comparator outside the selected action set")
-            if plan.cover=="early_rye" and "maize" in plan.cycle:
-                issues.append("Interseeded rye competition lacks an independent field-yield check")
             if any(s["erosion_constraint"]!="pass" for v in by_mode.values() for s in v["soil"].values()):
                 issues.append("Annual soil loss exceeds tolerance or is unknown")
             if any(not s["within_fixed_profile_domain"] for v in by_mode.values() for s in v["soil"].values()):
@@ -237,7 +235,8 @@ def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output)
                 "j_clim":min(v["climate"]["j_clim"] for v in by_mode.values()),
                 "constraint_pass":not issues,"failed_constraints":issues,"required_unconfirmed_operations":
                 sorted(op for op in plan.operations() if cfg["equipment"].get(op) is None),
-                "evidence_limits":([ "Interseeded rye competition is experimental" ] if plan.cover=="early_rye" else [])+
+                "evidence_limits":(["Interseeded rye establishment and its maize yield effect are transferred from Iowa trials, not observed on this field"] if plan.cover in ("early_rye","early_rye_green") else [])+
+                                  (["Planting green before maize carries seedling-disease risk; Iowa State recommends terminating rye at least 10 days before planting maize"] if plan.cover=="early_rye_green" else [])+
                                   (["Regional crop/market parameters transferred"] if set(plan.cycle)-{"maize","soybean"} else []),
                 "soil_sensitivity":sensitivity,"by_initialization":by_mode})
     archive_temp.replace(archive_path)

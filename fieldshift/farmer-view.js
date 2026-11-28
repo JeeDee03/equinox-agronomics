@@ -6,7 +6,7 @@
   const form = get('farm-form');
   const names = {maize:'Corn', soybean:'Soybean', winter_wheat:'Winter wheat', sorghum:'Sorghum', sunflower:'Sunflower', oats:'Oats', alfalfa:'Alfalfa'};
   const tillNames = {no_till:'No-till', reduced:'Reduced tillage', conventional:'Full tillage'};
-  const coverNames = {none:'No cover crop', postharvest_rye:'Rye after harvest', early_rye:'Early-seeded rye'};
+  const coverNames = {none:'No cover crop', postharvest_rye:'Rye after harvest', early_rye:'Early-seeded rye', early_rye_green:'Early-seeded rye, planted green'};
   const titles = {margin:'Operating margin',water:'Irrigation',soil:'Soil carbon change',climate:'Climate resilience',erosion:'Years over erosion limit',roi:'Return per unit of irrigation'};
   const units = {margin:'$/ha/year',water:'m³/ha/year',soil:'t C/ha over 30 years',climate:'score',erosion:'of 30 historical years',roi:'$/m³'};
   const number = (n,d=0) => n.toLocaleString('en-US',{maximumFractionDigits:d});

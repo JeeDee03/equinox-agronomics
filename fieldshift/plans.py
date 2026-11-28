@@ -70,7 +70,7 @@ class Plan:
         operations.add("direct_seeding" if self.tillage == "no_till" else "conventional_tillage")
         if self.cover != "none":
             operations.update({"cover_termination", "cover_drilling"})
-        if self.cover == "early_rye":
+        if self.cover in ("early_rye", "early_rye_green"):
             operations.add("interseeding")
         if self.alpha < 1:
             operations.add("irrigation")

@@ -11,6 +11,9 @@ ACRES_PER_HA = 10000 / 4046.8564224
 KG_PER_LB = 0.45359237
 
 
+RYE_BEFORE_MAIZE = 0.95
+PLANTING_GREEN_MAIZE = 0.95
+
 def budget_season(row, previous, plan, *, corn_factor=0.86, frozen=None, unsown="committed", water_cost_scale=1.0):
     crop = row["crop"]
     if crop not in BUDGET["prices"]:
@@ -19,6 +22,14 @@ def budget_season(row, previous, plan, *, corn_factor=0.86, frozen=None, unsown=
     if not math.isfinite(grain) or grain < 0 or grain > row["biomass_dry_kg_ha"] + 1e-5:
         raise ValueError("Dry marketable yield must fit within aboveground dry biomass")
     factor = corn_factor if crop == previous == "maize" else 1.0
+    if crop == "maize" and row.get("cover_termination_events"):
+        # Cereal rye before maize: about 5% lower yield when terminated >= 2 weeks
+        # before planting (ISU 2017 ICM), and a further ~5% when planted green
+        # (Practical Farmers of Iowa trials: planting green 95% of the recommended practice).
+        factor *= RYE_BEFORE_MAIZE
+        if row.get("cover_termination_date") and row.get("planting_date") and \
+                row["cover_termination_date"] >= row["planting_date"]:
+            factor *= PLANTING_GREEN_MAIZE
     quality = apply_yield_modifiers({**row, "adjusted_yield_dry_kg_ha":grain * factor}, frozen or {})
     adjusted = quality["adjusted_yield_dry_kg_ha"]
     price = BUDGET["prices"][crop]
@@ -55,7 +66,7 @@ def budget_season(row, previous, plan, *, corn_factor=0.86, frozen=None, unsown=
             field_cost-=seed_alternative
     cb = BUDGET["cover"]
     # Early interseeding is into standing maize. Other cash crops use a drill.
-    sow = cb["aerial_usd_acre"] if plan.cover=="early_rye" and crop=="maize" else cb["drilling_usd_acre"]
+    sow = cb["aerial_usd_acre"] if plan.cover in ("early_rye","early_rye_green") and crop=="maize" else cb["drilling_usd_acre"]
     cover_cost = ACRES_PER_HA * (row["cover_seed_events"] * (cb["seed_lb_acre"] * cb["seed_usd_lb"] + sow) +
                                   row["cover_termination_events"] * (cb["termination_pass_usd_acre"] + cb["termination_material_usd_acre"]))
     w = BUDGET["water"]

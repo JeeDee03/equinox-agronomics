@@ -39,14 +39,14 @@ def check(settings):
     fields = reference_plan_fields(field, settings["historical"][0])
     if fields["cycle"] != ("maize",) and rotation_issue(fields["cycle"]):
         raise ValueError(f"Reference rotation {fields['cycle']}: {rotation_issue(fields['cycle'])}")
-    if fields["cover"] not in {"none","postharvest_rye","early_rye"} or fields["tillage"] not in {"no_till","conventional"}:
+    if fields["cover"] not in {"none","postharvest_rye","early_rye","early_rye_green"} or fields["tillage"] not in {"no_till","conventional"}:
         raise ValueError("Reference management uses an unknown cover or tillage mode")
     if not 0 <= fields["alpha"] <= 1:
         raise ValueError("Reference irrigation alpha must lie in [0, 1]")
     for k,v in settings["equipment"].items():
         if v is not None and type(v) is not bool:
             raise ValueError(f"Equipment availability for {k} must be true, false or null")
-    if set(settings["covers"])-{"none","postharvest_rye","early_rye"} or set(settings["tillage"])-{"no_till","conventional"}:
+    if set(settings["covers"])-{"none","postharvest_rye","early_rye","early_rye_green"} or set(settings["tillage"])-{"no_till","conventional"}:
         raise ValueError("Unknown cover or tillage mode")
     if not settings["sowing"] or not settings["covers"] or not settings["tillage"]:
         raise ValueError("Choose at least one sowing, cover and tillage option")
