@@ -128,6 +128,7 @@ def economic_sensitivity(history, control, plan, frozen, cost_options):
 
 def soil_sensitivity(rows, till):
     scenarios={"neighbouring_pilot_equilibrium_decay":{"k_ref":.0125},
+               "plot_trial_decay":{"k_ref":.04},
                "lower_decay":{"k_ref":.019},"upper_decay":{"k_ref":.044},"root_retention_low":{"root_retention":.16},
                "root_retention_high":{"root_retention":.30},"enrichment_low":{"cer":1.2},"enrichment_high":{"cer":3},
                "lower_initial_carbon":{"om_to_c":.50},"monthly_rain_density":{"erosivity_mode":"density_times_precipitation"},

@@ -87,6 +87,10 @@ def load_site(site=None, segment=None):
         "top_horizon_mass_mg_ha": float(top["hzdepb_r"]) * float(top["dbthirdbar_r"]) * 100
             * (1 - frags[top["chkey"]] / 100),
         "theta_fc_0_30": fc, "theta_wp_0_30": wp, "p_factor": override("p_factor", 1.0),
+        # Active-pool decay rate: the field's own calibration when the site file
+        # records one, otherwise the Iowa plot-trial value.
+        "k_ref": float((site.get("soil_calibration") or {}).get("k_ref", PLOT_TRIAL_K_REF)),
+        "k_ref_source": (site.get("soil_calibration") or {}).get("method", "Iowa plot trial (Al-Kaisi & Kwaw-Mensah 2020)"),
         "monthly_r_si": months, "annual_r_si": float(values["R_FACTOR"][0]) * US_R_TO_SI,
         "monthly_erosivity_density_si_per_mm":
             [float(v) * US_R_TO_SI / 25.4 for v in values["EROS_DENSITY_MONTHLY"]],
@@ -149,7 +153,10 @@ def _fall_height(trait, days_after_planting):
     return (knots[i] + (position - i) * (knots[j] - knots[i])) * 0.3048
 
 
-def evaluate_soil(seasons, site=None, tillage="no_till", *, k_ref=0.04, r_scale=1.0,
+PLOT_TRIAL_K_REF = 0.04  # Al-Kaisi & Kwaw-Mensah (2020) conventional maize-soybean trend, Iowa
+
+
+def evaluate_soil(seasons, site=None, tillage="no_till", *, k_ref=None, r_scale=1.0,
                   p_factor=None, erosivity_mode="climatology", cer=2.0, root_scale=1.0,
                   stable_fraction=.65, root_retention=.20, shoot_retention=.06,
                   om_to_c=.58, ls_scale=1.0, moisture_mode="available_water"):
@@ -172,7 +179,7 @@ def evaluate_soil(seasons, site=None, tillage="no_till", *, k_ref=0.04, r_scale=
         raise ValueError("Unknown erosivity mode")
     if moisture_mode not in {"available_water", "neutral"}:
         raise ValueError("Unknown decomposition moisture response")
-    k_ref = _bounded(k_ref, "k_ref")
+    k_ref = _bounded(site["k_ref"] if k_ref is None else k_ref, "k_ref")
     cer = _bounded(cer, "carbon enrichment ratio")
     root_scale = _bounded(root_scale, "root input multiplier")
     hr = _bounded(root_retention, "root retention", 0, 1)

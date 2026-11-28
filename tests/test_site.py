@@ -24,6 +24,13 @@ class SiteFiles(unittest.TestCase):
             self.assertAlmostEqual(site["k_si"], k, places=4)
             self.assertAlmostEqual(site["t_mg_ha_yr"], 11.2085, places=3)
 
+    def test_decay_rate_comes_from_the_field(self):
+        ref = load_site_file("sites/loess-hills-reference.json")
+        self.assertEqual(load_site(ref, ref["segments"][0])["k_ref"], 0.04)
+        pilot = load_site_file("sites/harrison-pilot.json")
+        for seg in pilot["segments"]:
+            self.assertEqual(load_site(pilot, seg)["k_ref"], pilot["soil_calibration"]["k_ref"])
+
     def test_pilot_reference_is_observed_rotation(self):
         ref = load_site_file("sites/harrison-pilot.json")["reference_management"]
         self.assertTrue(ref["observed"])

@@ -9,7 +9,7 @@ from pathlib import Path
 
 from .engine import DailyEngine, load_observed_weather
 from .economics import DATA
-from .site import input_files as site_input_files
+from .site import input_files as site_input_files, physics_fingerprint as site_physics_fingerprint
 
 PACKAGE = Path(__file__).resolve().parent
 _worker = {}
@@ -27,6 +27,7 @@ def save_json(path, value, compressed=False):
 def signature(settings, scenario_files):
     h = hashlib.sha256()
     h.update(json.dumps({k:settings[k] for k in ("historical","future","capacity_mm_day","initializations")},sort_keys=True).encode())
+    h.update(site_physics_fingerprint().encode())
     for f in [PACKAGE / "engine.py", PACKAGE / "simulation.py", PACKAGE / "plans.py",
               *site_input_files(), DATA/"climate/noaa_mauna_loa.txt", PACKAGE/"forages.py", PACKAGE/"winter.py", DATA/"soil/soil-crop-traits.json", DATA/"validation/frozen-sowing-trial.json", *sorted(scenario_files)]:
         h.update(f.name.encode())

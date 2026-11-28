@@ -6,8 +6,14 @@
   "longitude": -95.8731,
   "weather": {
     "historical": "data/power-daily.csv.gz",
-    "power_request_lat_lon": [41.7, -95.8],
-    "nex_gddp_grid_center_lat_lon": [41.625, -95.875],
+    "power_request_lat_lon": [
+      41.7,
+      -95.8
+    ],
+    "nex_gddp_grid_center_lat_lon": [
+      41.625,
+      -95.875
+    ],
     "note": "Same NASA POWER cell as the reference point: a POWER download at 41.7259, -95.8731 matched the bundled series exactly on 3,745 overlapping days (tmin). Same NEX-GDDP-CMIP6 0.25 degree cell."
   },
   "erosivity": {
@@ -15,14 +21,29 @@
     "county": "Harrison County, Iowa"
   },
   "reference_management": {
-    "cycle": ["maize", "maize", "soybean"],
+    "cycle": [
+      "maize",
+      "maize",
+      "soybean"
+    ],
     "phase": 2,
     "cover": "none",
     "tillage": "no_till",
     "irrigation_alpha": 1.0,
     "observed": true,
     "evidence": "USDA CDL at both segment points: 2016 maize, 2017 soybean, 2018 maize, 2019 maize, 2020 soybean, 2021 maize, 2022 maize, 2023 soybean, 2024 maize, 2025 maize. NASA HLSL30: spring NDTI 0.08-0.15 before green-up every year (residue left on the surface, consistent with no-till) and no Nov-Apr NDVI above 0.35 (no winter cover). Tillage inferred from imagery; confirm with the farmer.",
-    "observed_years": {"2016": "maize", "2017": "soybean", "2018": "maize", "2019": "maize", "2020": "soybean", "2021": "maize", "2022": "maize", "2023": "soybean", "2024": "maize", "2025": "maize"}
+    "observed_years": {
+      "2016": "maize",
+      "2017": "soybean",
+      "2018": "maize",
+      "2019": "maize",
+      "2020": "soybean",
+      "2021": "maize",
+      "2022": "maize",
+      "2023": "soybean",
+      "2024": "maize",
+      "2025": "maize"
+    }
   },
   "segments": [
     {
@@ -53,5 +74,11 @@
       "p_factor": 0.8,
       "notes": "Slope length measured between grass strips (86 m). P = 0.8 for contour farming at 17-20% slope (USDA AH-537). Area share: Ida 1E/1E3 acres in the AOI (30.5 of 84.5 ac)."
     }
-  ]
+  ],
+  "soil_calibration": {
+    "k_ref": 0.02132,
+    "method": "Equilibrium under the observed reference (maize-maize-soybean.p2.none.no_till.a1.temperature) on segment A, historical 1996-2025, mean over initial water states",
+    "tool": "tools/calibrate_soil_decay.py",
+    "plot_trial_alternative": 0.04
+  }
 }

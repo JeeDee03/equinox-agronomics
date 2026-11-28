@@ -121,10 +121,18 @@ def reference_plan_fields(site: dict, first_year: int) -> dict:
 
 
 def input_files(site: dict | None = None, segment: dict | None = None) -> list[Path]:
-    """Physical input files that must invalidate cached simulations when changed."""
+    """Files the crop-water simulation reads for the active field and segment.
+
+    Soil-carbon and erosion inputs (survey horizons, erosivity, k_ref, P,
+    slope length) are applied after simulation and are deliberately left out,
+    so recalibrating them does not invalidate cached simulations.
+    """
     site = active_site() if site is None else site
     segment = active_segment(site) if segment is None else segment
-    return [active_site_path(), resolve(site["weather"]["historical"]),
-            resolve(site["erosivity"]["rusle2_climate_xml"]),
-            resolve(segment["ssurgo_horizons"]), resolve(segment["ssurgo_fragments"]),
-            resolve(segment["water_profile"])]
+    return [resolve(site["weather"]["historical"]), resolve(segment["water_profile"])]
+
+
+def physics_fingerprint(site: dict | None = None) -> str:
+    """Site-file values the crop-water simulation uses besides its input files."""
+    site = active_site() if site is None else site
+    return json.dumps({"latitude": site["latitude"]}, sort_keys=True)
