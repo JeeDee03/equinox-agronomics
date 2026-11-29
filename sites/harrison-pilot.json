@@ -98,7 +98,7 @@
     }
   ],
   "soil_calibration": {
-    "k_ref": 0.01258,
+    "k_ref": 0.01346,
     "method": "Equilibrium under the observed reference (maize-maize-soybean.p2.none.no_till.a1.temperature) on segment A, historical 1996-2025, mean over initial water states",
     "tool": "tools/calibrate_soil_decay.py",
     "plot_trial_alternative": 0.04
