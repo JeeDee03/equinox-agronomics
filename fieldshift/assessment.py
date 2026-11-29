@@ -1,6 +1,7 @@
 """Evaluate the three strategies against the same continuous rotation histories."""
 from dataclasses import asdict
 from datetime import date
+from . import nitrogen as nitrogen_model
 import gzip
 import io
 import json
@@ -136,7 +137,12 @@ def soil_sensitivity(rows, till):
                "slope_length_steepness_up_10_percent":{"ls_scale":1.1},
                "hypothetical_support_practice_0_8":{"p_factor":.8},
                "erosivity_down_20_percent":{"r_scale":.8},"erosivity_up_20_percent":{"r_scale":1.2},
-               "root_input_down_30_percent":{"root_scale":.7},"root_input_up_30_percent":{"root_scale":1.3}}
+               "root_input_down_30_percent":{"root_scale":.7},"root_input_up_30_percent":{"root_scale":1.3},
+               # Alfalfa roots: deepest temperate crop profile (Fan et al. 2016, dmax 177 cm), so a
+               # smaller 0-30 cm share than the 0.70 transfer; but established stands can hold
+               # more root C than the 1.5 Mg C/ha cap. Bracket both directions.
+               "alfalfa_root_topsoil_share_0_55":{"alfalfa_root_scale":.55/.70},
+               "alfalfa_root_carbon_doubled":{"alfalfa_root_scale":2.0}}
     result={}
     for key,opts in scenarios.items():
         s=evaluate_soil(rows,tillage=till,**opts)
@@ -199,7 +205,7 @@ def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output)
         io.TextIOWrapper(compressed, encoding="utf-8", newline="\n") as archive,
     ):
         for plan in plans:
-            by_mode={}; support={}
+            by_mode={}; support={}; n_seasons=[]
             h=completed_chain(hist_root,"historical",plan)
             rf=completed_chain(hist_root,"historical",plan.rainfed()) if plan.alpha!=1 else h
             benchmarks=completed_chain(hist_root,"historical",plan.rainfed(),"adequate")
@@ -234,6 +240,7 @@ def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output)
                                "max_daily_water_residual_mm":max_water_error,"calendar_skip_rate":skip_rate}
                 if mode==input_modes[0]:
                     sensitivity=soil_sensitivity(history,plan.tillage)
+                n_seasons+=history
                 for key,val in support_option_effects(history,plan.tillage).items():
                     worst=support.setdefault(key,val)
                     if worst is not val:
@@ -268,7 +275,8 @@ def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output)
                 "evidence_limits":(["Interseeded rye establishment and its maize yield effect are transferred from Iowa trials, not observed on this field"] if plan.cover in ("early_rye","early_rye_green") else [])+
                                   (["Planting green before maize carries seedling-disease risk; Iowa State recommends terminating rye at least 10 days before planting maize"] if plan.cover=="early_rye_green" else [])+
                                   (["Regional crop/market parameters transferred"] if set(plan.cycle)-{"maize","soybean"} else []),
-                "soil_sensitivity":sensitivity,"support_options":support,"by_initialization":by_mode})
+                "soil_sensitivity":sensitivity,"support_options":support,
+                "nitrogen":nitrogen_model.summarize(n_seasons,plan.cycle,plan.cover),"by_initialization":by_mode})
     archive_temp.replace(archive_path)
     index={s["id"]:s for s in status}
     for p in plans:
@@ -285,6 +293,8 @@ def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output)
     reference=index[reference_id]
     for s in status:
         s["against_reference"]={k:s[k]-reference[k] if s[k] is not None and reference[k] is not None else None for k in OBJECTIVES}
+        if s.get("nitrogen"):
+            s["nitrogen"]["nitrate_index_vs_reference"]=nitrogen_model.relative_index(s["nitrogen"],reference.get("nitrogen"))
     def best(items,metric):
         valid=[r for r in items if r[metric] is not None and (metric!="water_roi_usd_m3" or r[metric]>0)]
         return max(valid,key=lambda x:x[metric])["id"] if valid else None

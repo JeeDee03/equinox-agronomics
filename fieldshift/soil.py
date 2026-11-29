@@ -121,7 +121,7 @@ def erosion_gate(losses, tolerance):
             "max_erosion_ratio": max(losses) / tolerance}
 
 
-def _carbon_inputs(row, trait, root_scale):
+def _carbon_inputs(row, trait, root_scale, alfalfa_root_scale=1.0):
     biomass = _bounded(row["biomass_dry_kg_ha"], "dry shoot biomass") / 1000
     grain = _bounded(row["yield_dry_kg_ha"], "physical dry harvest") / 1000
     if grain > biomass + 1e-8:
@@ -139,7 +139,10 @@ def _carbon_inputs(row, trait, root_scale):
     crop_below = roots * (1 + trait["exudate_ratio"]) * trait["root_fraction_0_30"]
     if row.get("perennial_root_turnover_c_0_30_mg_ha") is not None:
         crop_below = _bounded(row["perennial_root_turnover_c_0_30_mg_ha"], "perennial turnover")
-    crop_below += _bounded(row.get("terminated_perennial_root_c_0_30_mg_ha", 0), "terminated roots")
+    if row.get("crop") == "alfalfa":
+        crop_below *= alfalfa_root_scale
+    # Terminated perennial roots are alfalfa roots, whatever crop follows.
+    crop_below += _bounded(row.get("terminated_perennial_root_c_0_30_mg_ha", 0), "terminated roots") * alfalfa_root_scale
     rye_below = rye / 3.667 * .45 * 1.31 * _crop_traits()["cover_rye"]["root_fraction_0_30"]
     return (crop_below + rye_below) * root_scale, (stover + rye) * .45
 
@@ -159,7 +162,7 @@ PLOT_TRIAL_K_REF = 0.04  # Al-Kaisi & Kwaw-Mensah (2020) conventional maize-soyb
 def evaluate_soil(seasons, site=None, tillage="no_till", *, k_ref=None, r_scale=1.0,
                   p_factor=None, erosivity_mode="climatology", cer=2.0, root_scale=1.0,
                   stable_fraction=.65, root_retention=.20, shoot_retention=.06,
-                  om_to_c=.58, ls_scale=1.0, moisture_mode="available_water"):
+                  om_to_c=.58, ls_scale=1.0, moisture_mode="available_water", alfalfa_root_scale=1.0):
     """Evaluate consecutive, unique calendar years; delta_soc_30 is year 30 exactly.
 
     Override site inputs explicitly for another field. Supplying an undefined
@@ -253,7 +256,7 @@ def evaluate_soil(seasons, site=None, tillage="no_till", *, k_ref=None, r_scale=
         cumulative_loss += loss
         days = (date(year + 1, 1, 1) - date(year, 1, 1)).days
         hazard = k_ref * till_factor * climate_response / days
-        root_c, stover_c = _carbon_inputs(row, trait, root_scale)
+        root_c, stover_c = _carbon_inputs(row, trait, root_scale, alfalfa_root_scale)
         retained = hr * root_c + hs * stover_c
         before = stable + active
         mineralization = active * (-expm1(-hazard))

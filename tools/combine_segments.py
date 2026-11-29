@@ -7,6 +7,8 @@ writes field-results.json and field-plans.csv next to them.
 Rules
 - Area-weighted means: operating margin, net irrigation, 30-year SOC change,
   climate score.
+- Nitrogen: area-weighted fertilizer N, harvested N and nitrate-loss proxy,
+  with the field nitrate index relative to the reference plan.
 - Support options (extra grass strips, terraces) from the site file are
   reported per segment with the least intrusive one that keeps the historical
   record within T; they do not change the strict constraint_pass.
@@ -86,12 +88,18 @@ def combine(site_file, segment_dirs):
         row["support_needed"] = needed
         for k, r in zip(order, rows):
             row["segments"][k]["support_options"] = r.get("support_options") or {}
+        if all(r.get("nitrogen") for r in rows):
+            row["nitrogen"] = {m: _weighted([r["nitrogen"][m] for r in rows], weights)
+                               for m in ("fertilizer_kg_n_ha_year", "harvested_kg_n_ha_year", "nitrate_loss_proxy")}
+            row["nitrogen"]["evidence"] = rows[0]["nitrogen"]["evidence"]
         plans.append(row)
     index = {p["id"]: p for p in plans}
     reference = index[reference_id]
     for p in plans:
         p["against_reference"] = {m: (p[m] - reference[m]) if p[m] is not None and reference[m] is not None else None
                                   for m in WEIGHTED}
+        if p.get("nitrogen") and reference.get("nitrogen") and reference["nitrogen"]["nitrate_loss_proxy"] > 0:
+            p["nitrogen"]["nitrate_index_vs_reference"] = p["nitrogen"]["nitrate_loss_proxy"] / reference["nitrogen"]["nitrate_loss_proxy"]
     return {"site": field["id"], "site_name": field["name"], "reference_id": reference_id,
             "segments": [{"id": s["id"], "name": s["name"], "area_share": s["area_share"]} for s in field["segments"]],
             "segment_results": {k: str(d) for k, d in segment_dirs.items()},

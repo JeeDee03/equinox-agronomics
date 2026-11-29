@@ -17,7 +17,8 @@ from aquacrop.timestep.run_single_timestep import solution_single_time_step
 from aquacrop.timestep.update_time import update_time
 
 from . import residue as residue_model
-from .engine import DECAY, DEPTH30, DZ, TOP, _adjusted_cn, _carry, _date, _year_weather, _rye_uptake, WATER_PRODUCTIVITY_RYE
+from . import engine as engine_module
+from .engine import _full_profile_fc, redistribute, DECAY, DEPTH30, DZ, TOP, _adjusted_cn, curve_number, _carry, _date, _year_weather, _rye_uptake, WATER_PRODUCTIVITY_RYE
 
 # Critical photoperiod, photoperiod sensitivity, maximum pre- and post-TS rates.
 CULTIVARS = {"Arapahoe": (9.5,.34,.0198,.0412), "Karl 92": (7.,.16,.0241,.0489)}
@@ -165,7 +166,7 @@ def _wheat_days(engine,year,start,plant,seed,alpha,capacity,benchmark,cultivar,t
     co2=CO2(constant_conc=True,current_concentration=float(weather.co2_ppm.iloc[0])) if "co2_ppm" in weather else None
     if co2 is None and year>2025: raise ValueError("Projected wheat requires a CO2 scenario.")
     model=AquaCropModel(start.strftime("%Y/%m/%d"),until.strftime("%Y/%m/%d"),template,copy.deepcopy(engine.soil),
-        wheat,InitialWaterContent(wc_type="Prop",method="Layer",depth_layer=[1,2,3],value=["FC"]*3),
+        wheat,_full_profile_fc(),
         irrigation_management=IrrigationManagement(5,depth=0,AppEff=100),co2_concentration=co2,off_season=True)
     model._initialize()
     clock,p,cond=model._clock_struct,model._param_struct,model._init_cond
@@ -189,7 +190,6 @@ def _wheat_days(engine,year,start,plant,seed,alpha,capacity,benchmark,cultivar,t
     rye=0.; live=False; cover_seed=None
     cap=1000. if benchmark else capacity
     targets=np.full(4,100. if benchmark else 100*(1-alpha))
-    cn_active,cn_bare=_adjusted_cn(78),_adjusted_cn(86)
     for i,day in enumerate(dates):
         low,high,liquid,et,snow=forcing[i];temp=(low+high)/2
         before=float(np.dot(cond.th,DZ)*1000+cond.surface_storage)
@@ -209,7 +209,7 @@ def _wheat_days(engine,year,start,plant,seed,alpha,capacity,benchmark,cultivar,t
                 cond.irr_cum,cond.e_pot,cond.t_pot,max(native.Zmin,cond.z_root),cond.th,max(1,cond.dap),
                 cond.time_step_counter,native,p.Soil.Profile,p.Soil.z_top,True,0.,0.)[3])
         p.IrrMngt.depth=depth; p.IrrMngt.MaxIrr=cap
-        p.Soil.cn=cn_active if active else cn_bare
+        p.Soil.cn=_adjusted_cn(curve_number(active,"winter_wheat",1-(1-surface)*(1-rye_cc)))
         if active:
             today_gdd=growing_degree_day(native.GDDmethod,native.Tupp,native.Tbase,high,low)
             gdd+=today_gdd
@@ -232,6 +232,8 @@ def _wheat_days(engine,year,start,plant,seed,alpha,capacity,benchmark,cultivar,t
             for k in ("Senescence","Maturity","HIend","FloweringEnd","CanopyDevEnd"):
                 setattr(native,k,base[k]+offset)
         cond,p,model._outputs=solution_single_time_step(cond,p,clock,np.array([low,high,liquid,et]),model._outputs)
+        if engine_module.UNSATURATED_FLOW:
+            cond.th,_=redistribute(cond.th,engine.wp,engine.fc,DZ)
         flux=model._outputs.water_flux[i]
         I,Q,D,tile,cr,gw,E,Tr=map(float,flux[[6,8,9,10,11,12,13,15]])
         if harvest is not None and cover!="none" and not live and day>=max(harvest,_date(following,"09-15")):

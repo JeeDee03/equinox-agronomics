@@ -1,0 +1,33 @@
+{
+  "scope": "Planning-level nitrogen accounting. Fertilizer N follows published rate guidance by crop and predecessor; harvested N uses per-unit removal coefficients; the nitrate-loss index applies Iowa Nutrient Reduction Strategy (INRS) practice efficiencies to the modeled drainage. No soil N pools are simulated.",
+  "fertilizer_kg_n_ha": {
+    "maize": {
+      "after_soybean": {"value": 153.6, "basis": "137 lb N/acre, ISU Corn N Rate Calculator MRTN for corn after soybean at high 2022 N prices", "source": "https://www.agronext.iastate.edu/soilfertility/currenttopics/Spring2022Nfertilization4-12-2022.pdf"},
+      "after_maize": {"value": 201.8, "basis": "180 lb N/acre, midpoint of the 171-189 lb most-profitable range for corn after corn at the same prices", "source": "https://www.agronext.iastate.edu/soilfertility/currenttopics/Spring2022Nfertilization4-12-2022.pdf"},
+      "after_alfalfa": {"value": 0.0, "basis": "First-year corn after a good alfalfa stand rarely responds to fertilizer N on medium- and fine-textured soils; no response under no-till in seven on-farm trials", "source": "Yost, Coulter & Russelle (2013, 2014), Agronomy Journal; https://conservancy.umn.edu/items/5e23df97-f66d-4ef7-a3dd-42484fbb6cb9"},
+      "after_other": {"value": 201.8, "basis": "Non-legume predecessor: corn-after-corn rate (conservative)", "source": "assumption"}
+    },
+    "winter_wheat": {"value": 67.3, "basis": "60 lb N/acre dryland example in UNL EC143 (30-70 lb typical)", "source": "https://extensionpubs.unl.edu/publication/ec143/na/pdf/view"},
+    "oats": {"value": 44.8, "basis": "40 lb N/acre planning default", "source": "assumption; replace with the UNL budget rate"},
+    "sunflower": {"value": 67.3, "basis": "60 lb N/acre planning default", "source": "assumption; replace with the UNL budget rate"},
+    "sorghum": {"value": 100.9, "basis": "90 lb N/acre planning default", "source": "assumption; replace with the UNL budget rate"},
+    "soybean": {"value": 0.0, "basis": "Legume", "source": "standard practice"},
+    "alfalfa": {"value": 0.0, "basis": "Legume", "source": "standard practice"}
+  },
+  "grain_n_fraction_dry": {
+    "maize": {"value": 0.01416, "basis": "0.67 lb N/bu at 56 lb/bu, 15.5% moisture", "source": "IPNI via Fertilizer Canada NutriFacts N-1 (107 lb N in 160 bu); https://fertilizercanada.ca/wp-content/uploads/2015/11/NutriFacts-NA-1.pdf"},
+    "soybean": {"value": 0.0623, "basis": "3.25 lb N/bu at 60 lb/bu, 13% moisture", "source": "IPNI via NutriFacts N-1 (195 lb N in 60 bu)"},
+    "winter_wheat": {"value": 0.0225, "basis": "1.17 lb N/bu at 60 lb/bu, 13.5% moisture", "source": "IPNI via NutriFacts N-1 (70 lb N in 60 bu)"},
+    "sorghum": {"value": 0.0137, "basis": "0.66 lb N/bu at 56 lb/bu, 14% moisture", "source": "IPNI via NutriFacts N-1 (86 lb N in 130 bu)"},
+    "alfalfa": {"value": 0.0255, "basis": "51 lb N per ton of dry matter", "source": "IPNI via NutriFacts N-1 (408 lb N in 8 tons DM)"},
+    "oats": {"value": 0.020, "basis": "typical oat grain protein about 12.5% of dry matter", "source": "approximate composition"},
+    "sunflower": {"value": 0.028, "basis": "typical oilseed sunflower achene N", "source": "approximate composition"}
+  },
+  "nitrate_concentration_reduction": {
+    "source": "Iowa Strategy to Reduce Nutrient Loss: Nitrogen Practices (ISU SP 435), field-level averages; reductions are not additive, so combined practices multiply the remaining fractions",
+    "url": "https://www.agronext.iastate.edu/soilfertility/info/SP435.pdf",
+    "rye_cover": 0.31,
+    "extended_rotation": 0.42,
+    "extended_rotation_definition": "at least two years of alfalfa within a four- or five-year rotation"
+  }
+}

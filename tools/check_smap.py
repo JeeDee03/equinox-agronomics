@@ -104,6 +104,26 @@ def metrics(frame):
         "pearson_r": float(model.corr(grid))
         if model.std() > 0 and grid.std() > 0
         else None,
+        **anomaly_metrics(frame),
+    }
+
+
+def anomaly_metrics(frame):
+    """Scale-free agreement. SMAP L4 runs its own soil parameters (porosity, field
+    capacity), so absolute water contents of two models are not directly
+    comparable; soil-moisture validation therefore uses anomalies and
+    standardized series (e.g. Reichle & Koster 2004, CDF matching)."""
+    model, grid = frame.model_m3_m3, frame.rzmc_m3_m3
+    month = frame.index.month
+    ma = model - model.groupby(month).transform("mean")
+    ga = grid - grid.groupby(month).transform("mean")
+    z = lambda x: (x - x.mean()) / x.std()
+    ok = ma.std() > 0 and ga.std() > 0
+    return {
+        "anomaly_r_seasonal_cycle_removed": float(ma.corr(ga)) if ok else None,
+        "standardized_rmse": float(np.sqrt(((z(model) - z(grid)) ** 2).mean())) if ok else None,
+        "model_p05_p95_m3_m3": [float(model.quantile(.05)), float(model.quantile(.95))],
+        "grid_p05_p95_m3_m3": [float(grid.quantile(.05)), float(grid.quantile(.95))],
     }
 
 

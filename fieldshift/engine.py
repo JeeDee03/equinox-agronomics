@@ -46,6 +46,7 @@ WATER_PRODUCTIVITY_RYE = 47.0  # kg shoot DM/ha/mm of transpiration (Iowa experi
 DZ = np.array(PROFILE["soil_compartment_depths_m"])
 TOP = np.cumsum(DZ) - DZ
 DEPTH30 = np.clip(.3 - TOP, 0, DZ)
+DEPTH100 = np.clip(1. - TOP, 0, DZ)  # weights for the 0-100 cm mean (SMAP root zone)
 # Water uptake is restricted to the same shared soil column in early interseeding.
 RYE_ROOT = np.clip(.50 - TOP, 0, DZ)
 
@@ -78,6 +79,69 @@ def _soil():
                 h["theta_saturation_source_estimate"], h["theta_1500kPa"]/2,h["ksat_r"]*86.4,100)
         soils.profile.loc[i,["Layer","th_wp","th_fc","th_fc_Adj","th_s","th_dry","Ksat","penetrability"]] = vals
     return soils
+
+
+# NRCS TR-55 (1986) Table 2-2b, hydrologic soil group B (Monona and Ida are B).
+# "Good" crop-residue condition means at least 20% of the surface covered; residue
+# credit applies from 5% cover. Live rye counts as surface cover off-season.
+CURVE_NUMBERS = {
+    "fallow": ((0.05, 86), (0.20, 85), (2.0, 83)),       # bare / CR poor / CR good
+    "row": ((0.20, 78), (2.0, 75)),                       # SR good / SR+CR good
+    "small_grain": ((0.20, 75), (2.0, 73)),               # SR good / SR+CR good
+    "legume": ((2.0, 72),),                               # close-seeded legumes, good
+}
+CROP_CLASS = {"oats": "small_grain", "winter_wheat": "small_grain", "alfalfa": "legume"}
+
+
+def curve_number(active, crop, cover):
+    """Unadjusted TR-55 curve number from land use and surface cover fraction."""
+    table = CURVE_NUMBERS[CROP_CLASS.get(crop, "row") if active else "fallow"]
+    return next(cn for limit, cn in table if cover < limit)
+
+
+# Optional, off by default: modest effect in tools/validate_water.py (see docs/water-checks.md).
+UNSATURATED_FLOW = False
+
+
+def redistribute(th, wp, fc, dz):
+    """Daily unsaturated flow between adjacent compartments below field capacity.
+
+    AquaCrop moves water only above field capacity (drainage) and from a water
+    table (capillary rise). Without a flux below field capacity, a band that roots
+    dried stays at wilting point until every layer above it fills, and roots stop
+    there. This adds the soil-water diffusivity flux of the DSSAT-CSM soil water
+    module (Ritchie 1998): D = 0.88 exp(35.4 * mean extractable water) cm2/day,
+    capped at 100 cm2/day, driven by the gradient of extractable water. Water is
+    conserved; a transfer never reverses the gradient or lifts a layer above FC.
+    Returns the updated array and the total water moved (mm).
+    """
+    th = th.copy()
+    moved = 0.
+    for i in range(len(th) - 1):
+        j = i + 1
+        if th[i] > fc[i] or th[j] > fc[j]:
+            continue
+        e1, e2 = max(0., th[i] - wp[i]), max(0., th[j] - wp[j])
+        d1, d2 = dz[i] * 100, dz[j] * 100                       # cm
+        dbar = min(100., 0.88 * math.exp(35.4 * (e1 * d1 + e2 * d2) / (d1 + d2)))
+        flow = dbar * (e2 - e1) / ((d1 + d2) / 2)                # cm/day, + is upward
+        equal = (e2 - e1) * d1 * d2 / (d1 + d2)                  # cm that equalizes the pair
+        flow = min(flow, equal) if flow > 0 else max(flow, equal)
+        if flow > 0:
+            flow = max(0., min(flow, (fc[i] - th[i]) * d1, (th[j] - wp[j]) * d2))
+        else:
+            flow = -max(0., min(-flow, (fc[j] - th[j]) * d2, (th[i] - wp[i]) * d1))
+        if flow:
+            th[i] += flow / d1
+            th[j] -= flow / d2
+            moved += abs(flow) * 10
+    return th, moved
+
+
+def _full_profile_fc():
+    """Field-capacity start for every soil horizon (a fixed [1,2,3] left deeper horizons empty)."""
+    n = len(PROFILE["horizons"])
+    return InitialWaterContent(wc_type="Prop", method="Layer", depth_layer=list(range(1, n + 1)), value=["FC"] * n)
 
 
 def _adjusted_cn(cn):
@@ -240,7 +304,7 @@ class DailyEngine:
                 raise ValueError("Future weather requires an explicit CO2 scenario.")
             irrigation_mgmt=IrrigationManagement(5,depth=0,MaxIrr=8,AppEff=100)
             model=AquaCropModel(f"{year}/01/01",f"{year}/12/31",frame,copy.deepcopy(self.soil),
-                _crop(name,sowing),InitialWaterContent(wc_type="Prop",method="Layer",depth_layer=[1,2,3],value=["FC"]*3),
+                _crop(name,sowing),_full_profile_fc(),
                 irrigation_management=irrigation_mgmt,co2_concentration=co2,off_season=True)
             model._initialize()
             model._clock_struct.time_span=model._clock_struct.time_span.append(pd.DatetimeIndex([_date(year+1,"01-01")]))
@@ -330,7 +394,6 @@ class DailyEngine:
             terminate=earliest-pd.Timedelta(days=10 if crop=="maize" else 0)
         targets=np.full(4,100. if benchmark else 100*(1-irrigation_alpha))
         cap=1000. if benchmark else capacity_mm
-        cn_active,cn_bare=_adjusted_cn(78),_adjusted_cn(86)
         daily=[]
         checkpoints={}
         checkpoint_dates=frozenset(pd.Timestamp(d) for d in checkpoint_dates)
@@ -368,7 +431,7 @@ class DailyEngine:
                     n,p.Soil.Profile,p.Soil.z_top,True,0,0)[3])
             p.IrrMngt.depth=depth
             p.IrrMngt.MaxIrr=cap
-            p.Soil.cn=cn_active if active else cn_bare
+            p.Soil.cn=_adjusted_cn(curve_number(active,crop,1-(1-ground)*(1-rye_cc)))
             if legacy and day==cutoff:model._clock_struct.harvest_dates[0]=day
             if plant is not None and day>=plant and not target:
                 thermal+=growing_degree_day(n.GDDmethod,n.Tupp,n.Tbase,high,low)
@@ -383,6 +446,8 @@ class DailyEngine:
                 cond.cc0_adj = n.CC0
             cond,p,model._outputs=solution_single_time_step(cond,p,model._clock_struct,
                 np.array([low,high,liquid,et]),model._outputs)
+            if UNSATURATED_FLOW and not legacy:
+                cond.th,_=redistribute(cond.th,self.wp,self.fc,DZ)
             model._init_cond=cond
             flux=model._outputs.water_flux[i]
             I,Q,D,tile,cr,gw,E,Tr=(float(flux[j]) for j in (6,8,9,10,11,12,13,15))
@@ -461,7 +526,8 @@ class DailyEngine:
                     "cover_transpiration_mm":cover_tr,"theta_0_30":theta,"water_balance_error_mm":residual,
                     "cash_cover_fraction":cash,"rye_cover_fraction":rye_cc,
                     "residue_cover_fraction":-math.expm1(-residue) if not legacy else 0.,
-                    "temp_c":temp,"moisture_availability_fraction":frac})
+                    "temp_c":temp,"moisture_availability_fraction":frac,
+                    "root_depth_m":float(cond.z_root),"theta_0_100":float(np.dot(cond.th,DEPTH100)),"canopy_cover":float(cond.canopy_cover)})
             if day in checkpoint_dates:
                 checkpoints[day.date().isoformat()]={"water":_carry(cond),"snow":float(snow),
                     "residue_index":residue,"residue_rate":residue_k,"residue_wetness_mm":wetness,"rye_live":live,"rye_biomass":rye,"as_of":day.date().isoformat(),

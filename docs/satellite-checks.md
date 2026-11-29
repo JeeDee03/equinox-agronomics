@@ -13,7 +13,7 @@ The comparison uses the project's reference rotation with maize in even years an
 | April–October monthly means | 77 months | −0.110 | 0.112 | 0.911 |
 | Held-out 2021–2025 monthly means | 60 months | −0.108 | 0.109 | 0.907 |
 
-The model followed broad moisture fluctuations and estimated a substantially drier top metre throughout the comparison. The held-out discrepancy constrains interpretation of simulated local water storage and irrigation schedules. The project did not tune soil properties to SMAP.
+These figures predate the Stage 3 water fixes; current values, anomaly correlations and the offset explanation are in [water-checks.md](water-checks.md). The model followed broad moisture fluctuations and estimated a substantially drier top metre throughout the comparison. The held-out discrepancy constrains interpretation of simulated local water storage and irrigation schedules. The project did not tune soil properties to SMAP.
 
 ## Surface greenness at the decision site and soil pilot fields
 
