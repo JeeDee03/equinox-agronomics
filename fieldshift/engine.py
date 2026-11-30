@@ -158,10 +158,10 @@ def _adjusted_cn(cn):
 MAIZE_OVERRIDES = {"Zmax": 1.85, "p_up2": 0.5, "p_up3": 0.9}
 
 
-def _crop(name, planting):
+def _crop(name, planting, native=False):
     profile, root, *_ = CROPS[name]
     coefficients = PROFILE["soybean"]["overrides"] if name == "soybean" else {}
-    if name == "maize":
+    if name == "maize" and not native:  # legacy runs keep native AquaCrop parity
         coefficients = dict(MAIZE_OVERRIDES)
         root = coefficients.pop("Zmax", root)
     if name == "oats":
@@ -294,7 +294,7 @@ class DailyEngine:
             # If a late planting cannot reach the native model's auxiliary CD
             # milestones in the frozen normal, anchor that conversion to May 5
             # of the *same observed normal*. Real daily weather and GDD stay intact.
-            template_crop=_crop(name,sowing)
+            template_crop=_crop(name,sowing,legacy)
             start=int((sowing-dates.iloc[0]).days)
             required=template_crop.Maturity
             accumulated=sum(growing_degree_day(template_crop.GDDmethod,template_crop.Tupp,
@@ -316,7 +316,7 @@ class DailyEngine:
                 raise ValueError("Future weather requires an explicit CO2 scenario.")
             irrigation_mgmt=IrrigationManagement(5,depth=0,MaxIrr=8,AppEff=100)
             model=AquaCropModel(f"{year}/01/01",f"{year}/12/31",frame,copy.deepcopy(self.soil),
-                _crop(name,sowing),_full_profile_fc(),
+                _crop(name,sowing,legacy),_full_profile_fc(),
                 irrigation_management=irrigation_mgmt,co2_concentration=co2,off_season=True)
             model._initialize()
             model._clock_struct.time_span=model._clock_struct.time_span.append(pd.DatetimeIndex([_date(year+1,"01-01")]))
