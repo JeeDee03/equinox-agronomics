@@ -66,7 +66,12 @@
           "slope_length_m": 107,
           "evidence": "Geometric: a contour grass strip ends the overland-flow path; slope length halves when a strip is added midway."
         }
-      ]
+      ],
+      "soil_ph_surface": {
+        "value": 6.2,
+        "basis": "Monona 0-18 cm 6.2, 18-38 cm 6.5",
+        "source": "USDA NRCS Soil Data Access chorizon.ph1to1h2o_r, retrieved 2026-11-30"
+      }
     },
     {
       "id": "B",
@@ -94,7 +99,12 @@
           "slope_length_m": 29,
           "evidence": "Geometric, as above; roughly the spacing of narrow-base terraces on this slope."
         }
-      ]
+      ],
+      "soil_ph_surface": {
+        "value": 7.6,
+        "basis": "Ida 0-23 cm 7.6 (calcareous, CaCO3 8%)",
+        "source": "USDA NRCS Soil Data Access chorizon.ph1to1h2o_r, retrieved 2026-11-30"
+      }
     }
   ],
   "soil_calibration": {

@@ -1,0 +1,10 @@
+{
+  "about": "Pilot answers. The current system is observed (CDL 2016-2025, no-till residue in imagery); everything marked unknown is a question for the farmer, which the screen flags instead of assuming.",
+  "current": {"cycle": ["maize", "maize", "soybean"], "cover": "none", "tillage": "no_till", "irrigation_alpha": 1},
+  "irrigation_access": "no",
+  "priorities": ["soil", "erosion", "profit", "risk"],
+  "change_appetite": "large",
+  "equipment": {},
+  "markets": {},
+  "forage_outlet": "unknown"
+}

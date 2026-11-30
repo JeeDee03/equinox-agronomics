@@ -22,6 +22,7 @@ def main():
     p.add_argument("--prepare-model",help="Build the cache for one published climate member, then return.")
     p.add_argument("--site",help="Site file to evaluate instead of the one in the settings.")
     p.add_argument("--segment",help="Slope segment id inside the site file (default: the first).")
+    p.add_argument("--answers",type=Path,help="Farmer answers: build the candidate plans from strategy templates and filters (Stage 4).")
     args=p.parse_args()
     raw=json.loads(args.settings.read_text())
     if args.site:
@@ -39,6 +40,16 @@ def main():
                    "reference_cycle": ref_mgmt["cycle"], "reference_phase": ref_mgmt["phase"],
                    "management_observed": ref_mgmt["observed"],
                    "file": cfg["site"]["file"], "segment": site_module.active_segment(field)["id"]}
+    candidate_result=None
+    if args.answers:
+        import pandas as pd
+        from . import candidates as candidate_module, suitability
+        normals=suitability.climate_normals(pd.read_csv(site_module.resolve(field["weather"]["historical"])))
+        ph={s["id"]:(s.get("soil_ph_surface") or {}).get("value") for s in field["segments"]}
+        candidate_result=candidate_module.build(json.loads(args.answers.read_text()),normals,ph)
+        candidate_result["normals"]=normals
+        cfg.update(candidate_module.management_panel(candidate_result))
+        cfg["screen_all_cycles"]=False
     # Import after selecting the field: the engine reads its water profile at import.
     from .engine import SUPPORTED_CROPS, load_observed_weather
     from .plans import make_plans, Plan
@@ -84,5 +95,7 @@ def main():
     from .assessment import assess
     from .report import write_report
     results=assess(cfg,plans,excluded,calibration,hist_root,future_roots,list(models),args.output)
+    if candidate_result is not None:
+        (args.output/"candidates.json").write_text(json.dumps(candidate_result,indent=1)+"\n")
     write_report(results,args.output)
     print(f"Report: {(args.output/'index.html').resolve()}",flush=True)

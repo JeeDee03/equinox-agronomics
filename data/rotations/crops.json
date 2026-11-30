@@ -1,0 +1,201 @@
+{
+ "source": "FAO ECOCROP crop environmental requirements, as distributed in the Recocrop R package (Hijmans), parameters/ecocrop.rds; https://github.com/cran/Recocrop",
+ "fields": "gmin/gmax: growing season days; ktmp: killing temperature (C); tmin..tmax: mean temperature thresholds (C); rmin..rmax: annual rainfall thresholds (mm); ph_min/ph_max: absolute soil pH limits",
+ "crops": {
+  "maize": {
+   "family": "grass",
+   "return_interval_years": 0,
+   "role": "row_cereal",
+   "market": "grain",
+   "season": "summer",
+   "operations": [
+    "cash_crop_planting",
+    "grain_harvest"
+   ],
+   "ecocrop": {
+    "gmin": 65.0,
+    "gmax": 365.0,
+    "ktmp": 0.0,
+    "tmin": 10.0,
+    "topmn": 18.0,
+    "topmx": 33.0,
+    "tmax": 47.0,
+    "rmin": 400.0,
+    "ropmn": 600.0,
+    "ropmx": 1200.0,
+    "rmax": 1800.0,
+    "ph_min": 4.5,
+    "ph_max": 8.5,
+    "ecocrop_name": "Maize"
+   }
+  },
+  "soybean": {
+   "family": "legume",
+   "return_interval_years": 1,
+   "role": "grain_legume",
+   "market": "grain",
+   "season": "summer",
+   "operations": [
+    "cash_crop_planting",
+    "grain_harvest"
+   ],
+   "ecocrop": {
+    "gmin": 75.0,
+    "gmax": 180.0,
+    "ktmp": 0.0,
+    "tmin": 10.0,
+    "topmn": 20.0,
+    "topmx": 33.0,
+    "tmax": 38.0,
+    "rmin": 450.0,
+    "ropmn": 600.0,
+    "ropmx": 1500.0,
+    "rmax": 1800.0,
+    "ph_min": 4.5,
+    "ph_max": 8.4,
+    "ecocrop_name": "Soyabean"
+   }
+  },
+  "sorghum": {
+   "family": "grass",
+   "return_interval_years": 1,
+   "role": "row_cereal_drought",
+   "market": "grain",
+   "season": "summer",
+   "operations": [
+    "cash_crop_planting",
+    "grain_harvest"
+   ],
+   "ecocrop": {
+    "gmin": 90.0,
+    "gmax": 300.0,
+    "ktmp": 0.0,
+    "tmin": 10.0,
+    "topmn": 24.0,
+    "topmx": 35.0,
+    "tmax": 40.0,
+    "rmin": 300.0,
+    "ropmn": 500.0,
+    "ropmx": 1000.0,
+    "rmax": 3000.0,
+    "ph_min": 5.0,
+    "ph_max": 8.5,
+    "ecocrop_name": "Sorghum (med. altitude)"
+   }
+  },
+  "sunflower": {
+   "family": "aster",
+   "return_interval_years": 3,
+   "role": "oilseed",
+   "market": "oilseed",
+   "season": "summer",
+   "operations": [
+    "cash_crop_planting",
+    "grain_harvest"
+   ],
+   "ecocrop": {
+    "gmin": 70.0,
+    "gmax": 200.0,
+    "ktmp": -10.0,
+    "tmin": 5.0,
+    "topmn": 17.0,
+    "topmx": 34.0,
+    "tmax": 45.0,
+    "rmin": 300.0,
+    "ropmn": 600.0,
+    "ropmx": 1000.0,
+    "rmax": 1600.0,
+    "ph_min": 5.5,
+    "ph_max": 8.0,
+    "ecocrop_name": "Sunflower"
+   }
+  },
+  "oats": {
+   "family": "grass",
+   "return_interval_years": 1,
+   "role": "small_grain_spring",
+   "market": "grain",
+   "season": "spring",
+   "operations": [
+    "cash_crop_planting",
+    "grain_harvest"
+   ],
+   "ecocrop": {
+    "gmin": 110.0,
+    "gmax": 270.0,
+    "ktmp": -15.0,
+    "tmin": 5.0,
+    "topmn": 16.0,
+    "topmx": 20.0,
+    "tmax": 30.0,
+    "rmin": 250.0,
+    "ropmn": 600.0,
+    "ropmx": 1000.0,
+    "rmax": 1500.0,
+    "ph_min": 4.5,
+    "ph_max": 7.5,
+    "ecocrop_name": "Oats"
+   }
+  },
+  "winter_wheat": {
+   "family": "grass",
+   "return_interval_years": 1,
+   "role": "small_grain_winter",
+   "market": "grain",
+   "season": "winter",
+   "operations": [
+    "cash_crop_planting",
+    "grain_harvest"
+   ],
+   "ecocrop": {
+    "gmin": 90.0,
+    "gmax": 250.0,
+    "ktmp": 0.0,
+    "tmin": 5.0,
+    "topmn": 15.0,
+    "topmx": 23.0,
+    "tmax": 27.0,
+    "rmin": 300.0,
+    "ropmn": 750.0,
+    "ropmx": 900.0,
+    "rmax": 1600.0,
+    "ph_min": 5.5,
+    "ph_max": 8.5,
+    "ecocrop_name": "Wheat, common"
+   },
+   "winter_survival": {
+    "rule": "ECOCROP lists common wheat without a winter-hardy killing temperature, so the overwintering period is checked separately: vernalization needs a cold month (mean 0-10 C); winters whose coldest-month mean minimum is below -16 C are flagged as winterkill risk (hardy variety and snow-trapping residue needed), not excluded, because crowns under snow stay far warmer than air.",
+    "vernalization_max_coldest_month_mean_c": 10.0,
+    "risk_below_coldest_month_mean_min_c": -16.0,
+    "source": "Aase & Siddoway (1979) Agron. J.: hardened crowns about -20 C, less hardened about -16 C; about 7 cm of snow prevents winterkill near -40 C air; https://agris.fao.org/search/en/records/65dfbe1663b8185d9cae7429"
+   }
+  },
+  "alfalfa": {
+   "family": "legume",
+   "return_interval_years": 0,
+   "role": "perennial_forage",
+   "market": "forage",
+   "season": "perennial",
+   "operations": [
+    "cash_crop_planting",
+    "hay_cutting_and_baling"
+   ],
+   "ecocrop": {
+    "gmin": 100.0,
+    "gmax": 210.0,
+    "ktmp": -25.0,
+    "tmin": 5.0,
+    "topmn": 24.0,
+    "topmx": 26.0,
+    "tmax": 40.0,
+    "rmin": 350.0,
+    "ropmn": 600.0,
+    "ropmx": 1200.0,
+    "rmax": 2700.0,
+    "ph_min": 5.5,
+    "ph_max": 8.0,
+    "ecocrop_name": "Alfalfa"
+   }
+  }
+ }
+}

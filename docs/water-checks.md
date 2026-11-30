@@ -1,6 +1,6 @@
 # Water model checks and fixes (Stage 3)
 
-The climate guard rejected 37 of 42 pilot plans on every segment. Every rejected
+Before Stage 3 the climate guard rejected 37 of 42 pilot plans on every segment. Every rejected
 plan contains maize. The guard itself works as designed: a season fails when its
 yield is below half the frozen reference yield, and a plan fails when more than
 10% of historical seasons fail or more than a quarter of the future members do.
@@ -48,34 +48,57 @@ bias from −0.100 to −0.091 m³/m³. However, the anomaly correlation fell fr
 to 0.78. The gain is too small and mixed to change the validated AquaCrop
 behaviour, so `UNSATURATED_FLOW = False`.
 
-## What remains
+## Maize stress calibration
 
-After the fixes, the observed rotation on A still loses maize in 2000, 2003,
-2006, 2012 and 2022: 5 of 20 maize seasons fall below half the median yield.
-In 2022 the model gives 10 bu/acre against a county yield of 172 bu/acre.
+After the fixes above, the observed rotation on A still lost maize in 2000, 2003,
+2006, 2012 and 2022. In 2022 the model gave 10 bu/acre where Harrison County
+harvested 172. A daily trace showed the cause. The canopy closed normally; then a
+hot, dry late July depleted the root zone, AquaCrop's maize canopy senesced to
+zero and the crop was declared dead. The failures fall in years with high summer
+reference ET (above 530 mm June–August) after a dry winter. In those years the
+county lost at most 23% of trend yield (2012); in 30 years it never fell below 77%.
 
-A daily trace of 2022 shows the mechanism. Water now reaches the deep profile.
-The canopy closes (91% cover in mid-July, 12 t/ha biomass), then a hot, dry
-second half of July (14-day reference ET 98 mm, rain 8 mm, Tmax up to 40 °C)
-drives the root zone past AquaCrop's maize senescence threshold. The canopy
-collapses to zero, AquaCrop declares the crop dead, and yield stays near zero.
-Real maize under the same weather wilts and loses yield but does not die. The
-reference ET is plausible (June–August mean 5.2 mm/day).
+`tools/calibrate_maize_stress.py` runs continuous maize on a site segment from
+1996 to 2025 and compares relative yields (simulated / median) with NASS county
+yields divided by their linear trend. AquaCrop keeps the cultivar fixed, so only
+year-to-year variation is compared. Calibration years are 1996–2015; 2016–2025
+is held out. NASS data: `data/validation/county-yields-nass-harrison.json`;
+all candidates: `data/validation/maize-stress-calibration.json`.
 
-This is AquaCrop's default maize stress calibration. It is not a site input
-error, and the project does not tune it to seven county years. Consequences:
+| Candidate (segment A) | RMSE cal. | RMSE val. | r val. | Seasons < half median |
+|---|---:|---:|---:|---:|
+| AquaCrop default (Zmax 1.7, p_up2 0.69, p_up3 0.69) | 0.34 | 0.44 | 0.57 | 6 |
+| p_up3 0.95 only | 0.33 | 0.40 | 0.54 | 6 |
+| Zmax 1.85 only | 0.34 | 0.45 | 0.57 | 6 |
+| p_up2 0.5 only | 0.29 | 0.34 | 0.66 | 4 |
+| **Zmax 1.85, p_up2 0.5, p_up3 0.9 (adopted)** | **0.23** | **0.21** | **0.70** | **1** |
+| Zmax 1.85, p_up2 0.4, p_up3 0.9 | 0.22 | 0.20 | 0.72 | 1 |
 
-- The climate guard overstates maize failure risk on these soils. It therefore
-  rejects maize rotations more often than the field record supports.
-- The county screen fails for maize (bias −13% to −16% on the pilot segments).
-- Comparisons between plans are fairer than the absolute failure rate, because
-  every maize rotation sees the same weather and stress response.
+The senescence threshold alone changes little. Earlier stomatal closure (water
+saved in June for July) together with a slightly deeper root zone does most of
+the work. The two best candidates are within noise of each other, so the one
+closest to AquaCrop's defaults was adopted. Both values lie inside AquaCrop's
+documented tolerance classes (stomatal closure "sensitive", senescence
+"tolerant"). Rooting depth stays inside the 2 m profile. Legacy runs, the
+native-parity regression, keep the defaults.
 
-Options for the team (water/climate owners): calibrate maize senescence and
-stress parameters against a longer county record (NASS 1996–2025); or score
-failures relative to the reference rotation in the same year rather than
-against a frozen yield. Either choice changes Bora's and Yarkın's modules and
-needs their decision.
+Result for the observed rotation (`tools/validate_water.py`): county maize RMSE
+88 → 40 bu/acre and bias −17% → −1% on A (B: −5%). Seasons below half the median
+fell to 3 of 20 (2006, 2012, 2022). 2012 really was the worst county year, but
+the model still drops further than the county did.
+
+## Relative climate guard
+
+The guard previously failed a plan when more than 10% of its seasons fell below
+half the frozen reference yield. On these soils that also fails today's rotation,
+so it said little about the choice between plans. The guard is now relative by
+default (`climate_guard_basis: "relative"`). A plan may fail at most
+`failure_margin_vs_reference` (5 percentage points, about one season in twenty)
+more often than the reference rotation under the same weather member. It is
+never held to less than the 10% limit. The absolute verdict stays in the results
+as `guard_pass_absolute`, and the per-member limits are reported. Systematic
+model error then affects both sides of the comparison, and the guard answers
+the farmer's question: is this plan riskier than what I do now?
 
 ## SMAP: the bias is an offset, not a dynamics error
 
@@ -96,7 +119,9 @@ anomalies or rescaled series (Reichle & Koster 2004). On that basis the model
 tracks the satellite analysis well. SMAP cannot confirm or reject the
 model's depletion depth, which is what drives the maize failures above.
 
-Sources: [NRCS TR-55](https://www.nrcs.usda.gov/sites/default/files/2022-10/TR55-Urban-Hydrology-for-Small-Watersheds.pdf) ·
+Sources: [USDA NASS Quick Stats](https://quickstats.nass.usda.gov/) ·
+[AquaCrop reference manual, crop parameters](https://www.fao.org/aquacrop/resources/referencemanuals/en/) ·
+[NRCS TR-55](https://www.nrcs.usda.gov/sites/default/files/2022-10/TR55-Urban-Hydrology-for-Small-Watersheds.pdf) ·
 Ritchie, J.T. (1998) Soil water balance and plant water stress, in *Understanding Options for Agricultural Production* ·
 Reichle, R.H. & Koster, R.D. (2004) Bias reduction in short records of satellite soil moisture, *GRL* 31 ·
 [County yields, ISU AgDM A1-12](https://www.extension.iastate.edu/agdm/crops/pdf/a1-12.pdf)

@@ -1,0 +1,172 @@
+{
+  "about": "Strategy templates turn the farmer's current system into candidate plans. Each template is a rule over crop roles, not a fixed crop list, so the same templates work wherever the local crop pool differs. Every candidate then passes the agronomic, climate-window, water, equipment and market filters in fieldshift/candidates.py.",
+  "strategies": [
+    {
+      "id": "current",
+      "label": "Keep the current system",
+      "change": "none",
+      "goals": [],
+      "rule": "current",
+      "why": "Reference for every comparison."
+    },
+    {
+      "id": "add_cover",
+      "label": "Same crops, add a cereal rye cover",
+      "change": "small",
+      "goals": [
+        "soil",
+        "nitrogen",
+        "erosion"
+      ],
+      "rule": "add_cover",
+      "covers": [
+        "postharvest_rye",
+        "early_rye",
+        "early_rye_green"
+      ],
+      "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold."
+    },
+    {
+      "id": "reduce_tillage",
+      "label": "Switch to no-till",
+      "change": "small",
+      "goals": [
+        "soil",
+        "erosion",
+        "profit"
+      ],
+      "rule": "no_till",
+      "why": "Residue left on the surface is the largest single lever on erosion and fuel cost."
+    },
+    {
+      "id": "rebalance_maize",
+      "label": "Fewer maize years",
+      "change": "small",
+      "goals": [
+        "profit",
+        "risk",
+        "nitrogen"
+      ],
+      "rule": "drop_role",
+      "keep_at_least": 1,
+      "why": "Maize after maize needs more nitrogen and usually yields less than maize after a legume; drop one maize year (continuous maize becomes maize-legume).",
+      "role": "row_cereal",
+      "fallback_roles": [
+        "grain_legume"
+      ]
+    },
+    {
+      "id": "add_small_grain",
+      "label": "Add a small grain",
+      "change": "moderate",
+      "goals": [
+        "soil",
+        "erosion",
+        "nitrogen",
+        "workload"
+      ],
+      "rule": "insert_after",
+      "after_roles": [
+        "grain_legume"
+      ],
+      "insert_roles": [
+        "small_grain_winter",
+        "small_grain_spring"
+      ],
+      "also_replace": true,
+      "why": "A small grain covers the soil through winter or spring, breaks pest cycles and opens a summer window for a cover crop."
+    },
+    {
+      "id": "drought_hedge",
+      "label": "Swap one maize year for a drought-tolerant crop",
+      "change": "moderate",
+      "goals": [
+        "risk",
+        "water"
+      ],
+      "rule": "replace_role",
+      "replace": "row_cereal",
+      "with_roles": [
+        "row_cereal_drought",
+        "oilseed"
+      ],
+      "keep_at_least": 1,
+      "why": "Sorghum and sunflower tolerate dry summers better than maize and spread weather risk across crops."
+    },
+    {
+      "id": "legume_small_grain",
+      "label": "Two-year legume and small grain, no maize",
+      "change": "large",
+      "goals": [
+        "soil",
+        "erosion",
+        "risk",
+        "workload"
+      ],
+      "rule": "fixed",
+      "cycles_by_role": [
+        [
+          "grain_legume",
+          "small_grain_winter"
+        ],
+        [
+          "grain_legume",
+          "small_grain_spring"
+        ]
+      ],
+      "why": "Removes the most erosive and nitrogen-hungry crop; the small grain covers the soil from autumn or spring and spreads work and weather risk."
+    },
+    {
+      "id": "extended_forage",
+      "label": "Extended rotation with two years of alfalfa",
+      "change": "large",
+      "goals": [
+        "soil",
+        "nitrogen",
+        "erosion"
+      ],
+      "rule": "fixed",
+      "cycles_by_role": [
+        [
+          "perennial_forage",
+          "perennial_forage",
+          "row_cereal",
+          "small_grain_spring"
+        ]
+      ],
+      "requires": [
+        "forage_outlet"
+      ],
+      "why": "Two perennial years rebuild soil carbon, cut nitrate loss by about 40% and remove nitrogen fertilizer from the following maize."
+    }
+  ],
+  "comparators": {
+    "about": "Simulated for context but never recommended: they show the range the screen covers.",
+    "cycles": [
+      [
+        "maize"
+      ],
+      [
+        "maize",
+        "soybean"
+      ]
+    ]
+  },
+  "appetite": {
+    "small": [
+      "none",
+      "small"
+    ],
+    "moderate": [
+      "none",
+      "small",
+      "moderate"
+    ],
+    "large": [
+      "none",
+      "small",
+      "moderate",
+      "large"
+    ]
+  }
+}
