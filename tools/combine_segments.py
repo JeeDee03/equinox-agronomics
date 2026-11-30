@@ -55,10 +55,22 @@ def combine(site_file, segment_dirs):
     ids = sorted(set.intersection(*(set(v) for v in by_seg.values())))
     order = [s["id"] for s in field["segments"]]
     weights = [shares[k] for k in order]
+    # Strategy and filter verdicts from the candidate list, when the runs used --answers.
+    lookup = {}
+    cand_file = Path(next(iter(segment_dirs.values()))) / "candidates.json"
+    if cand_file.exists():
+        for c in json.loads(cand_file.read_text())["candidates"]:
+            key = (tuple(c["cycle"]), c["cover"], c["tillage"], float(c["irrigation_alpha"]))
+            lookup.setdefault(key, c)
     plans = []
     for pid in ids:
         rows = [by_seg[k][pid] for k in order]
         row = {"id": pid, "plan": rows[0]["plan"]}
+        p0 = rows[0]["plan"]
+        cand = lookup.get((tuple(p0.get("cycle", ())), p0.get("cover"), p0.get("tillage"), float(p0.get("alpha", 1))))
+        if cand:
+            row["strategy"] = {k: cand[k] for k in ("strategy", "strategy_label", "change", "goals", "why", "role")}
+            row["flags"] = {k: v["reasons"] for k, v in cand["filters"].items() if v["outcome"] == "flag"}
         for metric in WEIGHTED:
             row[metric] = _weighted([r[metric] for r in rows], weights)
         row["j_clim_min_segment"] = min((r["j_clim"] for r in rows if r["j_clim"] is not None), default=None)
