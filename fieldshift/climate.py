@@ -190,9 +190,22 @@ def score_climate(
     bad_year_weight=0.5,
     tail=0.10,
     failure_ratio=0.5,
+    reference_failure=None,
+    failure_margin=0.05,
 ):
+    """Climate score and guard.
+
+    With reference_failure ({"historical": rate, model: rate}) the guard is
+    relative: a run may fail up to failure_margin more often than the farmer's
+    current rotation under the same weather, never less strictly than
+    failure_limit. The absolute verdict is still reported.
+    """
     if not 0 <= failure_limit <= 1 or not 0 <= model_failure_limit <= 1:
         raise ValueError("Invalid climate guard")
+    def limit(key):
+        if reference_failure is None or key not in reference_failure:
+            return failure_limit
+        return max(failure_limit, reference_failure[key] + failure_margin)
     args = dict(bad_year_weight=bad_year_weight, tail=tail, failure_ratio=failure_ratio)
     baseline = score_run(baseline_rows, reference_by_crop, **args)
     if not future_by_model:
@@ -211,9 +224,8 @@ def score_climate(
     scores = [r["score"] for r in runs.values()]
     q25 = float(np.quantile(scores, 0.25))
     median = float(np.median(scores))
-    bad_fraction = sum(r["failure_rate"] > failure_limit for r in runs.values()) / len(
-        runs
-    )
+    bad_fraction = sum(r["failure_rate"] > limit(m) for m, r in runs.items()) / len(runs)
+    absolute_bad = sum(r["failure_rate"] > failure_limit for r in runs.values()) / len(runs)
     return {
         "j_clim": min(baseline["score"], q25),
         "baseline": baseline,
@@ -223,9 +235,15 @@ def score_climate(
         "climate_sensitivity": median - baseline["score"],
         "model_failure_fraction": bad_fraction,
         "guard_pass": bool(
-            baseline["failure_rate"] <= failure_limit
+            baseline["failure_rate"] <= limit("historical")
             and bad_fraction <= model_failure_limit
         ),
+        "guard_pass_absolute": bool(
+            baseline["failure_rate"] <= failure_limit
+            and absolute_bad <= model_failure_limit
+        ),
+        "failure_limits": {"historical": limit("historical"), **{m: limit(m) for m in runs}},
+        "guard_basis": "relative to reference" if reference_failure is not None else "absolute",
     }
 
 

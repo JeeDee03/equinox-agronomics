@@ -82,6 +82,8 @@
     "hay_cutting_and_baling": null
   },
   "failure_limit": 0.1,
+  "climate_guard_basis": "relative",
+  "failure_margin_vs_reference": 0.05,
   "failed_model_share_limit": 0.25,
   "calendar_skip_limit": 0.1,
   "tail_weight": 0.5,

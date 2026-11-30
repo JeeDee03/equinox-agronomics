@@ -77,5 +77,26 @@ class WaterPhysicsTests(unittest.TestCase):
         self.assertLessEqual(out[2], out[3] + 1e-12)
 
 
+class RelativeGuardTests(unittest.TestCase):
+    def _rows(self, yields):
+        return [{"year": 2000 + i, "crop": "maize", "adjusted_yield_dry_kg_ha": y, "yield_dry_kg_ha": y,
+                 "sow_failed": False, "thermal_feasible": True} for i, y in enumerate(yields)]
+
+    def test_guard_relative_to_reference(self):
+        from fieldshift.climate import score_climate
+        ref = {"maize": 10000}
+        hist = self._rows([10000] * 17 + [2000] * 3)          # 15% failures
+        fut = {"m1": self._rows([10000] * 4)}
+        absolute = score_climate(hist, fut, ref)
+        self.assertFalse(absolute["guard_pass"])
+        relative = score_climate(hist, fut, ref, reference_failure={"historical": 0.15, "m1": 0.0})
+        self.assertTrue(relative["guard_pass"])
+        self.assertFalse(relative["guard_pass_absolute"])
+        self.assertAlmostEqual(relative["failure_limits"]["historical"], 0.20)
+        riskier = score_climate(self._rows([10000] * 14 + [2000] * 6), fut, ref,
+                                reference_failure={"historical": 0.15, "m1": 0.0})
+        self.assertFalse(riskier["guard_pass"])            # 30% > 15% + 5%
+
+
 if __name__ == "__main__":
     unittest.main()

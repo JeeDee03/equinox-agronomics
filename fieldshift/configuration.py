@@ -16,6 +16,10 @@ def check(settings):
     for k in ("tail_weight","failure_limit","calendar_skip_limit","failed_model_share_limit"):
         if not 0<=settings[k]<=1:
             raise ValueError(f"{k} must be in [0, 1]")
+    if settings.get("climate_guard_basis","relative") not in {"relative","absolute"}:
+        raise ValueError("climate_guard_basis must be relative or absolute")
+    if not 0<=settings.get("failure_margin_vs_reference",0.05)<=1:
+        raise ValueError("failure_margin_vs_reference must be in [0, 1]")
     alpha=settings["irrigation_alpha"]
     if not alpha or 1 not in alpha or any(not 0<=a<=1 for a in alpha):
         raise ValueError("Irrigation alpha must lie in [0, 1] and include rainfed (1)")

@@ -9,7 +9,7 @@ from pathlib import Path
 from statistics import fmean
 import numpy as np
 
-from .climate import reference_yields, score_climate
+from .climate import reference_yields, score_climate, score_run
 from .economics import budget_season, paired_water, BUDGET, ACRES_PER_HA, KG_PER_LB, DATA
 from .plans import generate_cycles, Plan
 from .exposure import SeasonExposure
@@ -204,6 +204,17 @@ def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output)
         gzip.GzipFile(filename="", fileobj=raw_archive, mode="wb", mtime=0) as compressed,
         io.TextIOWrapper(compressed, encoding="utf-8", newline="\n") as archive,
     ):
+        # Reference failure rates per initialization and forcing: the climate guard
+        # compares every plan with today's rotation under the same weather.
+        ref_plan=next((p for p in plans if p.id==cfg.get("reference_plan_id")),None)
+        ref_fail={}
+        if ref_plan is not None and cfg.get("climate_guard_basis","relative")=="relative":
+            rh=completed_chain(hist_root,"historical",ref_plan)
+            rfut={m:completed_chain(future_root[m],m,ref_plan) for m in models}
+            for mode in input_modes:
+                hist=[r for r in evaluated(rh[mode],ref_plan,exposure,"historical",frozen,cost_options) if r["year"]>=period]
+                ref_fail[mode]={"historical":score_run(hist,ref_y)["failure_rate"],
+                                **{m:score_run(evaluated(rfut[m][mode],ref_plan,exposure,m,frozen,cost_options),ref_y)["failure_rate"] for m in models}}
         for plan in plans:
             by_mode={}; support={}; n_seasons=[]
             h=completed_chain(hist_root,"historical",plan)
@@ -217,7 +228,8 @@ def assess(cfg,plans,exclusions,calibration,hist_root,future_root,models,output)
                 projected={m:evaluated(f[m][mode],plan,exposure,m,frozen,cost_options) for m in models}
                 climate=score_climate([r for r in history if r["year"]>=period],projected,ref_y,
                                     failure_limit=cfg["failure_limit"],model_failure_limit=cfg["failed_model_share_limit"],
-                                    bad_year_weight=cfg["tail_weight"])
+                                    bad_year_weight=cfg["tail_weight"],reference_failure=ref_fail.get(mode),
+                                    failure_margin=cfg.get("failure_margin_vs_reference",0.05))
                 water=paired_water(history,counter)
                 fate=water_fate(history,counter)
                 future_water={}

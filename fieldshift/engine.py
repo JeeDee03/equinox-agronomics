@@ -149,9 +149,21 @@ def _adjusted_cn(cn):
     return cn+(wet-cn)/3*(1-2*math.exp(-13.86 * PROFILE["slope_percent"]/100))
 
 
+# AquaCrop maize stress overrides, calibrated by tools/calibrate_maize_stress.py
+# against detrended Harrison County yields (see docs/water-checks.md).
+# Continuous maize, pilot segment A, 1996-2015 calibration / 2016-2025 validation:
+# relative-yield RMSE 0.34/0.44 -> 0.23/0.21; seasons below half the median 6 -> 1.
+# Values stay inside AquaCrop's documented tolerance classes (stomatal closure
+# "sensitive" 0.5; senescence "tolerant" 0.9); 1.85 m keeps roots inside the 2 m profile.
+MAIZE_OVERRIDES = {"Zmax": 1.85, "p_up2": 0.5, "p_up3": 0.9}
+
+
 def _crop(name, planting):
     profile, root, *_ = CROPS[name]
     coefficients = PROFILE["soybean"]["overrides"] if name == "soybean" else {}
+    if name == "maize":
+        coefficients = dict(MAIZE_OVERRIDES)
+        root = coefficients.pop("Zmax", root)
     if name == "oats":
         coefficients = OAT_NATIVE
     return Crop(profile, planting_date=planting.strftime("%m/%d"), harvest_date="12/31",
