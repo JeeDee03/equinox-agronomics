@@ -97,5 +97,14 @@ class CandidateTests(unittest.TestCase):
         self.assertIn(["soybean", "winter_wheat"], panel["cycles"])
 
 
+class FixtureTests(unittest.TestCase):
+    def test_browser_fixture_is_current(self):
+        import sys
+        sys.path.insert(0, str(ROOT / "tools"))
+        from rotation_library_fixture import FIXTURE, build
+        self.assertEqual(json.loads(FIXTURE.read_text()), json.loads(json.dumps(build())),
+                         "Run python tools/rotation_library_fixture.py and the JS test")
+
+
 if __name__ == "__main__":
     unittest.main()
