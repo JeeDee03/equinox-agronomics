@@ -109,7 +109,7 @@ about 18 MB each) are attached to the
 [v1.0.0 release](https://github.com/JeeDee03/equinox-agronomics/releases/tag/v1.0.0).
 Put them in `results/segment-A/` and `results/segment-B/` as
 `season-ledger.jsonl.gz` to run `tools/check_scores.py` without re-simulating.
-The hackathon submission is preserved at the tag `v0-submission`.
+The hackathon submission is preserved on the branch `hackathon-submission`.
 
 **Another field in the United States** needs a site file like
 `sites/harrison-pilot.json`. The file holds coordinates and weather files, a
