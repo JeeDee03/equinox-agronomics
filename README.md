@@ -9,6 +9,9 @@ The water, soil and climate models all read the same records.
 Built for the NASA Space Apps Challenge 2026 (*Field Shift: Adapting Farms
 with NASA Data*).
 
+[![tests](https://github.com/JeeDee03/equinox-agronomics/actions/workflows/tests.yml/badge.svg)](https://github.com/JeeDee03/equinox-agronomics/actions/workflows/tests.yml)
+**Try the planner:** <https://jeedee03.github.io/equinox-agronomics/>
+
 ## Team
 
 | Member | Contribution | Links |
@@ -100,8 +103,13 @@ py -3.12 -m venv .venv
 ```
 
 A full pilot run takes about two hours on two cores. Simulations are cached,
-so repeating a command resumes it. The season records behind the published
-results (about 90 MB) are attached to the GitHub release, not to the repository.
+so repeating a command resumes it. The daily season records behind the
+published results (`season-ledger-A.jsonl.gz`, `season-ledger-B.jsonl.gz`,
+about 18 MB each) are attached to the
+[v1.0.0 release](https://github.com/JeeDee03/equinox-agronomics/releases/tag/v1.0.0).
+Put them in `results/segment-A/` and `results/segment-B/` as
+`season-ledger.jsonl.gz` to run `tools/check_scores.py` without re-simulating.
+The hackathon submission is preserved at the tag `v0-submission`.
 
 **Another field in the United States** needs a site file like
 `sites/harrison-pilot.json`. The file holds coordinates and weather files, a

@@ -4,7 +4,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const match = require("../fieldshift/farmer-matching.js");
-const data = match.prepare(JSON.parse(fs.readFileSync(path.join(__dirname, "../results/results.json"), "utf8")));
+const data = match.prepare(JSON.parse(fs.readFileSync(path.join(__dirname, "fixtures/v0-reference-results.json"), "utf8")));
 const starter = {latitude: "41.7", longitude: "-95.8", rotation: ["maize","soybean"],
   tillage: "no_till", cover: "none", water: 0, unit: "mm", access: "yes", priority: "margin"};
 const compare = (changes = {}) => match.compare(data, {...starter, ...changes});

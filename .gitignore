@@ -11,3 +11,5 @@ pilot-results/
 
 # OS
 .DS_Store
+results/**/season-ledger.jsonl.gz
+results/site/

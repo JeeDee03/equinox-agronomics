@@ -15,3 +15,8 @@ keywords:
   - water efficiency
   - climate resilience
   - NASA Space Apps Challenge
+version: "1.0.0"
+date-released: "2026-12-01"
+license: Apache-2.0
+repository-code: "https://github.com/JeeDee03/equinox-agronomics"
+url: "https://jeedee03.github.io/equinox-agronomics/"

@@ -1,0 +1,3591 @@
+{
+ "site": "harrison-pilot",
+ "site_name": "Harrison County pilot field (Loess Hills, Iowa)",
+ "reference_id": "maize-maize-soybean.p2.none.no_till.a1.temperature",
+ "segments": [
+  {
+   "id": "A",
+   "name": "A: Monona silt loam, 5-9% slopes (10C), gentle sideslope",
+   "area_share": 0.64
+  },
+  {
+   "id": "B",
+   "name": "B: Ida silt loam, 14-20% slopes (1E), steep sideslope",
+   "area_share": 0.36
+  }
+ ],
+ "segment_results": {
+  "A": "results/segment-A",
+  "B": "results/segment-B"
+ },
+ "rules": "- Area-weighted means: operating margin, net irrigation, 30-year SOC change,\n  climate score.\n- Nitrogen: area-weighted fertilizer N, harvested N and nitrate-loss proxy,\n  with the field nitrate index relative to the reference plan.\n- Support options (extra grass strips, terraces) from the site file are\n  reported per segment with the least intrusive one that keeps the historical\n  record within T; they do not change the strict constraint_pass.\n- Hard limits apply to every hillslope: a plan passes the field only if it\n  passes on every segment. Annual soil loss is never averaged across segments,\n  because tolerance T protects each slope, not the field mean.",
+ "plans": [
+  {
+   "id": "alfalfa-alfalfa-maize-oats.p0.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "alfalfa",
+     "alfalfa",
+     "maize",
+     "oats"
+    ],
+    "phase": 0,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "extended_forage",
+    "strategy_label": "Extended rotation with two years of alfalfa",
+    "change": "large",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Two perennial years rebuild soil carbon, cut nitrate loss by about 40% and remove nitrogen fertilizer from the following maize.",
+    "role": "candidate"
+   },
+   "flags": {
+    "soil": [
+     "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+    ],
+    "equipment": [
+     "Confirm equipment or a contractor for hay cutting and baling"
+    ],
+    "market": [
+     "Confirm a local outlet for alfalfa",
+     "Confirm a local outlet for oats"
+    ]
+   },
+   "margin_usd_ha_year": 848.5671805567225,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -7.388228189715683,
+   "j_clim": 0.5071308806559408,
+   "j_clim_min_segment": 0.5071308806559408,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 4,
+     "historical_max_a_over_t": 3.4984659055395237,
+     "delta_soc_30_mg_c_ha": -4.030285535251039,
+     "margin_usd_ha_year": 848.5671805567225,
+     "j_clim": 0.5071308806559408,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 2,
+       "max_a_over_t": 2.5497068100214197,
+       "soc": -2.2600912298551066
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 29,
+     "historical_max_a_over_t": 17.573686418257246,
+     "delta_soc_30_mg_c_ha": -13.35790401987505,
+     "margin_usd_ha_year": 848.5671805567225,
+     "j_clim": 0.5071308806559408,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 21,
+       "max_a_over_t": 11.642922279405106,
+       "soc": -7.823807887792853
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 13,
+       "max_a_over_t": 9.214088204856655,
+       "soc": -5.3068169995262195
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 10.453333333333331,
+    "harvested_kg_n_ha_year": 199.31160821551654,
+    "nitrate_loss_proxy": 30.077909121147382,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.5789144166945294
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 223.56088606937192,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": -4.426828157101564,
+    "j_clim": 0.053673057318916306
+   }
+  },
+  {
+   "id": "alfalfa-alfalfa-maize-oats.p1.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "alfalfa",
+     "alfalfa",
+     "maize",
+     "oats"
+    ],
+    "phase": 1,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "extended_forage",
+    "strategy_label": "Extended rotation with two years of alfalfa",
+    "change": "large",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Two perennial years rebuild soil carbon, cut nitrate loss by about 40% and remove nitrogen fertilizer from the following maize.",
+    "role": "candidate"
+   },
+   "flags": {
+    "soil": [
+     "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+    ],
+    "equipment": [
+     "Confirm equipment or a contractor for hay cutting and baling"
+    ],
+    "market": [
+     "Confirm a local outlet for alfalfa",
+     "Confirm a local outlet for oats"
+    ]
+   },
+   "margin_usd_ha_year": 889.6075944796681,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -4.174874320083047,
+   "j_clim": 0.548850449995188,
+   "j_clim_min_segment": 0.548850449995188,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 3,
+     "historical_max_a_over_t": 1.9033488941497905,
+     "delta_soc_30_mg_c_ha": -1.5322379369757329,
+     "margin_usd_ha_year": 889.6075944796681,
+     "j_clim": 0.548850449995188,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 1,
+       "max_a_over_t": 1.3871741981467292,
+       "soc": -0.12434803510163306
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 27,
+     "historical_max_a_over_t": 9.561006885149773,
+     "delta_soc_30_mg_c_ha": -8.872894556718272,
+     "margin_usd_ha_year": 889.6075944796681,
+     "j_clim": 0.548850449995188,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 17,
+       "max_a_over_t": 6.3343602148839935,
+       "soc": -4.155480348666259
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 11,
+       "max_a_over_t": 5.0129471227783595,
+       "soc": -2.05979563838239
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 10.453333333333331,
+    "harvested_kg_n_ha_year": 197.0846772155491,
+    "nitrate_loss_proxy": 22.825616438457175,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.43932835799652886
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 264.60129999231754,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": -1.2134742874689288,
+    "j_clim": 0.09539262665816345
+   }
+  },
+  {
+   "id": "alfalfa-alfalfa-maize-oats.p2.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "alfalfa",
+     "alfalfa",
+     "maize",
+     "oats"
+    ],
+    "phase": 2,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "extended_forage",
+    "strategy_label": "Extended rotation with two years of alfalfa",
+    "change": "large",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Two perennial years rebuild soil carbon, cut nitrate loss by about 40% and remove nitrogen fertilizer from the following maize.",
+    "role": "candidate"
+   },
+   "flags": {
+    "soil": [
+     "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+    ],
+    "equipment": [
+     "Confirm equipment or a contractor for hay cutting and baling"
+    ],
+    "market": [
+     "Confirm a local outlet for alfalfa",
+     "Confirm a local outlet for oats"
+    ]
+   },
+   "margin_usd_ha_year": 877.1243876340013,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -0.8667092549160247,
+   "j_clim": 0.5759289095602009,
+   "j_clim_min_segment": 0.5759289095602009,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.9674299097039637,
+     "delta_soc_30_mg_c_ha": 0.8182212375018167,
+     "margin_usd_ha_year": 877.1243876340013,
+     "j_clim": 0.5759289095602009,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.7050697921865846,
+       "soc": 1.8120219599028076
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 24,
+     "historical_max_a_over_t": 4.85964714930057,
+     "delta_soc_30_mg_c_ha": -3.862141241436632,
+     "margin_usd_ha_year": 877.1243876340013,
+     "j_clim": 0.5759289095602009,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 10,
+       "max_a_over_t": 3.219614412025573,
+       "soc": -0.2815237920587066
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 3,
+       "max_a_over_t": 2.547969527418945,
+       "soc": 1.2693609268303874
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": null,
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 11.946666666666665,
+    "harvested_kg_n_ha_year": 190.81183816665316,
+    "nitrate_loss_proxy": 19.731191811454984,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.37976946310357745
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 252.11809314665072,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 2.0946907776980934,
+    "j_clim": 0.12247108622317643
+   }
+  },
+  {
+   "id": "alfalfa-alfalfa-maize-oats.p3.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "alfalfa",
+     "alfalfa",
+     "maize",
+     "oats"
+    ],
+    "phase": 3,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "extended_forage",
+    "strategy_label": "Extended rotation with two years of alfalfa",
+    "change": "large",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Two perennial years rebuild soil carbon, cut nitrate loss by about 40% and remove nitrogen fertilizer from the following maize.",
+    "role": "candidate"
+   },
+   "flags": {
+    "soil": [
+     "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+    ],
+    "equipment": [
+     "Confirm equipment or a contractor for hay cutting and baling"
+    ],
+    "market": [
+     "Confirm a local outlet for alfalfa",
+     "Confirm a local outlet for oats"
+    ]
+   },
+   "margin_usd_ha_year": 803.3285948658256,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -1.2374775689272057,
+   "j_clim": 0.5438499794526801,
+   "j_clim_min_segment": 0.5438499794526801,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.812575198039044,
+     "delta_soc_30_mg_c_ha": 0.34736747707637505,
+     "margin_usd_ha_year": 803.3285948658256,
+     "j_clim": 0.5438499794526801,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.5922105780176649,
+       "soc": 1.3221512413532537
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 26,
+     "historical_max_a_over_t": 4.0817724417380665,
+     "delta_soc_30_mg_c_ha": -4.054979872933572,
+     "margin_usd_ha_year": 803.3285948658256,
+     "j_clim": 0.5438499794526801,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 15,
+       "max_a_over_t": 2.7042567034769465,
+       "soc": -0.5876250380199366
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 3,
+       "max_a_over_t": 2.1401207700653497,
+       "soc": 0.91557337675588
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": null,
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 11.946666666666665,
+    "harvested_kg_n_ha_year": 184.37537623139798,
+    "nitrate_loss_proxy": 25.265185603979422,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.4862831431431899
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 178.322300378475,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 1.7239224636869126,
+    "j_clim": 0.0903921561156556
+   }
+  },
+  {
+   "id": "maize-maize-soybean.p0.early_rye.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "maize",
+     "soybean"
+    ],
+    "phase": 0,
+    "cover": "early_rye",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_cover",
+    "strategy_label": "Same crops, add a cereal rye cover",
+    "change": "small",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold.",
+    "role": "candidate"
+   },
+   "flags": {
+    "equipment": [
+     "Confirm equipment or a contractor for cover drilling",
+     "Confirm equipment or a contractor for cover termination",
+     "Confirm equipment or a contractor for interseeding"
+    ]
+   },
+   "margin_usd_ha_year": 517.9688211941253,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": 1.6150191746580789,
+   "j_clim": 0.48580160990239774,
+   "j_clim_min_segment": 0.48580160990239774,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 1,
+     "historical_max_a_over_t": 1.4047319905802642,
+     "delta_soc_30_mg_c_ha": 3.6962000336648373,
+     "margin_usd_ha_year": 517.9688211941253,
+     "j_clim": 0.48580160990239774,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 1,
+       "max_a_over_t": 1.023778655943509,
+       "soc": 4.8526286658130005
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 7.056327021813523,
+     "delta_soc_30_mg_c_ha": -2.0848579080206022,
+     "margin_usd_ha_year": 517.9688211941253,
+     "j_clim": 0.48580160990239774,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 16,
+       "max_a_over_t": 4.6749592053542655,
+       "soc": 1.9716601674800245
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 7,
+       "max_a_over_t": 3.699714336188262,
+       "soc": 3.7447492413397185
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 118.46666666666667,
+    "harvested_kg_n_ha_year": 155.31513338100015,
+    "nitrate_loss_proxy": 38.83780118286512,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.7475174862360505
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -107.03747329322528,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 4.576419207272197,
+    "j_clim": 0.032343786565373234
+   }
+  },
+  {
+   "id": "maize-maize-soybean.p0.early_rye_green.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "maize",
+     "soybean"
+    ],
+    "phase": 0,
+    "cover": "early_rye_green",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_cover",
+    "strategy_label": "Same crops, add a cereal rye cover",
+    "change": "small",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold.",
+    "role": "candidate"
+   },
+   "flags": {
+    "equipment": [
+     "Confirm equipment or a contractor for cover drilling",
+     "Confirm equipment or a contractor for cover termination",
+     "Confirm equipment or a contractor for interseeding"
+    ]
+   },
+   "margin_usd_ha_year": 538.0570841961287,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": 4.107001221303532,
+   "j_clim": 0.4786300001475978,
+   "j_clim_min_segment": 0.4786300001475979,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 1,
+     "historical_max_a_over_t": 1.3702508027100533,
+     "delta_soc_30_mg_c_ha": 5.66799446489793,
+     "margin_usd_ha_year": 538.0570841961287,
+     "j_clim": 0.4786300001475979,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.9986485212204306,
+       "soc": 6.607033136244993
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 21,
+     "historical_max_a_over_t": 6.88311922178877,
+     "delta_soc_30_mg_c_ha": 1.331902121580157,
+     "margin_usd_ha_year": 538.0570841961287,
+     "j_clim": 0.4786300001475979,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 9,
+       "max_a_over_t": 4.560205538657457,
+       "soc": 4.752752102896608
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 4,
+       "max_a_over_t": 3.6088994718955196,
+       "soc": 6.227881842858864
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "extra_grass_strip",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 118.46666666666667,
+    "harvested_kg_n_ha_year": 157.13429894327203,
+    "nitrate_loss_proxy": 41.98862151821876,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.8081618385147813
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -86.9492102912219,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 7.068401253917651,
+    "j_clim": 0.02517217681057332
+   }
+  },
+  {
+   "id": "maize-maize-soybean.p0.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "maize",
+     "soybean"
+    ],
+    "phase": 0,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "current",
+    "strategy_label": "Keep the current system",
+    "change": "none",
+    "goals": [],
+    "why": "Reference for every comparison.",
+    "role": "candidate"
+   },
+   "flags": {},
+   "margin_usd_ha_year": 639.3079383768548,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -3.3518377473035703,
+   "j_clim": 0.46612757200082455,
+   "j_clim_min_segment": 0.46612757200082455,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 2,
+     "historical_max_a_over_t": 1.7879574825645084,
+     "delta_soc_30_mg_c_ha": -0.25412753840569735,
+     "margin_usd_ha_year": 639.3079383768548,
+     "j_clim": 0.46612757200082455,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 1,
+       "max_a_over_t": 1.30307611747911,
+       "soc": 1.3755311360586688
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 8.98136639777247,
+     "delta_soc_30_mg_c_ha": -8.858878118677566,
+     "margin_usd_ha_year": 639.3079383768548,
+     "j_clim": 0.46612757200082455,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 29,
+       "max_a_over_t": 5.950336681977478,
+       "soc": -3.624646966967134
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 19,
+       "max_a_over_t": 4.709034872913017,
+       "soc": -1.2650317677987033
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 118.46666666666667,
+    "harvested_kg_n_ha_year": 155.59598024994517,
+    "nitrate_loss_proxy": 53.34492565746265,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 1.026738474280787
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 14.301643889504248,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": -0.390437714689452,
+    "j_clim": 0.012669748663800051
+   }
+  },
+  {
+   "id": "maize-maize-soybean.p0.postharvest_rye.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "maize",
+     "soybean"
+    ],
+    "phase": 0,
+    "cover": "postharvest_rye",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_cover",
+    "strategy_label": "Same crops, add a cereal rye cover",
+    "change": "small",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold.",
+    "role": "candidate"
+   },
+   "flags": {
+    "equipment": [
+     "Confirm equipment or a contractor for cover drilling",
+     "Confirm equipment or a contractor for cover termination"
+    ]
+   },
+   "margin_usd_ha_year": 481.5590577004177,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": 0.3453307346626877,
+   "j_clim": 0.4605751359870668,
+   "j_clim_min_segment": 0.4605751359870668,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "A: Crop failure frequency exceeds the climate guard",
+    "B: Annual soil loss exceeds tolerance or is unknown",
+    "B: Crop failure frequency exceeds the climate guard"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 1,
+     "historical_max_a_over_t": 1.5354572085493756,
+     "delta_soc_30_mg_c_ha": 2.656308362586799,
+     "margin_usd_ha_year": 481.5590577004177,
+     "j_clim": 0.4605751359870668,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 1,
+       "max_a_over_t": 1.1190521236567739,
+       "soc": 3.9173261387118856
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 7.7129931290663825,
+     "delta_soc_30_mg_c_ha": -3.7630739372023996,
+     "margin_usd_ha_year": 481.5590577004177,
+     "j_clim": 0.4605751359870668,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 19,
+       "max_a_over_t": 5.110013767516114,
+       "soc": 0.5748674136017087
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 11,
+       "max_a_over_t": 4.044012014510425,
+       "soc": 2.4838094229470684
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 118.46666666666667,
+    "harvested_kg_n_ha_year": 152.57399664879665,
+    "nitrate_loss_proxy": 35.80584258095635,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.6891608851040959
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -143.44723678693288,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 3.306730767276806,
+    "j_clim": 0.0071173126500422845
+   }
+  },
+  {
+   "id": "maize-maize-soybean.p1.early_rye.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "maize",
+     "soybean"
+    ],
+    "phase": 1,
+    "cover": "early_rye",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_cover",
+    "strategy_label": "Same crops, add a cereal rye cover",
+    "change": "small",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold.",
+    "role": "candidate"
+   },
+   "flags": {
+    "equipment": [
+     "Confirm equipment or a contractor for cover drilling",
+     "Confirm equipment or a contractor for cover termination",
+     "Confirm equipment or a contractor for interseeding"
+    ]
+   },
+   "margin_usd_ha_year": 487.60209287231226,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": 1.3564542171167009,
+   "j_clim": 0.5075323686935405,
+   "j_clim_min_segment": 0.5075323686935405,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 1,
+     "historical_max_a_over_t": 1.3162375335355354,
+     "delta_soc_30_mg_c_ha": 3.459696687498962,
+     "margin_usd_ha_year": 487.60209287231226,
+     "j_clim": 0.5075323686935405,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.9592832668591622,
+       "soc": 4.62955059169677
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 6.611796796323682,
+     "delta_soc_30_mg_c_ha": -2.3826435080073196,
+     "margin_usd_ha_year": 487.60209287231226,
+     "j_clim": 0.5075323686935405,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 16,
+       "max_a_over_t": 4.380448950474123,
+       "soc": 1.714104795016837
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 10,
+       "max_a_over_t": 3.466641968222657,
+       "soc": 3.506220604672393
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "extra_grass_strip",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 118.46666666666667,
+    "harvested_kg_n_ha_year": 143.45264284501846,
+    "nitrate_loss_proxy": 41.1661799629868,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.7923321719214445
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -137.40420161503835,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 4.31785424973082,
+    "j_clim": 0.05407454535651596
+   }
+  },
+  {
+   "id": "maize-maize-soybean.p1.early_rye_green.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "maize",
+     "soybean"
+    ],
+    "phase": 1,
+    "cover": "early_rye_green",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_cover",
+    "strategy_label": "Same crops, add a cereal rye cover",
+    "change": "small",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold.",
+    "role": "candidate"
+   },
+   "flags": {
+    "equipment": [
+     "Confirm equipment or a contractor for cover drilling",
+     "Confirm equipment or a contractor for cover termination",
+     "Confirm equipment or a contractor for interseeding"
+    ]
+   },
+   "margin_usd_ha_year": 504.88102780270685,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": 3.7135041932630353,
+   "j_clim": 0.4950732556098671,
+   "j_clim_min_segment": 0.4950732556098671,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 1,
+     "historical_max_a_over_t": 1.2683217839274505,
+     "delta_soc_30_mg_c_ha": 5.299758130875404,
+     "margin_usd_ha_year": 504.88102780270685,
+     "j_clim": 0.4950732556098671,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.9243619280833383,
+       "soc": 6.252628340662909
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 23,
+     "historical_max_a_over_t": 6.371103766623181,
+     "delta_soc_30_mg_c_ha": 0.8934971930632685,
+     "margin_usd_ha_year": 504.88102780270685,
+     "j_clim": 0.4950732556098671,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 9,
+       "max_a_over_t": 4.220984955766325,
+       "soc": 4.356360015388546
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 6,
+       "max_a_over_t": 3.3404438130279344,
+       "soc": 5.851063390160235
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "extra_grass_strip",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 118.46666666666667,
+    "harvested_kg_n_ha_year": 147.25857486995804,
+    "nitrate_loss_proxy": 45.13640894067247,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.8687478158248507
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -120.12526668464375,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 6.674904225877153,
+    "j_clim": 0.04161543227284259
+   }
+  },
+  {
+   "id": "maize-maize-soybean.p1.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "maize",
+     "soybean"
+    ],
+    "phase": 1,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "current",
+    "strategy_label": "Keep the current system",
+    "change": "none",
+    "goals": [],
+    "why": "Reference for every comparison.",
+    "role": "candidate"
+   },
+   "flags": {},
+   "margin_usd_ha_year": 621.6278934144304,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -3.4379628193005836,
+   "j_clim": 0.46584197660713167,
+   "j_clim_min_segment": 0.46584197660713167,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "A: Crop failure frequency exceeds the climate guard",
+    "B: Annual soil loss exceeds tolerance or is unknown",
+    "B: Crop failure frequency exceeds the climate guard"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 2,
+     "historical_max_a_over_t": 1.485801785392976,
+     "delta_soc_30_mg_c_ha": -0.3769054005952057,
+     "margin_usd_ha_year": 621.6278934144304,
+     "j_clim": 0.46584197660713167,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 1,
+       "max_a_over_t": 1.0828628984378295,
+       "soc": 1.2362299404139208
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 7.463561275483158,
+     "delta_soc_30_mg_c_ha": -8.87984267477681,
+     "margin_usd_ha_year": 621.6278934144304,
+     "j_clim": 0.46584197660713167,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 28,
+       "max_a_over_t": 4.944760125442454,
+       "soc": -3.676673283873953
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 21,
+       "max_a_over_t": 3.913231992304667,
+       "soc": -1.3337216501536489
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 118.46666666666667,
+    "harvested_kg_n_ha_year": 144.62474879876166,
+    "nitrate_loss_proxy": 55.777802031500975,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 1.0735644421794681
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -3.3784010729201555,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": -0.47656278668646523,
+    "j_clim": 0.012384153270107168
+   }
+  },
+  {
+   "id": "maize-maize-soybean.p1.postharvest_rye.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "maize",
+     "soybean"
+    ],
+    "phase": 1,
+    "cover": "postharvest_rye",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_cover",
+    "strategy_label": "Same crops, add a cereal rye cover",
+    "change": "small",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold.",
+    "role": "candidate"
+   },
+   "flags": {
+    "equipment": [
+     "Confirm equipment or a contractor for cover drilling",
+     "Confirm equipment or a contractor for cover termination"
+    ]
+   },
+   "margin_usd_ha_year": 461.5598796859978,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": 0.23098714840013845,
+   "j_clim": 0.4777033798581225,
+   "j_clim_min_segment": 0.4777033798581225,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "A: Crop failure frequency exceeds the climate guard",
+    "B: Annual soil loss exceeds tolerance or is unknown",
+    "B: Crop failure frequency exceeds the climate guard"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 1,
+     "historical_max_a_over_t": 1.4065254684290345,
+     "delta_soc_30_mg_c_ha": 2.539545294690484,
+     "margin_usd_ha_year": 461.5598796859978,
+     "j_clim": 0.4777033798581225,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 1,
+       "max_a_over_t": 1.0250857553431034,
+       "soc": 3.8016882751894343
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 7.065336118418542,
+     "delta_soc_30_mg_c_ha": -3.8731162227826985,
+     "margin_usd_ha_year": 461.5598796859978,
+     "j_clim": 0.4777033798581225,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 21,
+       "max_a_over_t": 4.680927913858755,
+       "soc": 0.4705569923897315
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 12,
+       "max_a_over_t": 3.70443791033139,
+       "soc": 2.382068191217904
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 118.46666666666667,
+    "harvested_kg_n_ha_year": 141.3802501762625,
+    "nitrate_loss_proxy": 38.03027908453467,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.73197497686015
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -163.44641480135277,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 3.192387181014257,
+    "j_clim": 0.024245556521098
+   }
+  },
+  {
+   "id": "maize-maize-soybean.p2.early_rye.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "maize",
+     "soybean"
+    ],
+    "phase": 2,
+    "cover": "early_rye",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_cover",
+    "strategy_label": "Same crops, add a cereal rye cover",
+    "change": "small",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold.",
+    "role": "candidate"
+   },
+   "flags": {
+    "equipment": [
+     "Confirm equipment or a contractor for cover drilling",
+     "Confirm equipment or a contractor for cover termination",
+     "Confirm equipment or a contractor for interseeding"
+    ]
+   },
+   "margin_usd_ha_year": 502.78665823758223,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": 2.1617046166289238,
+   "j_clim": 0.4862990345532886,
+   "j_clim_min_segment": 0.48629903455328866,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.5938448880023132,
+     "delta_soc_30_mg_c_ha": 4.072622765071046,
+     "margin_usd_ha_year": 502.78665823758223,
+     "j_clim": 0.48629903455328866,
+     "constraint_pass": true,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.4327983738925134,
+       "soc": 5.146894796300614
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 2.9830343140726785,
+     "delta_soc_30_mg_c_ha": -1.2354832028237368,
+     "margin_usd_ha_year": 502.78665823758223,
+     "j_clim": 0.48629903455328866,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 17,
+       "max_a_over_t": 1.9763204969598498,
+       "soc": 2.598081603226291
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 10,
+       "max_a_over_t": 1.5640395892932675,
+       "soc": 4.265538791141907
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": null,
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 118.46666666666667,
+    "harvested_kg_n_ha_year": 152.79013786229217,
+    "nitrate_loss_proxy": 37.62412039843077,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.7241575744634542
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -122.21963624976837,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 5.123104649243042,
+    "j_clim": 0.0328412112162641
+   }
+  },
+  {
+   "id": "maize-maize-soybean.p2.early_rye_green.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "maize",
+     "soybean"
+    ],
+    "phase": 2,
+    "cover": "early_rye_green",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_cover",
+    "strategy_label": "Same crops, add a cereal rye cover",
+    "change": "small",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold.",
+    "role": "candidate"
+   },
+   "flags": {
+    "equipment": [
+     "Confirm equipment or a contractor for cover drilling",
+     "Confirm equipment or a contractor for cover termination",
+     "Confirm equipment or a contractor for interseeding"
+    ]
+   },
+   "margin_usd_ha_year": 472.6522376559206,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": 4.478968821131291,
+   "j_clim": 0.48407178277205154,
+   "j_clim_min_segment": 0.48407178277205154,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.46523614385793993,
+     "delta_soc_30_mg_c_ha": 5.864123410376777,
+     "margin_usd_ha_year": 472.6522376559206,
+     "j_clim": 0.48407178277205154,
+     "constraint_pass": true,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.3390674073411498,
+       "soc": 6.7246370876244725
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 21,
+     "historical_max_a_over_t": 2.336999794582187,
+     "delta_soc_30_mg_c_ha": 2.01647177358376,
+     "margin_usd_ha_year": 472.6522376559206,
+     "j_clim": 0.48407178277205154,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 9,
+       "max_a_over_t": 1.5483095764721417,
+       "soc": 5.2031106399196005
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 5,
+       "max_a_over_t": 1.225316176100722,
+       "soc": 6.5714395165087325
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": null,
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 118.46666666666667,
+    "harvested_kg_n_ha_year": 151.12898972669555,
+    "nitrate_loss_proxy": 44.6912219022262,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.8601792283727102
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -152.35405683143,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 7.44036885374541,
+    "j_clim": 0.03061395943502704
+   }
+  },
+  {
+   "id": "maize-maize-soybean.p2.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "maize",
+     "soybean"
+    ],
+    "phase": 2,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "current",
+    "strategy_label": "Keep the current system",
+    "change": "none",
+    "goals": [],
+    "why": "Reference for every comparison.",
+    "role": "candidate"
+   },
+   "flags": {},
+   "margin_usd_ha_year": 625.0062944873506,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -2.9614000326141183,
+   "j_clim": 0.4534578233370245,
+   "j_clim_min_segment": 0.4534578233370245,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.9298496805848533,
+     "delta_soc_30_mg_c_ha": 0.0017636335512349888,
+     "margin_usd_ha_year": 625.0062944873506,
+     "j_clim": 0.4534578233370245,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.6776810541813234,
+       "soc": 1.5531880227191408
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 4.6708720747686785,
+     "delta_soc_30_mg_c_ha": -8.229246550241413,
+     "margin_usd_ha_year": 625.0062944873506,
+     "j_clim": 0.4534578233370245,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 28,
+       "max_a_over_t": 3.0945471114744305,
+       "soc": -3.159357146948061
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 21,
+       "max_a_over_t": 2.4489925600247737,
+       "soc": -0.8856066232976332
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": null,
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 118.46666666666667,
+    "harvested_kg_n_ha_year": 152.97221457657608,
+    "nitrate_loss_proxy": 51.9557092616305,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 1.0
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 0.0,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 0.0,
+    "j_clim": 0.0
+   }
+  },
+  {
+   "id": "maize-maize-soybean.p2.postharvest_rye.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "maize",
+     "soybean"
+    ],
+    "phase": 2,
+    "cover": "postharvest_rye",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_cover",
+    "strategy_label": "Same crops, add a cereal rye cover",
+    "change": "small",
+    "goals": [
+     "soil",
+     "nitrogen",
+     "erosion"
+    ],
+    "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold.",
+    "role": "candidate"
+   },
+   "flags": {
+    "equipment": [
+     "Confirm equipment or a contractor for cover drilling",
+     "Confirm equipment or a contractor for cover termination"
+    ]
+   },
+   "margin_usd_ha_year": 470.7466028103105,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": 0.8761383963985663,
+   "j_clim": 0.4763313011971448,
+   "j_clim_min_segment": 0.4763313011971448,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.6271996188712221,
+     "delta_soc_30_mg_c_ha": 3.027443583282661,
+     "margin_usd_ha_year": 470.7466028103105,
+     "j_clim": 0.4763313011971448,
+     "constraint_pass": true,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.4571075387490946,
+       "soc": 4.206375293255235
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 3.150583633312129,
+     "delta_soc_30_mg_c_ha": -2.948404158062047,
+     "margin_usd_ha_year": 470.7466028103105,
+     "j_clim": 0.4763313011971448,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 20,
+       "max_a_over_t": 2.087325305822577,
+       "soc": 1.176347718956272
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 12,
+       "max_a_over_t": 1.6518876462912637,
+       "soc": 2.9824892340671596
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": null,
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 118.46666666666667,
+    "harvested_kg_n_ha_year": 150.47120820721025,
+    "nitrate_loss_proxy": 34.85495992292378,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.6708590916814663
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -154.2596916770401,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 3.8375384290126844,
+    "j_clim": 0.022873477860120284
+   }
+  },
+  {
+   "id": "maize-sorghum-soybean.p0.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "sorghum",
+     "soybean"
+    ],
+    "phase": 0,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "drought_hedge",
+    "strategy_label": "Swap one maize year for a drought-tolerant crop",
+    "change": "moderate",
+    "goals": [
+     "risk",
+     "water"
+    ],
+    "why": "Sorghum and sunflower tolerate dry summers better than maize and spread weather risk across crops.",
+    "role": "candidate"
+   },
+   "flags": {
+    "market": [
+     "Confirm a local outlet for sorghum"
+    ]
+   },
+   "margin_usd_ha_year": 855.5034096717338,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -0.799066485864391,
+   "j_clim": 0.44330406620267737,
+   "j_clim_min_segment": 0.44330406620267737,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "A: Crop failure frequency exceeds the climate guard",
+    "B: Annual soil loss exceeds tolerance or is unknown",
+    "B: Crop failure frequency exceeds the climate guard"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 2,
+     "historical_max_a_over_t": 1.584552828778038,
+     "delta_soc_30_mg_c_ha": 2.189585005875273,
+     "margin_usd_ha_year": 855.503409671734,
+     "j_clim": 0.44330406620267737,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 1,
+       "max_a_over_t": 1.1548333605243488,
+       "soc": 3.7494434470496145
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 7.959612949783286,
+     "delta_soc_30_mg_c_ha": -6.112224693401572,
+     "margin_usd_ha_year": 855.503409671734,
+     "j_clim": 0.44330406620267737,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 26,
+       "max_a_over_t": 5.273404381006558,
+       "soc": -0.9838968090618465
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 18,
+       "max_a_over_t": 4.173317655175023,
+       "soc": 1.3131029383991901
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 84.83333333333333,
+    "harvested_kg_n_ha_year": 155.17435730831343,
+    "nitrate_loss_proxy": 57.82676466729404,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 1.1130011598167007
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 230.49711518438323,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 2.1623335467497276,
+    "j_clim": -0.01015375713434713
+   }
+  },
+  {
+   "id": "maize-sorghum-soybean.p1.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "sorghum",
+     "soybean"
+    ],
+    "phase": 1,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "drought_hedge",
+    "strategy_label": "Swap one maize year for a drought-tolerant crop",
+    "change": "moderate",
+    "goals": [
+     "risk",
+     "water"
+    ],
+    "why": "Sorghum and sunflower tolerate dry summers better than maize and spread weather risk across crops.",
+    "role": "candidate"
+   },
+   "flags": {
+    "market": [
+     "Confirm a local outlet for sorghum"
+    ]
+   },
+   "margin_usd_ha_year": 892.2099343183079,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -0.6670886174151709,
+   "j_clim": 0.4201916547237753,
+   "j_clim_min_segment": 0.4201916547237753,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "A: Crop failure frequency exceeds the climate guard",
+    "B: Annual soil loss exceeds tolerance or is unknown",
+    "B: Crop failure frequency exceeds the climate guard"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 2,
+     "historical_max_a_over_t": 1.33398406559436,
+     "delta_soc_30_mg_c_ha": 2.353699535966115,
+     "margin_usd_ha_year": 892.209934318308,
+     "j_clim": 0.4201916547237753,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.9722170655201698,
+       "soc": 3.9223024798872927
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 6.700942152555254,
+     "delta_soc_30_mg_c_ha": -6.03737866787079,
+     "margin_usd_ha_year": 892.209934318308,
+     "j_clim": 0.4201916547237753,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 26,
+       "max_a_over_t": 4.439509549910778,
+       "soc": -0.8572169063362765
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 20,
+       "max_a_over_t": 3.5133819154267747,
+       "soc": 1.4622611344323104
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "extra_grass_strip",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 84.83333333333333,
+    "harvested_kg_n_ha_year": 147.62646970216835,
+    "nitrate_loss_proxy": 59.41984155677579,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 1.1436633702286416
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 267.2036398309573,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 2.2943114151989477,
+    "j_clim": -0.033266168613249214
+   }
+  },
+  {
+   "id": "maize-sorghum-soybean.p2.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "sorghum",
+     "soybean"
+    ],
+    "phase": 2,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "drought_hedge",
+    "strategy_label": "Swap one maize year for a drought-tolerant crop",
+    "change": "moderate",
+    "goals": [
+     "risk",
+     "water"
+    ],
+    "why": "Sorghum and sunflower tolerate dry summers better than maize and spread weather risk across crops.",
+    "role": "candidate"
+   },
+   "flags": {
+    "market": [
+     "Confirm a local outlet for sorghum"
+    ]
+   },
+   "margin_usd_ha_year": 889.3756315059685,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -0.022911703253824856,
+   "j_clim": 0.44226171587539354,
+   "j_clim_min_segment": 0.44226171587539354,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.8482970948583015,
+     "delta_soc_30_mg_c_ha": 2.922525122013738,
+     "margin_usd_ha_year": 889.3756315059685,
+     "j_clim": 0.44226171587539354,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.6182449502385646,
+       "soc": 4.444239563282537
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 4.2612126392180425,
+     "delta_soc_30_mg_c_ha": -5.259243837062826,
+     "margin_usd_ha_year": 889.3756315059685,
+     "j_clim": 0.44226171587539354,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 26,
+       "max_a_over_t": 2.823139459396045,
+       "soc": -0.18640677593297994
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 20,
+       "max_a_over_t": 2.234203352838632,
+       "soc": 2.0784654650740677
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": null,
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 84.83333333333333,
+    "harvested_kg_n_ha_year": 155.34687857759587,
+    "nitrate_loss_proxy": 50.91056177263097,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 0.9798838760195431
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 264.3693370186179,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 2.9384883293602932,
+    "j_clim": -0.011196107461630966
+   }
+  },
+  {
+   "id": "maize-soybean-oats.p0.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "soybean",
+     "oats"
+    ],
+    "phase": 0,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_small_grain",
+    "strategy_label": "Add a small grain",
+    "change": "moderate",
+    "goals": [
+     "soil",
+     "erosion",
+     "nitrogen",
+     "workload"
+    ],
+    "why": "A small grain covers the soil through winter or spring, breaks pest cycles and opens a summer window for a cover crop.",
+    "role": "candidate"
+   },
+   "flags": {
+    "soil": [
+     "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+    ],
+    "market": [
+     "Confirm a local outlet for oats"
+    ]
+   },
+   "margin_usd_ha_year": 578.530025566983,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -5.528879447792387,
+   "j_clim": 0.44482356037368154,
+   "j_clim_min_segment": 0.44482356037368154,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 2,
+     "historical_max_a_over_t": 3.2551579730366096,
+     "delta_soc_30_mg_c_ha": -2.901308116189341,
+     "margin_usd_ha_year": 578.530025566983,
+     "j_clim": 0.44482356037368154,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 2,
+       "max_a_over_t": 2.3723822600086217,
+       "soc": -1.4657502580944026
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 16.351488625187343,
+     "delta_soc_30_mg_c_ha": -10.200117370642246,
+     "margin_usd_ha_year": 578.530025566983,
+     "j_clim": 0.44482356037368154,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 19,
+       "max_a_over_t": 10.833191550399388,
+       "soc": -5.476245833344301
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 10,
+       "max_a_over_t": 8.573275685439686,
+       "soc": -3.3711744294495247
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 82.2,
+    "harvested_kg_n_ha_year": 122.18955749363141,
+    "nitrate_loss_proxy": 80.92050469701152,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 1.5574901362528726
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -46.4762689203676,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": -2.5674794151782687,
+    "j_clim": -0.008634262963342965
+   }
+  },
+  {
+   "id": "maize-soybean-oats.p1.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "soybean",
+     "oats"
+    ],
+    "phase": 1,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_small_grain",
+    "strategy_label": "Add a small grain",
+    "change": "moderate",
+    "goals": [
+     "soil",
+     "erosion",
+     "nitrogen",
+     "workload"
+    ],
+    "why": "A small grain covers the soil through winter or spring, breaks pest cycles and opens a summer window for a cover crop.",
+    "role": "candidate"
+   },
+   "flags": {
+    "soil": [
+     "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+    ],
+    "market": [
+     "Confirm a local outlet for oats"
+    ]
+   },
+   "margin_usd_ha_year": 714.3652458915617,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -3.233484562927138,
+   "j_clim": 0.4845438847435739,
+   "j_clim_min_segment": 0.48454388474357396,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 1,
+     "historical_max_a_over_t": 1.2170257214309974,
+     "delta_soc_30_mg_c_ha": -1.1869709519326364,
+     "margin_usd_ha_year": 714.3652458915617,
+     "j_clim": 0.48454388474357396,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.886976993255934,
+       "soc": -0.017140151377617485
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 6.113430563240921,
+     "delta_soc_30_mg_c_ha": -6.8717309824729185,
+     "margin_usd_ha_year": 714.3652458915617,
+     "j_clim": 0.48454388474357396,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 20,
+       "max_a_over_t": 4.05027125295732,
+       "soc": -2.859440589124233
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 11,
+       "max_a_over_t": 3.2053427552597964,
+       "soc": -1.0979747959859907
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "extra_grass_strip",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 82.2,
+    "harvested_kg_n_ha_year": 139.73488029512356,
+    "nitrate_loss_proxy": 70.52462346682672,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 1.357398916675158
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 89.3589514042111,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": -0.2720845303130197,
+    "j_clim": 0.031086061406549403
+   }
+  },
+  {
+   "id": "maize-soybean-oats.p2.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "soybean",
+     "oats"
+    ],
+    "phase": 2,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_small_grain",
+    "strategy_label": "Add a small grain",
+    "change": "moderate",
+    "goals": [
+     "soil",
+     "erosion",
+     "nitrogen",
+     "workload"
+    ],
+    "why": "A small grain covers the soil through winter or spring, breaks pest cycles and opens a summer window for a cover crop.",
+    "role": "candidate"
+   },
+   "flags": {
+    "soil": [
+     "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+    ],
+    "market": [
+     "Confirm a local outlet for oats"
+    ]
+   },
+   "margin_usd_ha_year": 677.3858353207008,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -2.917666770400038,
+   "j_clim": 0.38984744307124364,
+   "j_clim_min_segment": 0.38984744307124364,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.8603542765861617,
+     "delta_soc_30_mg_c_ha": -0.9682397088725452,
+     "margin_usd_ha_year": 677.3858353207008,
+     "j_clim": 0.38984744307124364,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.6270323099531506,
+       "soc": 0.15637587578879675
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 4.321778937845634,
+     "delta_soc_30_mg_c_ha": -6.383314879782247,
+     "margin_usd_ha_year": 677.3858353207008,
+     "j_clim": 0.38984744307124364,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 23,
+       "max_a_over_t": 2.8632658558099293,
+       "soc": -2.493654147197603
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 10,
+       "max_a_over_t": 2.2659589677115903,
+       "soc": -0.7908425191392894
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": null,
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 82.2,
+    "harvested_kg_n_ha_year": 138.46671866130308,
+    "nitrate_loss_proxy": 68.08250585281236,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 1.3103950811252145
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 52.379540833350234,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 0.04373326221408025,
+    "j_clim": -0.06361038026578086
+   }
+  },
+  {
+   "id": "maize-soybean-sorghum.p0.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "soybean",
+     "sorghum"
+    ],
+    "phase": 0,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "drought_hedge",
+    "strategy_label": "Swap one maize year for a drought-tolerant crop",
+    "change": "moderate",
+    "goals": [
+     "risk",
+     "water"
+    ],
+    "why": "Sorghum and sunflower tolerate dry summers better than maize and spread weather risk across crops.",
+    "role": "candidate"
+   },
+   "flags": {
+    "market": [
+     "Confirm a local outlet for sorghum"
+    ]
+   },
+   "margin_usd_ha_year": 876.5122374729503,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -0.7996734513425667,
+   "j_clim": 0.4366101304147747,
+   "j_clim_min_segment": 0.43661013041477464,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 2,
+     "historical_max_a_over_t": 1.603422296323217,
+     "delta_soc_30_mg_c_ha": 2.310086339860149,
+     "margin_usd_ha_year": 876.5122374729505,
+     "j_clim": 0.43661013041477464,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 1,
+       "max_a_over_t": 1.1685855625467385,
+       "soc": 3.9254488857853573
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 8.054399097332526,
+     "delta_soc_30_mg_c_ha": -6.328135302369617,
+     "margin_usd_ha_year": 876.5122374729505,
+     "j_clim": 0.43661013041477464,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 25,
+       "max_a_over_t": 5.336202118647622,
+       "soc": -1.0453704360232763
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 18,
+       "max_a_over_t": 4.223015134880244,
+       "soc": 1.3272920792200154
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 100.9,
+    "harvested_kg_n_ha_year": 146.94635722447734,
+    "nitrate_loss_proxy": 66.87110384261909,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 1.2870790292916598
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 251.50594298559975,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 2.1617265812715516,
+    "j_clim": -0.016847692922249802
+   }
+  },
+  {
+   "id": "maize-soybean-sorghum.p1.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "soybean",
+     "sorghum"
+    ],
+    "phase": 1,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "drought_hedge",
+    "strategy_label": "Swap one maize year for a drought-tolerant crop",
+    "change": "moderate",
+    "goals": [
+     "risk",
+     "water"
+    ],
+    "why": "Sorghum and sunflower tolerate dry summers better than maize and spread weather risk across crops.",
+    "role": "candidate"
+   },
+   "flags": {
+    "market": [
+     "Confirm a local outlet for sorghum"
+    ]
+   },
+   "margin_usd_ha_year": 875.0793044527804,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -0.5624314068976997,
+   "j_clim": 0.3932268114309143,
+   "j_clim_min_segment": 0.39322681143091426,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "A: Crop failure frequency exceeds the climate guard",
+    "B: Annual soil loss exceeds tolerance or is unknown",
+    "B: Crop failure frequency exceeds the climate guard"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.8685906956481422,
+     "delta_soc_30_mg_c_ha": 2.298365834816906,
+     "margin_usd_ha_year": 875.0793044527804,
+     "j_clim": 0.39322681143091426,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.6330350706887261,
+       "soc": 3.787599733625939
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 4.363152571236032,
+     "delta_soc_30_mg_c_ha": -5.648293169945887,
+     "margin_usd_ha_year": 875.0793044527804,
+     "j_clim": 0.39322681143091426,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 28,
+       "max_a_over_t": 2.8906767237699134,
+       "soc": -0.6768528635590485
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 18,
+       "max_a_over_t": 2.2876516449530873,
+       "soc": 1.539933278861028
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": null,
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 100.9,
+    "harvested_kg_n_ha_year": 155.25998701612792,
+    "nitrate_loss_proxy": 64.58766009607027,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 1.2431292155175815
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 250.07300996542983,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 2.3989686257164187,
+    "j_clim": -0.06023101190611019
+   }
+  },
+  {
+   "id": "maize-soybean-sorghum.p2.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "soybean",
+     "sorghum"
+    ],
+    "phase": 2,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "drought_hedge",
+    "strategy_label": "Swap one maize year for a drought-tolerant crop",
+    "change": "moderate",
+    "goals": [
+     "risk",
+     "water"
+    ],
+    "why": "Sorghum and sunflower tolerate dry summers better than maize and spread weather risk across crops.",
+    "role": "candidate"
+   },
+   "flags": {
+    "market": [
+     "Confirm a local outlet for sorghum"
+    ]
+   },
+   "margin_usd_ha_year": 884.5531923348701,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -0.9294685295421992,
+   "j_clim": 0.4159099882801346,
+   "j_clim_min_segment": 0.41590998828013465,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "A: Crop failure frequency exceeds the climate guard",
+    "B: Annual soil loss exceeds tolerance or is unknown",
+    "B: Crop failure frequency exceeds the climate guard"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 2,
+     "historical_max_a_over_t": 1.7129970556303813,
+     "delta_soc_30_mg_c_ha": 2.1837969524496685,
+     "margin_usd_ha_year": 884.5531923348702,
+     "j_clim": 0.41590998828013465,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 1,
+       "max_a_over_t": 1.248444425704317,
+       "soc": 3.799872313378259
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 8.604821056960901,
+     "delta_soc_30_mg_c_ha": -6.4641627197499645,
+     "margin_usd_ha_year": 884.5531923348702,
+     "j_clim": 0.41590998828013465,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 29,
+       "max_a_over_t": 5.70086778664163,
+       "soc": -1.1908565948159335
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 17,
+       "max_a_over_t": 4.511607770779163,
+       "soc": 1.1783649111420331
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 100.9,
+    "harvested_kg_n_ha_year": 157.42585959379917,
+    "nitrate_loss_proxy": 68.88070635428554,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 1.325758176207869
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 259.5468978475195,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 2.0319315030719194,
+    "j_clim": -0.03754783505688991
+   }
+  },
+  {
+   "id": "maize-soybean-winter_wheat.p0.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "soybean",
+     "winter_wheat"
+    ],
+    "phase": 0,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_small_grain",
+    "strategy_label": "Add a small grain",
+    "change": "moderate",
+    "goals": [
+     "soil",
+     "erosion",
+     "nitrogen",
+     "workload"
+    ],
+    "why": "A small grain covers the soil through winter or spring, breaks pest cycles and opens a summer window for a cover crop.",
+    "role": "candidate"
+   },
+   "flags": {
+    "market": [
+     "Confirm a local outlet for winter wheat"
+    ]
+   },
+   "margin_usd_ha_year": 582.1485806523415,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -1.0004091757770883,
+   "j_clim": 0.546636275464258,
+   "j_clim_min_segment": 0.546636275464258,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 2,
+     "historical_max_a_over_t": 2.740245538630304,
+     "delta_soc_30_mg_c_ha": 0.9550225916567427,
+     "margin_usd_ha_year": 582.1485806523415,
+     "j_clim": 0.546636275464258,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 2,
+       "max_a_over_t": 1.9971104191449913,
+       "soc": 2.0951746375091886
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 29,
+     "historical_max_a_over_t": 13.764952154790507,
+     "delta_soc_30_mg_c_ha": -4.476732317881677,
+     "margin_usd_ha_year": 582.1485806523415,
+     "j_clim": 0.546636275464258,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 6,
+       "max_a_over_t": 9.119558885007624,
+       "soc": -0.5241949987481576
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 2,
+       "max_a_over_t": 7.217124527617985,
+       "soc": 1.202132502237319
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 89.7,
+    "harvested_kg_n_ha_year": 125.9956871675167,
+    "nitrate_loss_proxy": 88.90370343294724,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 1.7111440628258918
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -42.85771383500912,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 1.96099085683703,
+    "j_clim": 0.09317845212723347
+   }
+  },
+  {
+   "id": "maize-soybean-winter_wheat.p1.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "soybean",
+     "winter_wheat"
+    ],
+    "phase": 1,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_small_grain",
+    "strategy_label": "Add a small grain",
+    "change": "moderate",
+    "goals": [
+     "soil",
+     "erosion",
+     "nitrogen",
+     "workload"
+    ],
+    "why": "A small grain covers the soil through winter or spring, breaks pest cycles and opens a summer window for a cover crop.",
+    "role": "candidate"
+   },
+   "flags": {
+    "market": [
+     "Confirm a local outlet for winter wheat"
+    ]
+   },
+   "margin_usd_ha_year": 713.223610315456,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": 0.9266726786941785,
+   "j_clim": 0.6580876780613181,
+   "j_clim_min_segment": 0.6580876780613181,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.5851795285722425,
+     "delta_soc_30_mg_c_ha": 2.247202839982066,
+     "margin_usd_ha_year": 713.223610315456,
+     "j_clim": 0.6580876780613181,
+     "constraint_pass": true,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.4264829983688731,
+       "soc": 3.1073050507712736
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 29,
+     "historical_max_a_over_t": 2.9395060038254863,
+     "delta_soc_30_mg_c_ha": -1.4209364969287321,
+     "margin_usd_ha_year": 713.223610315456,
+     "j_clim": 0.6580876780613181,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 6,
+       "max_a_over_t": 1.9474821120530048,
+       "soc": 1.7126147181915599
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 2,
+       "max_a_over_t": 1.5412171899127183,
+       "soc": 3.060944818813269
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": null,
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 89.7,
+    "harvested_kg_n_ha_year": 142.76512929578723,
+    "nitrate_loss_proxy": 75.1820599339558,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 1.4470413550773726
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 88.21731582810537,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 3.888072711308297,
+    "j_clim": 0.20462985472429357
+   }
+  },
+  {
+   "id": "maize-soybean-winter_wheat.p2.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "soybean",
+     "winter_wheat"
+    ],
+    "phase": 2,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "add_small_grain",
+    "strategy_label": "Add a small grain",
+    "change": "moderate",
+    "goals": [
+     "soil",
+     "erosion",
+     "nitrogen",
+     "workload"
+    ],
+    "why": "A small grain covers the soil through winter or spring, breaks pest cycles and opens a summer window for a cover crop.",
+    "role": "candidate"
+   },
+   "flags": {
+    "market": [
+     "Confirm a local outlet for winter wheat"
+    ]
+   },
+   "margin_usd_ha_year": 627.5714217644143,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -1.614625148329885,
+   "j_clim": 0.5746457262658874,
+   "j_clim_min_segment": 0.5746457262658874,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 2,
+     "historical_max_a_over_t": 3.447176475540835,
+     "delta_soc_30_mg_c_ha": 0.709076818491468,
+     "margin_usd_ha_year": 627.5714217644143,
+     "j_clim": 0.5746457262658874,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 2,
+       "max_a_over_t": 2.512326709005513,
+       "soc": 2.0049742204532777
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 29,
+     "historical_max_a_over_t": 17.316046531602666,
+     "delta_soc_30_mg_c_ha": -5.745650867123402,
+     "margin_usd_ha_year": 627.5714217644143,
+     "j_clim": 0.5746457262658874,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 5,
+       "max_a_over_t": 11.472230649601261,
+       "soc": -1.354157048077269
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 3,
+       "max_a_over_t": 9.079004615436379,
+       "soc": 0.5788575087937602
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 89.7,
+    "harvested_kg_n_ha_year": 137.55812901577002,
+    "nitrate_loss_proxy": 70.70190190720119,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 1.360811023696578
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 2.5651272770636524,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 1.3467748842842333,
+    "j_clim": 0.12118790292886289
+   }
+  },
+  {
+   "id": "maize-soybean.p0.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "soybean"
+    ],
+    "phase": 0,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "rebalance_maize",
+    "strategy_label": "Fewer maize years",
+    "change": "small",
+    "goals": [
+     "profit",
+     "risk",
+     "nitrogen"
+    ],
+    "why": "Maize after maize needs more nitrogen and usually yields less than maize after a legume; drop one maize year (continuous maize becomes maize-legume).",
+    "role": "candidate"
+   },
+   "flags": {},
+   "margin_usd_ha_year": 707.8423006385254,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -6.406727817709839,
+   "j_clim": 0.4756232975226106,
+   "j_clim_min_segment": 0.4756232975226106,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 3,
+     "historical_max_a_over_t": 1.9759388230725698,
+     "delta_soc_30_mg_c_ha": -2.74941729969413,
+     "margin_usd_ha_year": 707.8423006385254,
+     "j_clim": 0.4756232975226106,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 2,
+       "max_a_over_t": 1.4400782541274713,
+       "soc": -0.8177064953419517
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 9.925644609928678,
+     "delta_soc_30_mg_c_ha": -12.908613183071097,
+     "margin_usd_ha_year": 707.8423006385254,
+     "j_clim": 0.4756232975226106,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 28,
+       "max_a_over_t": 6.575940074038038,
+       "soc": -7.071057250463156
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 24,
+       "max_a_over_t": 5.204130923317818,
+       "soc": -4.3837749089790705
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 76.8,
+    "harvested_kg_n_ha_year": 164.01100145678987,
+    "nitrate_loss_proxy": 58.91312252920694,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 1.133910466557994
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 82.83600615117484,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": -3.4453277850957202,
+    "j_clim": 0.02216547418558612
+   }
+  },
+  {
+   "id": "maize-soybean.p1.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize",
+     "soybean"
+    ],
+    "phase": 1,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "rebalance_maize",
+    "strategy_label": "Fewer maize years",
+    "change": "small",
+    "goals": [
+     "profit",
+     "risk",
+     "nitrogen"
+    ],
+    "why": "Maize after maize needs more nitrogen and usually yields less than maize after a legume; drop one maize year (continuous maize becomes maize-legume).",
+    "role": "candidate"
+   },
+   "flags": {},
+   "margin_usd_ha_year": 767.4168587882157,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -4.334426350071317,
+   "j_clim": 0.5082083440996454,
+   "j_clim_min_segment": 0.5082083440996454,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "A: Crop failure frequency exceeds the climate guard",
+    "B: Annual soil loss exceeds tolerance or is unknown",
+    "B: Crop failure frequency exceeds the climate guard"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 1,
+     "historical_max_a_over_t": 1.2644478150092273,
+     "delta_soc_30_mg_c_ha": -1.2019330063326379,
+     "margin_usd_ha_year": 767.4168587882157,
+     "j_clim": 0.5082083440996454,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.921538552009567,
+       "soc": 0.4458655970065877
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 6.351643832811871,
+     "delta_soc_30_mg_c_ha": -9.90330340560675,
+     "margin_usd_ha_year": 767.4168587882157,
+     "j_clim": 0.5082083440996454,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 29,
+       "max_a_over_t": 4.208092356482655,
+       "soc": -4.642051674775303
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 24,
+       "max_a_over_t": 3.3302407433742163,
+       "soc": -2.2652822484275816
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "extra_grass_strip",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 76.8,
+    "harvested_kg_n_ha_year": 166.42153291715564,
+    "nitrate_loss_proxy": 45.59896624510439,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 0.8776507316161193
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 142.41056430086508,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": -1.373026317457199,
+    "j_clim": 0.054750520762620936
+   }
+  },
+  {
+   "id": "maize.p0.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "maize"
+    ],
+    "phase": 0,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "comparator",
+    "strategy_label": "Comparator",
+    "change": "none",
+    "goals": [],
+    "why": "Simulated for context but never recommended: they show the range the screen covers.",
+    "role": "comparator"
+   },
+   "flags": {},
+   "margin_usd_ha_year": 401.59068929890213,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": 0.709318979207032,
+   "j_clim": 0.40293333277580023,
+   "j_clim_min_segment": 0.40293333277580023,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "A: Crop failure frequency exceeds the climate guard",
+    "B: Annual soil loss exceeds tolerance or is unknown",
+    "B: Crop failure frequency exceeds the climate guard"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.729299568294116,
+     "delta_soc_30_mg_c_ha": 3.0431646491978057,
+     "margin_usd_ha_year": 401.5906892989022,
+     "j_clim": 0.40293333277580023,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.5315187073513646,
+       "soc": 4.30705081653619
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 3.663457716674434,
+     "delta_soc_30_mg_c_ha": -3.439739989665455,
+     "margin_usd_ha_year": 401.5906892989022,
+     "j_clim": 0.40293333277580023,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 28,
+       "max_a_over_t": 2.4271147472402204,
+       "soc": 0.9372479728725125
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 18,
+       "max_a_over_t": 1.9207934939098832,
+       "soc": 2.863029015405857
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": null,
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 201.8,
+    "harvested_kg_n_ha_year": 121.99115378416398,
+    "nitrate_loss_proxy": 57.213365119014234,
+    "evidence": "INRS practice efficiencies",
+    "nitrate_index_vs_reference": 1.1011949587851462
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -223.41560518844847,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 3.6707190118211503,
+    "j_clim": -0.05052449056122427
+   }
+  },
+  {
+   "id": "oats-soybean.p0.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "oats",
+     "soybean"
+    ],
+    "phase": 0,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "legume_small_grain",
+    "strategy_label": "Two-year legume and small grain, no maize",
+    "change": "large",
+    "goals": [
+     "soil",
+     "erosion",
+     "risk",
+     "workload"
+    ],
+    "why": "Removes the most erosive and nitrogen-hungry crop; the small grain covers the soil from autumn or spring and spreads work and weather risk.",
+    "role": "candidate"
+   },
+   "flags": {
+    "soil": [
+     "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+    ],
+    "market": [
+     "Confirm a local outlet for oats"
+    ]
+   },
+   "margin_usd_ha_year": 531.4550773596217,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -5.648410630170713,
+   "j_clim": 0.38395729122235595,
+   "j_clim_min_segment": 0.38395729122235595,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.7305107612187692,
+     "delta_soc_30_mg_c_ha": -3.8211939473602428,
+     "margin_usd_ha_year": 531.4550773596217,
+     "j_clim": 0.38395729122235595,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.5324014333608844,
+       "soc": -2.7247601677481725
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 3.669541847611987,
+     "delta_soc_30_mg_c_ha": -8.896795844055994,
+     "margin_usd_ha_year": 531.4550773596217,
+     "j_clim": 0.38395729122235595,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 22,
+       "max_a_over_t": 2.431145606899242,
+       "soc": -5.149501675915147
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 11,
+       "max_a_over_t": 1.923983474530584,
+       "soc": -3.5078332337168376
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": null,
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 22.4,
+    "harvested_kg_n_ha_year": 127.41544414149325,
+    "nitrate_loss_proxy": 23.449740509010788,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 0.45134097565536485
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -93.55121712772893,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": -2.6870105975565948,
+    "j_clim": -0.06950053211466856
+   }
+  },
+  {
+   "id": "oats-soybean.p1.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "oats",
+     "soybean"
+    ],
+    "phase": 1,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "legume_small_grain",
+    "strategy_label": "Two-year legume and small grain, no maize",
+    "change": "large",
+    "goals": [
+     "soil",
+     "erosion",
+     "risk",
+     "workload"
+    ],
+    "why": "Removes the most erosive and nitrogen-hungry crop; the small grain covers the soil from autumn or spring and spreads work and weather risk.",
+    "role": "candidate"
+   },
+   "flags": {
+    "soil": [
+     "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+    ],
+    "market": [
+     "Confirm a local outlet for oats"
+    ]
+   },
+   "margin_usd_ha_year": 602.9129538268946,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -5.974824198332176,
+   "j_clim": 0.47368287509035645,
+   "j_clim_min_segment": 0.47368287509035645,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 2,
+     "historical_max_a_over_t": 2.0052592112439767,
+     "delta_soc_30_mg_c_ha": -3.9212109475980412,
+     "margin_usd_ha_year": 602.9129538268946,
+     "j_clim": 0.47368287509035645,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 1,
+       "max_a_over_t": 1.4614471613604199,
+       "soc": -2.739870284001398
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 30,
+     "historical_max_a_over_t": 10.072928396965164,
+     "delta_soc_30_mg_c_ha": -9.625692199637307,
+     "margin_usd_ha_year": 602.9129538268946,
+     "j_clim": 0.47368287509035645,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 21,
+       "max_a_over_t": 6.673518558407755,
+       "soc": -5.615047950975168
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 4,
+       "max_a_over_t": 5.281353526054693,
+       "soc": -3.8513447108723113
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 22.4,
+    "harvested_kg_n_ha_year": 134.19322454675427,
+    "nitrate_loss_proxy": 21.430902101840744,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 0.4124840639538252
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -22.093340660455965,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": -3.013424165718058,
+    "j_clim": 0.020225051753331946
+   }
+  },
+  {
+   "id": "soybean-winter_wheat.p0.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "soybean",
+     "winter_wheat"
+    ],
+    "phase": 0,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "legume_small_grain",
+    "strategy_label": "Two-year legume and small grain, no maize",
+    "change": "large",
+    "goals": [
+     "soil",
+     "erosion",
+     "risk",
+     "workload"
+    ],
+    "why": "Removes the most erosive and nitrogen-hungry crop; the small grain covers the soil from autumn or spring and spreads work and weather risk.",
+    "role": "candidate"
+   },
+   "flags": {
+    "market": [
+     "Confirm a local outlet for winter wheat"
+    ]
+   },
+   "margin_usd_ha_year": 630.417617894251,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": 1.440763530686944,
+   "j_clim": 0.7408016346980901,
+   "j_clim_min_segment": 0.7408016346980901,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 0,
+     "historical_max_a_over_t": 0.2636821657764323,
+     "delta_soc_30_mg_c_ha": 2.3267289066178733,
+     "margin_usd_ha_year": 630.417617894251,
+     "j_clim": 0.7408016346980901,
+     "constraint_pass": true,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 0,
+       "max_a_over_t": 0.19217343598999123,
+       "soc": 3.0215250371221316
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 22,
+     "historical_max_a_over_t": 1.3245427626162103,
+     "delta_soc_30_mg_c_ha": -0.134286026523597,
+     "margin_usd_ha_year": 630.417617894251,
+     "j_clim": 0.7408016346980901,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 0,
+       "max_a_over_t": 0.8775363389247499,
+       "soc": 2.4743444417348854
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 0,
+       "max_a_over_t": 0.6944731774188884,
+       "soc": 3.5856805175339375
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": true,
+   "support_needed": {
+    "A": null,
+    "B": "extra_grass_strip"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 33.65,
+    "harvested_kg_n_ha_year": 142.02427019577402,
+    "nitrate_loss_proxy": 30.996149812912087,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 0.5965879448748641
+   },
+   "against_reference": {
+    "margin_usd_ha_year": 5.411323406900351,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": 4.4021635633010625,
+    "j_clim": 0.2873438113610656
+   }
+  },
+  {
+   "id": "soybean-winter_wheat.p1.none.no_till.a1.temperature",
+   "plan": {
+    "cycle": [
+     "soybean",
+     "winter_wheat"
+    ],
+    "phase": 1,
+    "cover": "none",
+    "tillage": "no_till",
+    "alpha": 1.0,
+    "sowing": "temperature"
+   },
+   "strategy": {
+    "strategy": "legume_small_grain",
+    "strategy_label": "Two-year legume and small grain, no maize",
+    "change": "large",
+    "goals": [
+     "soil",
+     "erosion",
+     "risk",
+     "workload"
+    ],
+    "why": "Removes the most erosive and nitrogen-hungry crop; the small grain covers the soil from autumn or spring and spreads work and weather risk.",
+    "role": "candidate"
+   },
+   "flags": {
+    "market": [
+     "Confirm a local outlet for winter wheat"
+    ]
+   },
+   "margin_usd_ha_year": 454.75852608105095,
+   "water_m3_ha_year": 0.0,
+   "delta_soc_30_mg_c_ha": -8.008935448493407,
+   "j_clim": 0.4885189150079041,
+   "j_clim_min_segment": 0.4885189150079041,
+   "constraint_pass": false,
+   "failed_constraints": [
+    "A: Annual soil loss exceeds tolerance or is unknown",
+    "B: Annual soil loss exceeds tolerance or is unknown"
+   ],
+   "segments": {
+    "A": {
+     "historical_erosion_violations": 4,
+     "historical_max_a_over_t": 6.021583095637994,
+     "delta_soc_30_mg_c_ha": -4.39186516340412,
+     "margin_usd_ha_year": 454.758526081051,
+     "j_clim": 0.4885189150079041,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 213 -> 107 m)",
+       "violations": 3,
+       "max_a_over_t": 4.3885725459686356,
+       "soc": -2.4051277113404126
+      }
+     }
+    },
+    "B": {
+     "historical_erosion_violations": 26,
+     "historical_max_a_over_t": 30.24794750655183,
+     "delta_soc_30_mg_c_ha": -14.439282621985477,
+     "margin_usd_ha_year": 454.758526081051,
+     "j_clim": 0.4885189150079041,
+     "constraint_pass": false,
+     "support_options": {
+      "extra_grass_strip": {
+       "label": "One more contour grass strip (slope length 86 -> 43 m)",
+       "violations": 7,
+       "max_a_over_t": 20.03987629848883,
+       "soc": -8.569964653092
+      },
+      "two_extra_grass_strips": {
+       "label": "Two more contour grass strips (slope length 86 -> 29 m)",
+       "violations": 6,
+       "max_a_over_t": 15.859350719476508,
+       "soc": -5.8629337928267375
+      }
+     }
+    }
+   },
+   "historical_erosion_pass_all_segments": false,
+   "historical_erosion_pass_with_support": false,
+   "support_needed": {
+    "A": "none sufficient",
+    "B": "none sufficient"
+   },
+   "nitrogen": {
+    "fertilizer_kg_n_ha_year": 33.65,
+    "harvested_kg_n_ha_year": 125.42711173864387,
+    "nitrate_loss_proxy": 31.285322564588192,
+    "evidence": "approximate: crops outside INRS evidence; concentration scaled by fertilizer N",
+    "nitrate_index_vs_reference": 0.6021536999340422
+   },
+   "against_reference": {
+    "margin_usd_ha_year": -170.24776840629966,
+    "water_m3_ha_year": 0.0,
+    "delta_soc_30_mg_c_ha": -5.047535415879288,
+    "j_clim": 0.03506109167087962
+   }
+  }
+ ],
+ "feasible_ids": []
+}

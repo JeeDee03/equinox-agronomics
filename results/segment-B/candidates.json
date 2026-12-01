@@ -1,0 +1,1044 @@
+{
+ "crop_pool": {
+  "A": {
+   "maize": {
+    "crop": "maize",
+    "score": 1.0,
+    "status": "suitable",
+    "season_months": 4,
+    "best_start_month": 6,
+    "reasons": []
+   },
+   "sunflower": {
+    "crop": "sunflower",
+    "score": 1.0,
+    "status": "suitable",
+    "season_months": 4,
+    "best_start_month": 6,
+    "reasons": []
+   },
+   "soybean": {
+    "crop": "soybean",
+    "score": 0.966,
+    "status": "suitable",
+    "season_months": 4,
+    "best_start_month": 6,
+    "reasons": [
+     "Mean temperature outside the 20-33 C optimum in the best 4-month season"
+    ]
+   },
+   "sorghum": {
+    "crop": "sorghum",
+    "score": 0.69,
+    "status": "suitable",
+    "season_months": 4,
+    "best_start_month": 6,
+    "reasons": [
+     "Mean temperature outside the 24-35 C optimum in the best 4-month season"
+    ]
+   },
+   "alfalfa": {
+    "crop": "alfalfa",
+    "score": 0.609,
+    "status": "suitable",
+    "season_months": 5,
+    "best_start_month": 5,
+    "reasons": [
+     "Mean temperature outside the 24-26 C optimum in the best 5-month season"
+    ]
+   },
+   "winter_wheat": {
+    "crop": "winter_wheat",
+    "score": 0.517,
+    "status": "suitable",
+    "season_months": 4,
+    "best_start_month": 5,
+    "reasons": [
+     "Mean temperature outside the 15-23 C optimum in the best 4-month season"
+    ]
+   },
+   "oats": {
+    "crop": "oats",
+    "score": 0.507,
+    "status": "suitable",
+    "season_months": 5,
+    "best_start_month": 5,
+    "reasons": [
+     "Mean temperature outside the 16-20 C optimum in the best 5-month season"
+    ]
+   }
+  },
+  "B": {
+   "maize": {
+    "crop": "maize",
+    "score": 1.0,
+    "status": "suitable",
+    "season_months": 4,
+    "best_start_month": 6,
+    "reasons": []
+   },
+   "sunflower": {
+    "crop": "sunflower",
+    "score": 1.0,
+    "status": "suitable",
+    "season_months": 4,
+    "best_start_month": 6,
+    "reasons": []
+   },
+   "soybean": {
+    "crop": "soybean",
+    "score": 0.966,
+    "status": "suitable",
+    "season_months": 4,
+    "best_start_month": 6,
+    "reasons": [
+     "Mean temperature outside the 20-33 C optimum in the best 4-month season"
+    ]
+   },
+   "sorghum": {
+    "crop": "sorghum",
+    "score": 0.69,
+    "status": "suitable",
+    "season_months": 4,
+    "best_start_month": 6,
+    "reasons": [
+     "Mean temperature outside the 24-35 C optimum in the best 4-month season"
+    ]
+   },
+   "alfalfa": {
+    "crop": "alfalfa",
+    "score": 0.609,
+    "status": "suitable",
+    "season_months": 5,
+    "best_start_month": 5,
+    "reasons": [
+     "Mean temperature outside the 24-26 C optimum in the best 5-month season"
+    ]
+   },
+   "winter_wheat": {
+    "crop": "winter_wheat",
+    "score": 0.517,
+    "status": "suitable",
+    "season_months": 4,
+    "best_start_month": 5,
+    "reasons": [
+     "Mean temperature outside the 15-23 C optimum in the best 4-month season"
+    ]
+   },
+   "oats": {
+    "crop": "oats",
+    "score": 0.507,
+    "status": "marginal",
+    "season_months": 5,
+    "best_start_month": 5,
+    "reasons": [
+     "Mean temperature outside the 16-20 C optimum in the best 5-month season",
+     "Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+    ]
+   }
+  }
+ },
+ "usable_crops": [
+  "maize",
+  "soybean",
+  "sorghum",
+  "sunflower",
+  "oats",
+  "winter_wheat",
+  "alfalfa"
+ ],
+ "candidates": [
+  {
+   "cycle": [
+    "maize",
+    "maize",
+    "soybean"
+   ],
+   "cover": "postharvest_rye",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "add_cover",
+   "strategy_label": "Same crops, add a cereal rye cover",
+   "change": "small",
+   "goals": [
+    "soil",
+    "nitrogen",
+    "erosion"
+   ],
+   "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold.",
+   "role": "candidate",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm equipment or a contractor for cover drilling",
+      "Confirm equipment or a contractor for cover termination"
+     ]
+    },
+    "market": {
+     "outcome": "pass",
+     "reasons": []
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize",
+    "maize",
+    "soybean"
+   ],
+   "cover": "early_rye",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "add_cover",
+   "strategy_label": "Same crops, add a cereal rye cover",
+   "change": "small",
+   "goals": [
+    "soil",
+    "nitrogen",
+    "erosion"
+   ],
+   "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold.",
+   "role": "candidate",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm equipment or a contractor for cover drilling",
+      "Confirm equipment or a contractor for cover termination",
+      "Confirm equipment or a contractor for interseeding"
+     ]
+    },
+    "market": {
+     "outcome": "pass",
+     "reasons": []
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize",
+    "maize",
+    "soybean"
+   ],
+   "cover": "early_rye_green",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "add_cover",
+   "strategy_label": "Same crops, add a cereal rye cover",
+   "change": "small",
+   "goals": [
+    "soil",
+    "nitrogen",
+    "erosion"
+   ],
+   "why": "Living cover between cash crops protects the soil and takes up leftover nitrate without changing what is sold.",
+   "role": "candidate",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm equipment or a contractor for cover drilling",
+      "Confirm equipment or a contractor for cover termination",
+      "Confirm equipment or a contractor for interseeding"
+     ]
+    },
+    "market": {
+     "outcome": "pass",
+     "reasons": []
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize",
+    "soybean",
+    "winter_wheat"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "add_small_grain",
+   "strategy_label": "Add a small grain",
+   "change": "moderate",
+   "goals": [
+    "soil",
+    "erosion",
+    "nitrogen",
+    "workload"
+   ],
+   "why": "A small grain covers the soil through winter or spring, breaks pest cycles and opens a summer window for a cover crop.",
+   "role": "candidate",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm a local outlet for winter wheat"
+     ]
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize",
+    "soybean",
+    "oats"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "add_small_grain",
+   "strategy_label": "Add a small grain",
+   "change": "moderate",
+   "goals": [
+    "soil",
+    "erosion",
+    "nitrogen",
+    "workload"
+   ],
+   "why": "A small grain covers the soil through winter or spring, breaks pest cycles and opens a summer window for a cover crop.",
+   "role": "candidate",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "flag",
+     "reasons": [
+      "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+     ]
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm a local outlet for oats"
+     ]
+    }
+   }
+  },
+  {
+   "cycle": [
+    "soybean",
+    "winter_wheat"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "legume_small_grain",
+   "strategy_label": "Two-year legume and small grain, no maize",
+   "change": "large",
+   "goals": [
+    "soil",
+    "erosion",
+    "risk",
+    "workload"
+   ],
+   "why": "Removes the most erosive and nitrogen-hungry crop; the small grain covers the soil from autumn or spring and spreads work and weather risk.",
+   "role": "candidate",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm a local outlet for winter wheat"
+     ]
+    }
+   }
+  },
+  {
+   "cycle": [
+    "oats",
+    "soybean"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "legume_small_grain",
+   "strategy_label": "Two-year legume and small grain, no maize",
+   "change": "large",
+   "goals": [
+    "soil",
+    "erosion",
+    "risk",
+    "workload"
+   ],
+   "why": "Removes the most erosive and nitrogen-hungry crop; the small grain covers the soil from autumn or spring and spreads work and weather risk.",
+   "role": "candidate",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "flag",
+     "reasons": [
+      "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+     ]
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm a local outlet for oats"
+     ]
+    }
+   }
+  },
+  {
+   "cycle": [
+    "alfalfa",
+    "alfalfa",
+    "maize",
+    "oats"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "extended_forage",
+   "strategy_label": "Extended rotation with two years of alfalfa",
+   "change": "large",
+   "goals": [
+    "soil",
+    "nitrogen",
+    "erosion"
+   ],
+   "why": "Two perennial years rebuild soil carbon, cut nitrate loss by about 40% and remove nitrogen fertilizer from the following maize.",
+   "role": "candidate",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "flag",
+     "reasons": [
+      "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+     ]
+    },
+    "equipment": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm equipment or a contractor for hay cutting and baling"
+     ]
+    },
+    "market": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm a local outlet for alfalfa",
+      "Confirm a local outlet for oats"
+     ]
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize",
+    "soybean"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "rebalance_maize",
+   "strategy_label": "Fewer maize years",
+   "change": "small",
+   "goals": [
+    "profit",
+    "risk",
+    "nitrogen"
+   ],
+   "why": "Maize after maize needs more nitrogen and usually yields less than maize after a legume; drop one maize year (continuous maize becomes maize-legume).",
+   "role": "candidate",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "pass",
+     "reasons": []
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize",
+    "soybean",
+    "sorghum"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "drought_hedge",
+   "strategy_label": "Swap one maize year for a drought-tolerant crop",
+   "change": "moderate",
+   "goals": [
+    "risk",
+    "water"
+   ],
+   "why": "Sorghum and sunflower tolerate dry summers better than maize and spread weather risk across crops.",
+   "role": "candidate",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm a local outlet for sorghum"
+     ]
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize",
+    "sorghum",
+    "soybean"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "drought_hedge",
+   "strategy_label": "Swap one maize year for a drought-tolerant crop",
+   "change": "moderate",
+   "goals": [
+    "risk",
+    "water"
+   ],
+   "why": "Sorghum and sunflower tolerate dry summers better than maize and spread weather risk across crops.",
+   "role": "candidate",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm a local outlet for sorghum"
+     ]
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize",
+    "maize",
+    "soybean"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "current",
+   "strategy_label": "Keep the current system",
+   "change": "none",
+   "goals": [],
+   "why": "Reference for every comparison.",
+   "role": "candidate",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "pass",
+     "reasons": []
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "comparator",
+   "strategy_label": "Comparator",
+   "change": "none",
+   "goals": [],
+   "why": "Simulated for context but never recommended: they show the range the screen covers.",
+   "role": "comparator",
+   "eligible": true,
+   "filters": {
+    "agronomic": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "pass",
+     "reasons": []
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize",
+    "maize",
+    "soybean",
+    "winter_wheat"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "add_small_grain",
+   "strategy_label": "Add a small grain",
+   "change": "moderate",
+   "goals": [
+    "soil",
+    "erosion",
+    "nitrogen",
+    "workload"
+   ],
+   "why": "A small grain covers the soil through winter or spring, breaks pest cycles and opens a summer window for a cover crop.",
+   "role": "candidate",
+   "eligible": false,
+   "filters": {
+    "agronomic": {
+     "outcome": "fail",
+     "reasons": [
+      "Three consecutive crops of one family"
+     ]
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm a local outlet for winter wheat"
+     ]
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize",
+    "maize",
+    "soybean",
+    "oats"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "add_small_grain",
+   "strategy_label": "Add a small grain",
+   "change": "moderate",
+   "goals": [
+    "soil",
+    "erosion",
+    "nitrogen",
+    "workload"
+   ],
+   "why": "A small grain covers the soil through winter or spring, breaks pest cycles and opens a summer window for a cover crop.",
+   "role": "candidate",
+   "eligible": false,
+   "filters": {
+    "agronomic": {
+     "outcome": "fail",
+     "reasons": [
+      "Three consecutive crops of one family"
+     ]
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "flag",
+     "reasons": [
+      "oats (B): Soil pH 7.6 outside the ECOCROP range 4.5-7.5; check variety and liming"
+     ]
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm a local outlet for oats"
+     ]
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize",
+    "soybean",
+    "sunflower"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "drought_hedge",
+   "strategy_label": "Swap one maize year for a drought-tolerant crop",
+   "change": "moderate",
+   "goals": [
+    "risk",
+    "water"
+   ],
+   "why": "Sorghum and sunflower tolerate dry summers better than maize and spread weather risk across crops.",
+   "role": "candidate",
+   "eligible": false,
+   "filters": {
+    "agronomic": {
+     "outcome": "fail",
+     "reasons": [
+      "Minimum crop return interval violated"
+     ]
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm a local outlet for sunflower"
+     ]
+    }
+   }
+  },
+  {
+   "cycle": [
+    "maize",
+    "sunflower",
+    "soybean"
+   ],
+   "cover": "none",
+   "tillage": "no_till",
+   "irrigation_alpha": 1.0,
+   "strategy": "drought_hedge",
+   "strategy_label": "Swap one maize year for a drought-tolerant crop",
+   "change": "moderate",
+   "goals": [
+    "risk",
+    "water"
+   ],
+   "why": "Sorghum and sunflower tolerate dry summers better than maize and spread weather risk across crops.",
+   "role": "candidate",
+   "eligible": false,
+   "filters": {
+    "agronomic": {
+     "outcome": "fail",
+     "reasons": [
+      "Minimum crop return interval violated"
+     ]
+    },
+    "climate_window": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "water": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "soil": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "equipment": {
+     "outcome": "pass",
+     "reasons": []
+    },
+    "market": {
+     "outcome": "flag",
+     "reasons": [
+      "Confirm a local outlet for sunflower"
+     ]
+    }
+   }
+  }
+ ],
+ "normals": {
+  "years": [
+   1996,
+   2025
+  ],
+  "tavg_c": [
+   -5.309322580645161,
+   -2.7735259433962263,
+   3.8937580645161294,
+   10.290788888888889,
+   16.5660376344086,
+   22.3418,
+   24.932247311827958,
+   23.889301075268815,
+   19.65725,
+   11.873118279569892,
+   4.0921111111111115,
+   -2.7569408602150536
+  ],
+  "tmin_c": [
+   -9.930043010752689,
+   -8.166981132075472,
+   -2.235451612903226,
+   3.6640333333333333,
+   10.349989247311827,
+   16.47432222222222,
+   19.053505376344084,
+   17.82084946236559,
+   13.06268888888889,
+   5.716376344086021,
+   -1.1060555555555556,
+   -7.111451612903226
+  ],
+  "precip_mm": [
+   20.608999999999998,
+   23.523,
+   44.289,
+   77.643,
+   116.58200000000001,
+   119.38233333333334,
+   91.12466666666666,
+   102.96966666666667,
+   72.92633333333333,
+   64.29133333333333,
+   35.67333333333333,
+   30.813666666666666
+  ],
+  "annual_precip_mm": 799.8273333333333
+ }
+}
