@@ -255,7 +255,7 @@ const RotationLibrary = (() => {
       return {crop_pool: suit, usable_crops: pool, candidates: out};
     }
 
-    return {evaluate, localPool, rotationIssue, operations, build};
+    return {evaluate, localPool, rotationIssue, operations, build, canonical};
   }
 
   return {trapezoid, climateNormals, create};

@@ -101,7 +101,21 @@ const LivePlanner = (() => {
       $('comparison-note').textContent='NASA root-zone wetness '+n(w.wet,2)+' (0–1). '+(carbon?'SoilGrids starting carbon stock '+n(carbon.stock)+' t C/ha in the top 30 cm. ':'SoilGrids carbon stock unavailable. ')+(capacity!=null?'SoilGrids 0–1 m available water: ':'Scenario root-zone storage: ')+n(opt.capacity)+' mm.';
       const base=LiveSite.simulate(profile.rotation,w,opt);
       if(base)$('comparison-note').textContent+=' Mean annual NASA rainfall: '+n(base.rain)+' mm.';
-      const past=section(w,profile.rotation,opt,data.rotations,profile.priority,'Historical weather');
+      // Candidate rotations for this location: rotation library on local climate normals.
+      let rotations=data.rotations;
+      if(typeof RotationLibrary!=='undefined'&&data.library&&profile.answers){
+        const lib=RotationLibrary.create(data.library.crops,data.library.strategies);
+        const normals=RotationLibrary.climateNormals(w.days);
+        const built=lib.build(Object.assign({},profile.answers,{current:{cycle:profile.rotation,cover:profile.cover,tillage:profile.tillage,irrigation_alpha:1}}),normals,{main:null});
+        const seen=new Set();rotations=[];
+        for(const c of built.candidates){const k=c.cycle.join('|');if(c.eligible&&!seen.has(k)&&c.cycle.every(x=>Object.hasOwn(LiveSite.crops,x))){seen.add(k);rotations.push(c.cycle);}}
+        const box=$('prediction');box.hidden=false;
+        $('prediction-text').textContent='NASA POWER climate '+normals.years.join('–')+': '+n(normals.annual_precip_mm)+' mm rain a year; warmest month '+n(Math.max(...normals.tavg_c),1)+' °C, coldest '+n(Math.min(...normals.tavg_c),1)+' °C.';
+        const pool=$('crop-pool');pool.replaceChildren();
+        for(const r of built.crop_pool.main?Object.values(built.crop_pool.main):[]){const li=el('li',(LiveSite.crops[r.crop]?.name||r.crop.replaceAll('_',' '))+(r.status==='suitable'?' ✓':r.status==='marginal'?' ~':''));li.className=r.status;li.title=r.reasons.join(' ')||'Fits the local temperature and rainfall';pool.append(li);}
+        if(!rotations.length)rotations=data.rotations;
+      }
+      const past=section(w,profile.rotation,opt,rotations,profile.priority,'Historical weather');
       out.append(past.box);
       const source=el('a','Inspect the NASA series for this point');source.href=w.url;source.target='_blank';source.rel='noopener';out.append(source);
       if(!past.selected.length)return;
@@ -111,7 +125,7 @@ const LivePlanner = (() => {
         try{
           const f=await LiveSite.future(lat,lon,sig,(i,total)=>{if(!sig.aborted)futureBox.textContent='Loading projection · '+i+' / '+total+' files';});
           if(sig.aborted)return;
-          futureBox.replaceChildren(section(f,profile.rotation,opt,data.rotations,profile.priority,'GFDL-ESM4 · SSP2-4.5',past.selected).box);
+          futureBox.replaceChildren(section(f,profile.rotation,opt,rotations,profile.priority,'GFDL-ESM4 · SSP2-4.5',past.selected).box);
           const a=el('a','NASA projection source');a.href=f.url;a.target='_blank';a.rel='noopener';futureBox.append(a);
           button.hidden=true;
         }catch(e){if(!sig.aborted){futureBox.textContent='Projection unavailable. '+e.message+' Historical results remain available.';button.disabled=false;}}

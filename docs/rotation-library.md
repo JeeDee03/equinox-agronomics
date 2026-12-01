@@ -101,6 +101,29 @@ For the pilot answers, the templates reproduce every plan in the former
 hand-picked panel that applies to a maize–maize–soybean farm. They add
 maize–soybean–winter wheat, maize–soybean–sorghum and oats–soybean.
 
+## In the planner
+
+The farmer page (`tools/build_demo.py --field … --site … --answers …`) puts the library to work:
+
+- **What we see at your field.** For the pilot, the page shows the observed
+  system (USDA CDL 2016–2025 and NASA HLS: corn, corn, soybean; no-till; no
+  winter cover). It also shows the crops that suit the climate on every
+  segment. The form underneath is pre-filled, so the farmer only corrects
+  what is wrong. For entered coordinates, the page computes the crop pool from
+  NASA POWER normals once the weather loads.
+- **Your options.** Change appetite, local buyers for crops not grown now, a
+  forage outlet, and the equipment for interseeding and hay.
+- **Results.** Only plans that an eligible candidate proposes are shown. Each
+  card names its strategy and the reason for it, lists what to check with the
+  farmer (the flags), and states the hillslope practice needed to stay within
+  the soil-loss limit. Plans hidden by the answers are counted, with the
+  reason. On the coordinate screen the same candidates replace the published
+  rotation list.
+
+Known limit: the vernalization rule rejects winter wheat where the coldest
+month stays above 10 °C. That excludes autumn-sown, low-vernalization wheat as
+grown around the Mediterranean.
+
 ## Extending
 
 Adding a crop means adding its ECOCROP parameters, role, family, return

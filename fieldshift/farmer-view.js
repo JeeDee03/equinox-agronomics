@@ -31,6 +31,52 @@
   }
   rotation.append(new Option('My rotation is not listed','other'));
   LivePlanner.setup();
+  const library = data.library;
+  const lib = library && typeof RotationLibrary !== 'undefined' ? RotationLibrary.create(library.crops, library.strategies) : null;
+  const goalOf = {margin:'profit', water:'water', water_return:'water', soil:'soil', climate:'risk'};
+  const yesNo = v => v === 'yes' ? true : v === 'no' ? false : 'unknown';
+  function renderMarkets() {
+    const box = get('markets'), current = new Set(rotation.value.split('|')), keep = {};
+    for (const sel of box.querySelectorAll('select')) keep[sel.name] = sel.value;
+    box.replaceChildren();
+    if (!library) return;
+    for (const crop of Object.keys(library.crops.crops)) {
+      if (current.has(crop) || crop === 'alfalfa') continue;
+      const id = 'market-' + crop, label = elt('label', names[crop] || crop); label.htmlFor = id;
+      const sel = elt('select'); sel.id = id; sel.name = crop;
+      for (const [v, t] of [['unknown','Not sure'],['yes','Yes'],['no','No']]) sel.append(new Option(t, v));
+      sel.value = keep[crop] || 'unknown';
+      box.append(label, sel);
+    }
+  }
+  function renderPrediction(pilot) {
+    const box = get('prediction');
+    box.hidden = !(pilot && library && library.normals);
+    if (box.hidden) return;
+    const ref = data.plans.find(p => p.id === data.referenceId), obs = library.observed || {};
+    const cycle = ref.id.split('.')[0].split('-');
+    const seen = cycle.map(c => (names[c] || c).toLowerCase()).join(', ') + ' rotation · ' + tillNames[ref.tillage].toLowerCase() + ' · ' + coverNames[ref.cover].toLowerCase();
+    get('prediction-text').textContent = obs.observed
+      ? 'USDA crop maps (' + Object.keys(obs.years || {}).join(', ').replace(/^(\d+).*?(\d+)$/, '$1–$2') + ') and NASA HLS imagery show ' + seen + '.'
+      : 'Reference plan for this location: ' + seen + '.';
+    const pool = get('crop-pool'); pool.replaceChildren();
+    const segs = library.segments || {main: null};
+    for (const crop of Object.keys(library.crops.crops)) {
+      const results = Object.entries(segs).map(([, ph]) => lib.evaluate(crop, library.normals, {soilPh: ph}));
+      const worst = results.reduce((a, b) => ['suitable','marginal','unsuitable'].indexOf(b.status) > ['suitable','marginal','unsuitable'].indexOf(a.status) ? b : a);
+      const li = elt('li', (names[crop] || crop) + (worst.status === 'suitable' ? ' ✓' : worst.status === 'marginal' ? ' ~' : ''), worst.status);
+      li.title = worst.reasons.join(' ') || 'Fits the local temperature and rainfall';
+      pool.append(li);
+    }
+  }
+  function answers() {
+    if (!library) return null;
+    const markets = {};
+    for (const sel of get('markets').querySelectorAll('select')) markets[sel.name] = yesNo(sel.value);
+    return {irrigation_access: get('irrigation-access').value, priorities: [goalOf[get('priority').value]],
+      change_appetite: get('appetite').value, markets, forage_outlet: yesNo(get('forage').value),
+      equipment: {interseeding: yesNo(get('eq-interseeding').value), hay_cutting_and_baling: yesNo(get('eq-hay').value)}};
+  }
   function liveControls(on) {
     const panel=get('live-options');panel.hidden=!on;
     for(const control of panel.querySelectorAll('input,select'))control.disabled=!on;
@@ -47,11 +93,14 @@
     get('tillage').value=reference.tillage; get('cover').value=reference.cover;
     get('water-unit').value='mm'; get('water').value=reference.water/10;
     get('irrigation-access').value='unknown'; get('priority').value='margin';
+    get('appetite').value=(library && library.answers && library.answers.change_appetite) || 'moderate';
+    renderMarkets(); renderPrediction(true);
   }
   function values() {
     return {latitude:get('latitude').value,longitude:get('longitude').value,
       rotation:rotation.value.split('|'), tillage:get('tillage').value,cover:get('cover').value,
-      water:get('water').value,unit:get('water-unit').value,access:get('irrigation-access').value,priority:get('priority').value};
+      water:get('water').value,unit:get('water-unit').value,access:get('irrigation-access').value,priority:get('priority').value,
+      answers:answers()};
   }
   function table(base,alt,keys) {
     const t=elt('table',undefined,'metrics'),head=t.createTHead().insertRow(),body=t.createTBody();
@@ -71,6 +120,17 @@
     const p=alt.plan,article=elt('article',undefined,'plan-card'),heading=elt('div',undefined,'plan-heading');
     heading.append(elt('h3',nameOf(p.rotation)),elt('span',p.pass?'Passes checks':'Limit exceeded','status-tag'+(p.pass?'':' limit')));
     article.append(heading,elt('p',[tillNames[p.tillage],coverNames[p.cover],p.irrigated?'Irrigated':'Rainfed'].join(' · '),'plan-meta'));
+    const c=p.candidate;
+    if(c){
+      const st=elt('p',undefined,'strategy'); st.append(elt('b',c.strategy_label+'. '),document.createTextNode(c.why)); article.append(st);
+      const flags=Object.values(c.filters).filter(f=>f.outcome==='flag').flatMap(f=>f.reasons);
+      if(flags.length){const ul=elt('ul',undefined,'flags');for(const f of [...new Set(flags)].slice(0,4))ul.append(elt('li','Check: '+f));article.append(ul);}
+    }
+    if(p.support){
+      const need=Object.entries(p.support).filter(([,v])=>v);
+      const labels={extra_grass_strip:'one more contour grass strip',two_extra_grass_strips:'two more contour grass strips'};
+      if(need.length) article.append(elt('p','Erosion: '+need.map(([seg,v])=>v==='none sufficient'?'no tested practice keeps segment '+seg+' within the soil-loss limit':'segment '+seg+' needs '+(labels[v]||v.replaceAll('_',' '))).join('; ')+' (historical weather).','support'));
+    }
     const main=[...new Set([priority,'margin','water'])];
     article.append(table(base,alt,main));
     const more=elt('details',undefined,'plan-details'); more.append(elt('summary','See all outcomes and limits'));
@@ -104,6 +164,10 @@
     if(ok) {
       if (!res.alternatives.length) container.append(elt('p','No tested alternative has a value for this priority with the selected equipment. Try another priority.','empty-state'));
       for(const a of res.alternatives)container.append(card(res.baseline,a,res.priorityMetric));
+      if(res.hidden && res.hidden.length){
+        const why=[...new Set(res.hidden.flatMap(h=>h.reasons))].slice(0,3);
+        container.append(elt('p',res.hidden.length+' simulated plans are hidden by your answers: '+why.join('; ')+'.','hidden-note'));
+      }
     } else {
       const b=elt('button','Use the Iowa example','example-button'); b.type='button';
       b.addEventListener('click',()=>{defaults();show(true)});container.append(b);
@@ -117,10 +181,11 @@
   form.addEventListener('submit',e=>{e.preventDefault();show(true)});
   form.addEventListener('input',()=>{LivePlanner.cancel();get('comparison-panel').hidden=true;get('profile-status').textContent='Select Compare to apply your changes.'});
   get('reset').addEventListener('click',()=>{defaults();show()});
+  rotation.addEventListener('change',renderMarkets);
   get('site-choice').addEventListener('change',()=>{
     const pilot=get('site-choice').value==='pilot'; get('coordinate-fields').hidden=pilot;
     get('latitude').value=pilot?data.site.latitude:''; get('longitude').value=pilot?data.site.longitude:'';
-    liveControls(!pilot); if(!pilot){get('priority').value='water';get('live-month').value='5';get('latitude').focus();}
+    liveControls(!pilot); renderPrediction(pilot); if(!pilot){get('priority').value='water';get('live-month').value='5';get('latitude').focus();}
   });
   get('latitude').addEventListener('change',()=>{get('live-month').value=Number(get('latitude').value)<0?'11':'5'});
   let lastUnit='mm';
