@@ -1,6 +1,6 @@
-# Climate resilience at the Loess Hills reference point
+# Climate resilience
 
-The engine applies a rotation to one common daily soil-water ledger under each weather realization. Historical weather covers the reference point at 41.7° N, 95.8° W. The climate objective evaluates 1998–2025 separately from the 2040–2070 SSP2-4.5 ensemble. The projections include 2036–2039 for warm-up. No partial 2026 season contributes to the historical climate score.
+The engine applies a rotation to one common daily soil-water ledger under each weather realization. Historical weather is the NASA POWER cell at 41.7° N, 95.8° W, which also contains the Harrison County pilot field. The climate objective evaluates 1998–2025 separately from the 2040–2070 SSP2-4.5 ensemble. The projections include 2036–2039 for warm-up. No partial 2026 season contributes to the historical climate score.
 
 ## Inputs and reproducibility
 
@@ -54,7 +54,7 @@ R = (1 − λ) × mean(relative yield) + λ × lower-tail mean(relative yield, 1
 Jclim = min(Rhistorical, 25th percentile of Rfuture across selected GCMs)
 ```
 
-The default λ is 0.5. The lower-tail mean includes fractional mass at the cutoff, so the lowest 3.1 seasons contribute to a 31-season run. The ensemble quartile uses linear interpolation. A low yield (<50% of the reference), failed sowing or failed thermal feasibility counts once as a failed crop-year. The default guard allows up to 10% failure in history and up to 25% of future members to exceed that failure rate. For four members, two exceedances fail the guard. The failure count uses the engine's recorded thermal-feasibility proxy relative to frost; field observations of physiological maturity are absent. The output records numeric scores even when the guard fails. Every crop-year counts once per phase. Starting phases and separate future models retain separate outcomes.
+The default λ is 0.5. The lower-tail mean includes fractional mass at the cutoff, so the lowest 3.1 seasons contribute to a 31-season run. The ensemble quartile uses linear interpolation. A low yield (<50% of the reference), failed sowing or failed thermal feasibility counts once as a failed crop-year. The default guard allows up to 10% failure in history and up to 25% of future members to exceed that failure rate. For four members, two exceedances fail the guard. Since v1.0 the guard is relative by default: a plan may fail at most 5 percentage points more often than the reference rotation under the same weather member, and never less strictly than the 10% limit; the absolute verdict is kept as `guard_pass_absolute` ([water-checks.md](water-checks.md#relative-climate-guard)). The failure count uses the engine's recorded thermal-feasibility proxy relative to frost; field observations of physiological maturity are absent. The output records numeric scores even when the guard fails. Every crop-year counts once per phase. Starting phases and separate future models retain separate outcomes.
 
 ## Sowing and maturity observations
 

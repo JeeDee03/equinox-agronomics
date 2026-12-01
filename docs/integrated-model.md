@@ -65,7 +65,7 @@ R = (1 − λ) × mean(relative yield) + λ × lower-tail mean(relative yield)
 Jclimate = min(R_historical, 25th percentile of R_future across climate models)
 ```
 
-A sowing failure, a failed thermal season or relative yield below one half counts as a failed crop year. The default guard tolerates failures in at most 10% of seasons in the baseline and allows at most 25% of the climate models to exceed that seasonal limit. Each model has equal standing within this selected ensemble. A member fraction is not a probability estimate.
+A sowing failure, a failed thermal season or relative yield below one half counts as a failed crop year. The default guard tolerates failures in at most 10% of seasons in the baseline and allows at most 25% of the climate models to exceed that seasonal limit. Each model has equal standing within this selected ensemble. A member fraction is not a probability estimate. Since v1.0 the guard is relative by default: a plan may fail at most 5 percentage points more often than the reference rotation under the same weather member, and never less strictly than the 10% limit; the absolute verdict is kept as `guard_pass_absolute` ([water-checks.md](water-checks.md#relative-climate-guard)).
 
 The decision layer maximizes annual margin, historical 30-year SOC change and climate resilience while minimizing annual irrigation. It preserves ties. For each plan the output includes separate initializations and phases, the benefits relative to the maize-first reference, and the reasons for failure. Annual prices and budgets remain constant so different revenue scenarios are not silently folded into a climate effect.
 
@@ -93,7 +93,7 @@ The headline soil-carbon value is the end-of-year-30 stock minus the starting st
 - NASA NEX-GDDP-CMIP6 has already been statistically downscaled and bias-adjusted. The climate guide documents comparison with historical gridded weather, model availability, units, calendar gaps and the actual four-member screen. No new quantile mapping is applied by default.
 - The water checks include predecessor-model regression, causal irrigation, wet/dry starts, equipment capacity, cover water competition, daily balance and calendar continuity. The soil tests include the annual tolerance even when mean loss is acceptable, missing tolerances, depth consistency, carbon conservation and distinct canopy roles.
 - District crop progress and county/state yields give independent scale checks. The land-cover history at this point cannot label observed maize or soybean harvest dates. Calibration and validation errors, including a failed maturity fit, belong with the results.
-- Experimental cases include early rye in standing maize, winter wheat cultivar transfer, oats, alfalfa cutting, proxy settings for soil carbon turnover, and specialty-crop enterprise budgets from Nebraska. The released scenario can be run with these mechanisms. Site-specific advice requires local ground observations.
+- Planting-green rye carries literature yield penalties for the following maize (ISU 2017; Practical Farmers of Iowa). Experimental cases include winter wheat cultivar transfer, oats, alfalfa cutting, proxy settings for soil carbon turnover, and specialty-crop enterprise budgets from Nebraska. The released scenario can be run with these mechanisms. Site-specific advice requires local ground observations.
 
 ## Integration plan coverage
 
