@@ -1,4 +1,4 @@
-/* Farm comparison against a published, site-specific Field Shift experiment. */
+/* Farm comparison against a published, site-specific Equinox Agronomics experiment. */
 (function (root) {
   "use strict";
 

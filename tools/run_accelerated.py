@@ -1,4 +1,4 @@
-"""Run the standard FieldShift CLI with the verified root-zone substitution in each worker."""
+"""Run the standard Equinox Agronomics CLI with the verified root-zone substitution in each worker."""
 from pathlib import Path
 import sys
 

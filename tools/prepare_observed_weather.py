@@ -62,7 +62,7 @@ def main():
                       "time-standard":"LST","parameters":",".join(UNITS)})
         if not path.exists():
             if not args.download:raise FileNotFoundError(f"Missing {path}. Use --download to retrieve it.")
-            with urlopen(Request(ENDPOINT+"?"+qs,headers={"User-Agent":"FieldShift crop model"}),timeout=90) as r:
+            with urlopen(Request(ENDPOINT+"?"+qs,headers={"User-Agent":"EquinoxAgronomics crop model"}),timeout=90) as r:
                 body=r.read()
             json.loads(body)
             path.write_bytes(body)

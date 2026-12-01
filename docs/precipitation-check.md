@@ -1,6 +1,6 @@
 # Satellite rainfall cross-check
 
-FieldShift compares the historical rainfall forcing used by all three strategies with NASA's IMERG Version 07 Late daily precipitation estimate. This check is independent of crop yield and soil parameters and makes no changes to the weather fed into the model. It uses the fixed 41.7° N, 95.8° W location even though its recent land cover is developed. Precipitation can be compared there without an observed crop. [IMERG V07 technical documentation](https://gpm.nasa.gov/resources/documents/imerg-v07-technical-documentation) · [POWER meteorological data](https://power.larc.nasa.gov/docs/methodology/data/sources_meteorology/)
+Equinox Agronomics compares the historical rainfall forcing used by all three strategies with NASA's IMERG Version 07 Late daily precipitation estimate. This check is independent of crop yield and soil parameters and makes no changes to the weather fed into the model. It uses the fixed 41.7° N, 95.8° W location even though its recent land cover is developed. Precipitation can be compared there without an observed crop. [IMERG V07 technical documentation](https://gpm.nasa.gov/resources/documents/imerg-v07-technical-documentation) · [POWER meteorological data](https://power.larc.nasa.gov/docs/methodology/data/sources_meteorology/)
 
 ## Spatial and temporal support
 

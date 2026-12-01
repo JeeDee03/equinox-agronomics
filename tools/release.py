@@ -1,4 +1,4 @@
-"""Build and verify the complete offline FieldShift release using only Python's standard library."""
+"""Build and verify the complete offline Equinox Agronomics release using only Python's standard library."""
 import argparse
 import csv
 import gzip
@@ -12,7 +12,7 @@ import tempfile
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-PREFIX = "FieldShift/"
+PREFIX = "EquinoxAgronomics/"
 MANIFEST = "release-manifest.json"
 MODELS = ("gfdl_esm4", "giss_e2_1_g", "mpi_esm1_2_lr", "mri_esm2_0")
 # Frozen default evaluation panel. A catalog expansion is a separate experiment.

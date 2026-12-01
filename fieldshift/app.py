@@ -10,7 +10,7 @@ DATA = _Path(__file__).resolve().parents[1] / "data"
 
 
 def main():
-    p = argparse.ArgumentParser(description="Run integrated Field Shift experiments.")
+    p = argparse.ArgumentParser(description="Run integrated Equinox Agronomics experiments.")
     p.add_argument("--settings",type=Path,default=DATA.parent/"settings.json")
     p.add_argument("--output",type=Path,default=DATA.parent/"results")
     p.add_argument("--cache",type=Path,default=DATA.parent/".fieldshift-cache")

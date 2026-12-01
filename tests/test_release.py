@@ -16,7 +16,7 @@ class ReleaseTest(unittest.TestCase):
         self.directory = tempfile.TemporaryDirectory()
         self.addCleanup(self.directory.cleanup)
         self.base = Path(self.directory.name)
-        self.root = self.base / "FieldShift"
+        self.root = self.base / "EquinoxAgronomics"
         self.root.mkdir()
         # The fixture uses real entrypoint names and a tiny complete set of annual records.
         for name in release.REQUIRED:
@@ -76,8 +76,8 @@ class ReleaseTest(unittest.TestCase):
         self.assertEqual(first["sha256"], second["sha256"])
         self.assertEqual(release.verify(a)["season_records"], 20)
         with zipfile.ZipFile(a) as z:
-            self.assertEqual(z.getinfo("FieldShift/Open Results.command").external_attr >> 16, 0o100755)
-            self.assertIn("FieldShift/data/soil/ia-rusle2-climate.zip", z.namelist())
+            self.assertEqual(z.getinfo("EquinoxAgronomics/Open Results.command").external_attr >> 16, 0o100755)
+            self.assertIn("EquinoxAgronomics/data/soil/ia-rusle2-climate.zip", z.namelist())
             self.assertFalse(any("cache" in name or "pilot-results" in name for name in z.namelist()))
 
     def test_incomplete_ledger_preserves_previous_release(self):
@@ -95,7 +95,7 @@ class ReleaseTest(unittest.TestCase):
         with zipfile.ZipFile(valid) as source, zipfile.ZipFile(altered, "w") as dest:
             for entry in source.infolist():
                 data = source.read(entry)
-                if entry.filename == "FieldShift/run.sh":
+                if entry.filename == "EquinoxAgronomics/run.sh":
                     data += b"# revised\n"
                 dest.writestr(entry, data)
         with zipfile.ZipFile(altered) as z:

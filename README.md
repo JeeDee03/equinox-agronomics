@@ -103,6 +103,6 @@ The soil and climate reports supplied by the team contained the mathematical des
 
 [Satellite checks](docs/satellite-checks.md) · [Rainfall comparison](docs/precipitation-check.md) · [Irrigation and rye sensitivity](docs/management-sensitivity.md)
 
-The release ZIP includes a SHA-256 inventory. To verify a copy without running the simulations, use `python tools/release.py verify path/to/Field-Shift-Integrated-Model.zip` from the extracted project. Verification uses only the Python standard library and checks consistency across the dashboard, scores, CSV and season records.
+The release ZIP includes a SHA-256 inventory. To verify a copy without running the simulations, use `python tools/release.py verify path/to/Equinox-Agronomics.zip` from the extracted project. Verification uses only the Python standard library and checks consistency across the dashboard, scores, CSV and season records.
 
 Run `python tools/check_scores.py results` to reconstruct the published scores directly from the compressed season records. This independent calculation checks the economic margin, matched irrigation return, annual erosion limits, thirty-year carbon change, climate failure frequencies, lower-tail yields and the ensemble quartile. It runs without installing model dependencies.

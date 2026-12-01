@@ -1,4 +1,4 @@
-/* Run with node tests/test_farmer_matching.js from the FieldShift directory. */
+/* Run with node tests/test_farmer_matching.js from the Equinox Agronomics directory. */
 "use strict";
 const assert = require("node:assert/strict");
 const fs = require("node:fs");

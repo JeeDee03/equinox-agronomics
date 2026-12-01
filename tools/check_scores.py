@@ -1,4 +1,4 @@
-"""Independently reconstruct decision scores from a published FieldShift results directory."""
+"""Independently reconstruct decision scores from a published Equinox Agronomics results directory."""
 import argparse
 from dataclasses import dataclass
 import gzip

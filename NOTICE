@@ -1,0 +1,35 @@
+Equinox Agronomics
+Copyright 2026 Güney Doğrul, Bora Beceren and Yarkın Eşer
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party software (installed as dependencies, not included in this repository)
+- AquaCrop-OSPy (aquacrop 3.1.0), Apache License 2.0. Python implementation of
+  FAO's AquaCrop crop-water model. See docs/AquaCrop-license.txt for the license
+  under which AquaCrop-OSPy is distributed.
+- NumPy, pandas, Numba and the other Python packages in requirements.txt, each
+  under its own license.
+
+Data included in this repository
+- NASA POWER daily weather and SMAP L4 root-zone soil moisture: NASA Langley
+  Research Center POWER Project, funded through the NASA Earth Science Applied
+  Science Program. NASA data are openly shared without restriction.
+- NASA NEX-GDDP-CMIP6 projections: CC0. Credit NASA NEX and the CMIP6 modeling
+  centres (Thrasher et al. 2022, Scientific Data 9:262).
+- NASA GPM IMERG V07 and HLS observations used for independent checks.
+- USDA NRCS SSURGO / Soil Data Access soil records and RUSLE2 climate files,
+  USDA NASS Quick Stats county yields and Cropland Data Layer observations:
+  U.S. Government works in the public domain.
+- FAO ECOCROP crop environmental requirements (data/rotations/crops.json),
+  via the Recocrop R package (R. Hijmans). Credit FAO ECOCROP.
+- Iowa State University Ag Decision Maker and University of Nebraska-Lincoln
+  crop budgets and Iowa Nutrient Reduction Strategy practice efficiencies:
+  published figures used as model parameters, with the source cited next to
+  each value.
+- Photograph fieldshift/field-view.jpg: Lynn Betts, USDA NRCS, 1999, public
+  domain (https://commons.wikimedia.org/wiki/File:TerracesBuffers.JPG).
+
+Software assistance
+- OpenAI Codex and Anthropic Claude assisted with software implementation,
+  model development, validation and documentation. The team reviewed and is
+  responsible for all content. See README.md, "How this project was built".
